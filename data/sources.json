@@ -1,0 +1,5366 @@
+[
+  {
+    "id": "s_freud",
+    "kind": "person",
+    "fields": [
+      "scientist",
+      "thinker"
+    ],
+    "era": "19c",
+    "cities": [
+      "Vienna",
+      "London"
+    ],
+    "placeIds": [
+      "p_landtmann",
+      "p_central",
+      "p_berggasse",
+      "p_ringstrasse",
+      "p_prater",
+      "p_freud_london"
+    ],
+    "avatar": "SF",
+    "title": "Sigmund Freud",
+    "subtitle": "Founder of psychoanalysis · 1856–1939",
+    "description": "Freud walked from Berggasse 19 along the Ringstraße to Café Landtmann, where he read the morning papers. Café Central was another favourite meeting point.",
+    "tr": {
+      "title": "Sigmund Freud",
+      "subtitle": "Psikanalizin kurucusu · 1856–1939",
+      "description": "Freud, Berggasse 19'dan çıkıp Ringstraße boyunca Café Landtmann'a yürür, sabah gazetelerini orada okurdu. Café Central de sevdiği buluşma noktalarındandı."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_curie",
+    "kind": "person",
+    "fields": [
+      "scientist"
+    ],
+    "era": "1900-1945",
+    "cities": [
+      "Paris",
+      "Warsaw"
+    ],
+    "placeIds": [
+      "p_curie",
+      "p_pantheon_paris",
+      "p_curie_warsaw"
+    ],
+    "avatar": "MC",
+    "title": "Marie Curie",
+    "subtitle": "Physicist and chemist · 1867–1934",
+    "description": "The first person to win two Nobel Prizes. Her radium laboratory in Paris is now a museum, and in 1995 she became the first woman honoured in the Panthéon on her own merits.",
+    "tr": {
+      "title": "Marie Curie",
+      "subtitle": "Fizikçi, kimyacı · 1867–1934",
+      "description": "İki Nobel ödülü kazanan ilk insan. Paris'teki radyum laboratuvarı bugün müze; 1995'te kendi başarısıyla Panthéon'a defnedilen ilk kadın oldu."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_hemingway",
+    "kind": "person",
+    "fields": [
+      "writer"
+    ],
+    "era": "1900-1945",
+    "cities": [
+      "Paris",
+      "Madrid",
+      "Venice"
+    ],
+    "placeIds": [
+      "p_closerie",
+      "p_flore",
+      "p_luxembourg",
+      "p_shakespeare",
+      "p_mouffetard",
+      "p_botin",
+      "p_ritz",
+      "p_harrysbar"
+    ],
+    "avatar": "EH",
+    "title": "Ernest Hemingway",
+    "subtitle": "Writer, Nobel 1954 · 1899–1961",
+    "description": "Hemingway lived in Paris from 1921 to 1926 and wrote much of The Sun Also Rises at La Closerie des Lilas. In Madrid, Sobrino de Botín sets the final scene of that novel.",
+    "tr": {
+      "title": "Ernest Hemingway",
+      "subtitle": "Yazar, Nobel 1954 · 1899–1961",
+      "description": "Hemingway 1921–26 arasında Paris'te yaşadı; 'Güneş de Doğar'ın büyük bölümünü La Closerie des Lilas'ta yazdı. Madrid'deki Sobrino de Botín, aynı romanın son sahnesinin geçtiği yer."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_kafka",
+    "kind": "person",
+    "fields": [
+      "writer"
+    ],
+    "era": "1900-1945",
+    "cities": [
+      "Prague"
+    ],
+    "placeIds": [
+      "p_louvre_prague",
+      "p_zlata",
+      "p_kafka_birth",
+      "p_kafka_museum"
+    ],
+    "avatar": "FK",
+    "title": "Franz Kafka",
+    "subtitle": "Writer · 1883–1924",
+    "description": "Kafka worked at an insurance office by day and wrote at night, for a time in his sister's tiny house on Golden Lane. Café Louvre was where he met his friend Max Brod.",
+    "tr": {
+      "title": "Franz Kafka",
+      "subtitle": "Yazar · 1883–1924",
+      "description": "Kafka gündüzleri sigorta şirketinde çalışır, geceleri Zlatá ulička'daki küçük evde yazardı. Café Louvre, arkadaşı Max Brod ile buluştuğu mekândı."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_frida",
+    "kind": "person",
+    "fields": [
+      "painter"
+    ],
+    "era": "1900-1945",
+    "cities": [
+      "Mexico City"
+    ],
+    "placeIds": [
+      "p_casaazul",
+      "p_plazahidalgo",
+      "p_jarocho"
+    ],
+    "avatar": "FK",
+    "title": "Frida Kahlo",
+    "subtitle": "Painter · 1907–1954",
+    "description": "Kahlo was born, lived and died at La Casa Azul in Coyoacán. The neighbourhood's square and cafés were part of her everyday world.",
+    "tr": {
+      "title": "Frida Kahlo",
+      "subtitle": "Ressam · 1907–1954",
+      "description": "Kahlo, Coyoacán'daki La Casa Azul'da doğdu, yaşadı ve öldü. Mahallenin meydanı ve kafeleri gündelik hayatının parçasıydı."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_einstein",
+    "kind": "person",
+    "fields": [
+      "scientist"
+    ],
+    "era": "1900-1945",
+    "cities": [
+      "Prague",
+      "Berlin",
+      "Bern"
+    ],
+    "placeIds": [
+      "p_louvre_prague",
+      "p_einstein_home",
+      "p_einsteinhaus"
+    ],
+    "avatar": "AE",
+    "title": "Albert Einstein",
+    "subtitle": "Physicist, Nobel 1921 · 1879–1955",
+    "description": "Einstein taught in Prague in 1911–12 and moved in the same circles as Kafka. From 1918 to 1933 he lived at Haberlandstraße 5 in Berlin, where he worked during his most famous years.",
+    "tr": {
+      "title": "Albert Einstein",
+      "subtitle": "Fizikçi, Nobel 1921 · 1879–1955",
+      "description": "Einstein 1911–12'de Prag'da ders verdi ve Kafka ile aynı çevrelerde bulundu. 1918–1933 arasında Berlin'de Haberlandstraße 5'te yaşadı; en ünlü yıllarını burada geçirdi."
+    },
+    "verification": "unverified",
+    "music": [
+      {
+        "title": "Violin Sonatas",
+        "artist": "W. A. Mozart",
+        "note": "Einstein played the violin all his life; Mozart was his favourite composer.",
+        "tr": {
+          "note": "Einstein ömür boyu keman çaldı; en sevdiği besteci Mozart'tı."
+        }
+      }
+    ]
+  },
+  {
+    "id": "s_kurk",
+    "kind": "work",
+    "fields": [],
+    "era": "1900-1945",
+    "cities": [
+      "Berlin"
+    ],
+    "placeIds": [
+      "p_josty",
+      "p_unterdenlinden",
+      "p_tiergarten"
+    ],
+    "avatar": "📖",
+    "title": "Madonna in a Fur Coat",
+    "subtitle": "Sabahattin Ali · 1943",
+    "description": "Raif's love story with Maria Puder unfolds in 1920s Berlin. The places here are landmarks of the Berlin of that era; the novel itself is set more in mood than in exact addresses.",
+    "tr": {
+      "title": "Kürk Mantolu Madonna",
+      "subtitle": "Sabahattin Ali · 1943",
+      "description": "Raif ile Maria Puder'in aşkı 1920'lerin Berlin'inde geçer. Buradaki mekânlar o dönemin Berlin'inin simgeleri; roman tam adreslerden çok atmosferiyle şehri anlatır."
+    },
+    "verification": "unverified",
+    "workType": "book"
+  },
+  {
+    "id": "s_moveable",
+    "kind": "work",
+    "fields": [],
+    "era": "1945+",
+    "cities": [
+      "Paris"
+    ],
+    "placeIds": [
+      "p_closerie",
+      "p_flore",
+      "p_luxembourg",
+      "p_shakespeare",
+      "p_mouffetard"
+    ],
+    "avatar": "📖",
+    "title": "A Moveable Feast",
+    "subtitle": "Ernest Hemingway · 1964",
+    "description": "Hemingway's memoir of Paris in the 1920s. The cafés, streets and gardens appear under their real names and can still be visited.",
+    "tr": {
+      "title": "A Moveable Feast",
+      "subtitle": "Ernest Hemingway · 1964",
+      "description": "Hemingway'in 1920'ler Paris'i anıları. Kafeler, sokaklar ve bahçeler gerçek adlarıyla geçer; bugün hâlâ ziyaret edilebilir."
+    },
+    "verification": "unverified",
+    "workType": "book"
+  },
+  {
+    "id": "s_dalloway",
+    "kind": "work",
+    "fields": [],
+    "era": "1900-1945",
+    "cities": [
+      "London"
+    ],
+    "placeIds": [
+      "p_stjames",
+      "p_fortnum"
+    ],
+    "avatar": "📖",
+    "title": "Mrs Dalloway",
+    "subtitle": "Virginia Woolf · 1925",
+    "description": "A single June day in London in 1923. Clarissa Dalloway's walk to buy flowers crosses real streets and parks of Westminster and Mayfair.",
+    "tr": {
+      "title": "Mrs Dalloway",
+      "subtitle": "Virginia Woolf · 1925",
+      "description": "1923'te Londra'da tek bir Haziran günü. Clarissa Dalloway'in çiçek almak için yaptığı yürüyüş Westminster ve Mayfair'in gerçek sokaklarından geçer."
+    },
+    "verification": "unverified",
+    "workType": "book"
+  },
+  {
+    "id": "s_midnight",
+    "kind": "work",
+    "fields": [],
+    "era": "1945+",
+    "cities": [
+      "Paris"
+    ],
+    "placeIds": [
+      "p_flore",
+      "p_birhakiem",
+      "p_luxembourg"
+    ],
+    "avatar": "🎬",
+    "title": "Midnight in Paris",
+    "subtitle": "Woody Allen · 2011",
+    "description": "Woody Allen's love letter to Paris, filmed on location across the city.",
+    "tr": {
+      "title": "Midnight in Paris",
+      "subtitle": "Woody Allen · 2011",
+      "description": "Woody Allen'ın Paris'e aşk mektubu; şehrin gerçek mekânlarında çekildi."
+    },
+    "verification": "unverified",
+    "workType": "film",
+    "music": [
+      {
+        "title": "Si tu vois ma mère",
+        "artist": "Sidney Bechet",
+        "note": "The film's opening music.",
+        "tr": {
+          "note": "Filmin açılış müziği."
+        }
+      }
+    ]
+  },
+  {
+    "id": "s_before",
+    "kind": "work",
+    "fields": [],
+    "era": "1945+",
+    "cities": [
+      "Paris"
+    ],
+    "placeIds": [
+      "p_shakespeare",
+      "p_deuxmagots",
+      "p_promenade"
+    ],
+    "avatar": "🎬",
+    "title": "Before Sunset",
+    "subtitle": "Richard Linklater · 2004",
+    "description": "Jesse and Céline's single afternoon in Paris, filmed almost entirely outdoors and in near real time.",
+    "tr": {
+      "title": "Before Sunset",
+      "subtitle": "Richard Linklater · 2004",
+      "description": "Jesse ve Celine'nin Paris'teki tek öğleden sonrası. Film gerçek zamanlı, dış mekânda çekildi."
+    },
+    "verification": "unverified",
+    "workType": "film",
+    "music": [
+      {
+        "title": "Come Here",
+        "artist": "Kath Bloom",
+        "note": "The song Jesse and Céline listen to in the record-shop booth.",
+        "tr": {
+          "note": "Jesse ve Céline'in plak dükkânındaki kabinde dinlediği şarkı."
+        }
+      }
+    ]
+  },
+  {
+    "id": "s_ataturk",
+    "kind": "person",
+    "fields": [
+      "leader"
+    ],
+    "era": "1900-1945",
+    "cities": [
+      "Istanbul",
+      "Thessaloniki",
+      "Ankara",
+      "Izmir"
+    ],
+    "placeIds": [
+      "p_pera",
+      "p_ataturk_selanik",
+      "p_dolmabahce",
+      "p_ankara_meclis",
+      "p_ankara_anitkabir",
+      "p_izmir_ataturk"
+    ],
+    "avatar": "MA",
+    "title": "Mustafa Kemal Atatürk",
+    "subtitle": "Founder of the Republic of Türkiye · 1881–1938",
+    "description": "When visiting Istanbul, Atatürk stayed in room 411 of the Pera Palace Hotel, which is preserved today as a small museum.",
+    "tr": {
+      "title": "Mustafa Kemal Atatürk",
+      "subtitle": "Türkiye Cumhuriyeti'nin kurucusu · 1881–1938",
+      "description": "Atatürk İstanbul'a geldiğinde Pera Palas'ın 411 numaralı odasında kalırdı. Oda bugün müze olarak korunuyor."
+    },
+    "verification": "unverified",
+    "music": [
+      {
+        "title": "Sarı Zeybek",
+        "artist": "Traditional",
+        "note": "A zeybek tune widely remembered as one of Atatürk's favourites.",
+        "tr": {
+          "note": "Atatürk'ün en sevdiği ezgilerden biri olarak bilinen zeybek."
+        }
+      },
+      {
+        "title": "Kâtibim (Üsküdar'a Gider İken)",
+        "artist": "Traditional",
+        "note": "An Istanbul folk song often cited among the songs he loved.",
+        "tr": {
+          "note": "Sevdiği şarkılar arasında sıkça anılan İstanbul türküsü."
+        }
+      }
+    ]
+  },
+  {
+    "id": "s_tanpinar",
+    "kind": "person",
+    "fields": [
+      "writer",
+      "poet"
+    ],
+    "era": "1900-1945",
+    "cities": [
+      "Istanbul"
+    ],
+    "placeIds": [
+      "p_cicek",
+      "p_beyazit"
+    ],
+    "avatar": "AT",
+    "title": "Ahmet Hamdi Tanpınar",
+    "subtitle": "Novelist and poet · 1901–1962",
+    "description": "Much of Tanpınar's novel A Mind at Peace unfolds in Istanbul's streets, from Beyazıt's book bazaar to the Bosphorus.",
+    "tr": {
+      "title": "Ahmet Hamdi Tanpınar",
+      "subtitle": "Yazar, şair · 1901–1962",
+      "description": "Tanpınar'ın Huzur romanının büyük bölümü İstanbul sokaklarında, Beyazıt'taki sahaflardan Boğaz'a uzanan bir şehirde geçer."
+    },
+    "verification": "unverified",
+    "music": [
+      {
+        "title": "Ferahfeza Âyini",
+        "artist": "Dede Efendi",
+        "note": "The Mevlevi composition at the heart of Tanpınar's novel A Mind at Peace (Huzur).",
+        "tr": {
+          "note": "Tanpınar'ın Huzur romanının merkezindeki Mevlevî bestesi."
+        }
+      }
+    ]
+  },
+  {
+    "id": "s_pamuk",
+    "kind": "person",
+    "fields": [
+      "writer"
+    ],
+    "era": "1945+",
+    "cities": [
+      "Kars",
+      "Istanbul"
+    ],
+    "placeIds": [
+      "p_kars_ani",
+      "p_masumiyet"
+    ],
+    "avatar": "OP",
+    "title": "Orhan Pamuk",
+    "subtitle": "Writer, Nobel 2006 · b. 1952",
+    "description": "Pamuk's Snow is set in Kars, while The Museum of Innocence became a real museum in Çukurcuma, Istanbul.",
+    "tr": {
+      "title": "Orhan Pamuk",
+      "subtitle": "Yazar, Nobel 2006 · d. 1952",
+      "description": "Pamuk'un Kar romanı Kars'ta geçer; Masumiyet Müzesi ise İstanbul Çukurcuma'da gerçek bir müzeye dönüştü."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_kar",
+    "kind": "work",
+    "fields": [],
+    "era": "1945+",
+    "cities": [
+      "Kars"
+    ],
+    "placeIds": [
+      "p_kars_ani"
+    ],
+    "avatar": "📖",
+    "title": "Snow",
+    "subtitle": "Orhan Pamuk · 2002",
+    "description": "The poet Ka's walks through snowbound Kars: a novel where city, identity and poetry meet.",
+    "tr": {
+      "title": "Kar",
+      "subtitle": "Orhan Pamuk · 2002",
+      "description": "Ka'nın karlı Kars sokaklarındaki yürüyüşleri. Şehir, kimlik ve şiirin kesiştiği roman."
+    },
+    "verification": "unverified",
+    "workType": "book"
+  },
+  {
+    "id": "s_huzur",
+    "kind": "work",
+    "fields": [],
+    "era": "1945+",
+    "cities": [
+      "Istanbul"
+    ],
+    "placeIds": [
+      "p_beyazit",
+      "p_cicek"
+    ],
+    "avatar": "📖",
+    "title": "A Mind at Peace",
+    "subtitle": "Ahmet Hamdi Tanpınar · 1949",
+    "description": "Tanpınar's love letter to Istanbul, following Mümtaz and Nuran through the city.",
+    "tr": {
+      "title": "Huzur",
+      "subtitle": "Ahmet Hamdi Tanpınar · 1949",
+      "description": "Tanpınar'ın İstanbul'a aşk romanı. Mümtaz ve Nuran'ın bir gün boyunca şehirde yürüyüşleri eşliğinde."
+    },
+    "verification": "unverified",
+    "workType": "book",
+    "music": [
+      {
+        "title": "Ferahfeza Âyini",
+        "artist": "Dede Efendi",
+        "note": "Mümtaz and Nuran's love unfolds around this work.",
+        "tr": {
+          "note": "Mümtaz ile Nuran'ın aşkı bu eserin etrafında gelişir."
+        }
+      }
+    ]
+  },
+  {
+    "id": "s_picasso",
+    "kind": "person",
+    "fields": [
+      "painter"
+    ],
+    "era": "1900-1945",
+    "cities": [
+      "Paris",
+      "Barcelona",
+      "Madrid"
+    ],
+    "placeIds": [
+      "p_bateau",
+      "p_els_quatre",
+      "p_museupicasso",
+      "p_reinasofia"
+    ],
+    "avatar": "PP",
+    "title": "Pablo Picasso",
+    "subtitle": "Painter · 1881–1973",
+    "description": "Young Picasso held his first solo exhibition at Els Quatre Gats in Barcelona in 1900. In Paris he worked at the Bateau-Lavoir studios in Montmartre, where he painted Les Demoiselles d'Avignon.",
+    "tr": {
+      "title": "Pablo Picasso",
+      "subtitle": "Ressam · 1881–1973",
+      "description": "Genç Picasso ilk kişisel sergisini 1900'de Barselona'daki Els Quatre Gats'ta açtı. Paris'te Montmartre'daki Bateau-Lavoir atölyelerinde çalıştı ve 'Avignonlu Kızlar'ı burada yaptı."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_tolstoy",
+    "kind": "person",
+    "fields": [
+      "writer"
+    ],
+    "era": "19c",
+    "cities": [
+      "Moscow"
+    ],
+    "placeIds": [
+      "p_tolstoy_estate"
+    ],
+    "avatar": "LT",
+    "title": "Leo Tolstoy",
+    "subtitle": "Writer · 1828–1910",
+    "description": "Tolstoy spent his winters in this Moscow house from 1882 to 1901 and wrote Resurrection and The Death of Ivan Ilyich here.",
+    "tr": {
+      "title": "Lev Tolstoy",
+      "subtitle": "Yazar · 1828–1910",
+      "description": "Tolstoy 1882–1901 arasında kışlarını Moskova'daki bu evde geçirdi; 'Diriliş' ve 'İvan İlyiç'in Ölümü'nü burada yazdı."
+    },
+    "verification": "unverified",
+    "music": [
+      {
+        "title": "Violin Sonata No. 9 'Kreutzer'",
+        "artist": "Ludwig van Beethoven",
+        "note": "Tolstoy named his 1889 novella The Kreutzer Sonata after this piece.",
+        "tr": {
+          "note": "Tolstoy 1889 tarihli Kreutzer Sonat adlı uzun öyküsünü bu esere atfen adlandırdı."
+        }
+      }
+    ]
+  },
+  {
+    "id": "s_dostoevsky",
+    "kind": "person",
+    "fields": [
+      "writer"
+    ],
+    "era": "19c",
+    "cities": [
+      "Saint Petersburg"
+    ],
+    "placeIds": [
+      "p_literaturnoye",
+      "p_nevsky",
+      "p_sennaya"
+    ],
+    "avatar": "FD",
+    "title": "Fyodor Dostoevsky",
+    "subtitle": "Writer · 1821–1881",
+    "description": "Saint Petersburg was the centre of Dostoevsky's life and fiction. Crime and Punishment follows real streets and squares of the city.",
+    "tr": {
+      "title": "Fyodor Dostoyevski",
+      "subtitle": "Yazar · 1821–1881",
+      "description": "Dostoyevski'nin St. Petersburg'u hem kişisel hem edebi hayatının merkeziydi. Suç ve Ceza'nın neredeyse her sahnesi gerçek sokak adlarıyla yazıldı."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_suc_ceza",
+    "kind": "work",
+    "fields": [],
+    "era": "19c",
+    "cities": [
+      "Saint Petersburg"
+    ],
+    "placeIds": [
+      "p_nevsky",
+      "p_sennaya",
+      "p_literaturnoye"
+    ],
+    "avatar": "📖",
+    "title": "Crime and Punishment",
+    "subtitle": "Fyodor Dostoevsky · 1866",
+    "description": "Raskolnikov's feverish wanderings through Saint Petersburg. Walking Nevsky Prospekt and Sennaya Square today you can still feel the novel.",
+    "tr": {
+      "title": "Suç ve Ceza",
+      "subtitle": "Fyodor Dostoyevski · 1866",
+      "description": "Raskolnikov'un St. Petersburg sokaklarındaki kabusu. Nevsky Prospekt ve Sennaya Meydanı'nı bugün yürürken romanı hissedebilirsiniz."
+    },
+    "verification": "unverified",
+    "workType": "book"
+  },
+  {
+    "id": "s_camus",
+    "kind": "person",
+    "fields": [
+      "writer",
+      "thinker"
+    ],
+    "era": "1900-1945",
+    "cities": [
+      "Paris"
+    ],
+    "placeIds": [
+      "p_deux_palais",
+      "p_pantheon_area"
+    ],
+    "avatar": "AC",
+    "title": "Albert Camus",
+    "subtitle": "Writer, Nobel 1957 · 1913–1960",
+    "description": "In post-war Paris Camus moved in the Saint-Germain circles of Sartre and Beauvoir; Brasserie Lipp was one of the neighbourhood's literary tables.",
+    "tr": {
+      "title": "Albert Camus",
+      "subtitle": "Yazar, Nobel 1957 · 1913–1960",
+      "description": "Camus savaş sonrası Paris'inde Sartre ve Beauvoir'ın Saint-Germain çevresinde bulundu; Brasserie Lipp mahallenin edebiyat masalarından biriydi."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_borges",
+    "kind": "person",
+    "fields": [
+      "writer",
+      "poet"
+    ],
+    "era": "1900-1945",
+    "cities": [
+      "Buenos Aires"
+    ],
+    "placeIds": [
+      "p_cafe_tortoni",
+      "p_recoleta"
+    ],
+    "avatar": "JB",
+    "title": "Jorge Luis Borges",
+    "subtitle": "Writer · 1899–1986",
+    "description": "Borges was a regular at Café Tortoni, Buenos Aires' oldest café. Recoleta Cemetery, where his family is buried, inspired one of his early poems.",
+    "tr": {
+      "title": "Jorge Luis Borges",
+      "subtitle": "Yazar · 1899–1986",
+      "description": "Borges, Buenos Aires'in en eski kafesi Tortoni'nin müdavimlerindendi. Ailesinin gömülü olduğu Recoleta Mezarlığı ilk şiirlerinden birine ilham verdi."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_maradona",
+    "kind": "person",
+    "fields": [
+      "athlete"
+    ],
+    "era": "1945+",
+    "cities": [
+      "Buenos Aires",
+      "Naples"
+    ],
+    "placeIds": [
+      "p_bombonera",
+      "p_maradona_mural",
+      "p_stadio_maradona"
+    ],
+    "avatar": "DM",
+    "title": "Diego Maradona",
+    "subtitle": "Footballer · 1960–2020",
+    "description": "Maradona played for Boca Juniors at La Bombonera, the club he supported as a boy and called home.",
+    "tr": {
+      "title": "Diego Maradona",
+      "subtitle": "Futbolcu · 1960–2020",
+      "description": "Maradona çocukluğundan beri tuttuğu Boca Juniors formasıyla La Bombonera'da oynadı ve burayı hep evi saydı."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_pele",
+    "kind": "person",
+    "fields": [
+      "athlete"
+    ],
+    "era": "1945+",
+    "cities": [
+      "Rio de Janeiro"
+    ],
+    "placeIds": [
+      "p_maracana"
+    ],
+    "avatar": "PE",
+    "title": "Pelé",
+    "subtitle": "Footballer · 1940–2022",
+    "description": "Pelé scored the 1,000th goal of his career at the Maracanã in November 1969.",
+    "tr": {
+      "title": "Pelé",
+      "subtitle": "Futbolcu · 1940–2022",
+      "description": "Pelé kariyerinin 1000. golünü Kasım 1969'da Maracanã'da attı."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_amelie",
+    "kind": "work",
+    "fields": [],
+    "era": "1945+",
+    "cities": [
+      "Paris"
+    ],
+    "placeIds": [
+      "p_amelie_cafe"
+    ],
+    "avatar": "🎬",
+    "title": "Amélie",
+    "subtitle": "Jean-Pierre Jeunet · 2001",
+    "description": "Set in the narrow streets of Montmartre, the film made Café des 2 Moulins world-famous.",
+    "tr": {
+      "title": "Amélie",
+      "subtitle": "Jean-Pierre Jeunet · 2001",
+      "description": "Montmartre'ın dar sokaklarında geçen film, Café des 2 Moulins'i dünyaca ünlü yaptı."
+    },
+    "verification": "unverified",
+    "workType": "film",
+    "music": [
+      {
+        "title": "Comptine d'un autre été",
+        "artist": "Yann Tiersen",
+        "note": "The film's best-known piano theme.",
+        "tr": {
+          "note": "Filmin en bilinen piyano teması."
+        }
+      }
+    ]
+  },
+  {
+    "id": "s_godfather",
+    "kind": "work",
+    "fields": [],
+    "era": "1945+",
+    "cities": [
+      "Savoca"
+    ],
+    "placeIds": [
+      "p_corleone_church"
+    ],
+    "avatar": "🎬",
+    "title": "The Godfather",
+    "subtitle": "Francis Ford Coppola · 1972",
+    "description": "The Sicilian scenes were filmed in the village of Savoca, where Bar Vitelli still looks like a film set.",
+    "tr": {
+      "title": "The Godfather",
+      "subtitle": "Francis Ford Coppola · 1972",
+      "description": "Sicilya sahneleri Savoca köyünde çekildi; Bar Vitelli bugün hâlâ bir film seti gibi duruyor."
+    },
+    "verification": "unverified",
+    "workType": "film",
+    "music": [
+      {
+        "title": "Love Theme from The Godfather",
+        "artist": "Nino Rota",
+        "note": "The film's famous theme.",
+        "tr": {
+          "note": "Filmin ünlü teması."
+        }
+      }
+    ]
+  },
+  {
+    "id": "s_lost",
+    "kind": "work",
+    "fields": [],
+    "era": "1945+",
+    "cities": [
+      "Tokyo"
+    ],
+    "placeIds": [
+      "p_park_hyatt"
+    ],
+    "avatar": "🎬",
+    "title": "Lost in Translation",
+    "subtitle": "Sofia Coppola · 2003",
+    "description": "Bob and Charlotte meet in the New York Bar on the 52nd floor of the Park Hyatt Tokyo, above the city's neon.",
+    "tr": {
+      "title": "Lost in Translation",
+      "subtitle": "Sofia Coppola · 2003",
+      "description": "Bob ile Charlotte, Park Hyatt Tokyo'nun 52. katındaki New York Bar'da, şehrin neon ışıklarının üzerinde tanışır."
+    },
+    "verification": "unverified",
+    "workType": "film"
+  },
+  {
+    "id": "s_mahfouz",
+    "kind": "person",
+    "fields": [
+      "writer"
+    ],
+    "era": "1945+",
+    "cities": [
+      "Cairo"
+    ],
+    "placeIds": [
+      "p_fishawi",
+      "p_khan_khalili"
+    ],
+    "avatar": "NM",
+    "title": "Naguib Mahfouz",
+    "subtitle": "Writer, Nobel 1988 · 1911–2006",
+    "description": "For decades Mahfouz was a regular at El Fishawy café. The alleys of Khan el-Khalili and old Cairo fill his novels.",
+    "tr": {
+      "title": "Naguib Mahfouz",
+      "subtitle": "Yazar, Nobel 1988 · 1911–2006",
+      "description": "Mahfouz on yıllar boyunca Fishawi kafesinin müdavimiydi. Khan el-Khalili'nin ve eski Kahire'nin sokakları romanlarını doldurur."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_cairo_trilogy",
+    "kind": "work",
+    "fields": [],
+    "era": "1945+",
+    "cities": [
+      "Cairo"
+    ],
+    "placeIds": [
+      "p_khan_khalili",
+      "p_fishawi"
+    ],
+    "avatar": "📖",
+    "title": "The Cairo Trilogy",
+    "subtitle": "Naguib Mahfouz · 1956–57",
+    "description": "Three generations of a Cairo family, set in the old city around Khan el-Khalili. Mahfouz's masterpiece.",
+    "tr": {
+      "title": "Kahire Üçlemesi",
+      "subtitle": "Naguib Mahfouz · 1956–57",
+      "description": "Üç nesli anlatan roman Khan el-Khalili'nin labirent sokaklarında geçiyor. Mahfouz'un en büyük başarısı."
+    },
+    "verification": "unverified",
+    "workType": "book"
+  },
+  {
+    "id": "s_ulysses",
+    "kind": "work",
+    "fields": [],
+    "era": "1900-1945",
+    "cities": [
+      "Dublin"
+    ],
+    "placeIds": [
+      "p_davy_byrnes",
+      "p_merrion_square",
+      "p_joyce_tower"
+    ],
+    "avatar": "📖",
+    "title": "Ulysses",
+    "subtitle": "James Joyce · 1922",
+    "description": "Set in Dublin on 16 June 1904. Bloom's gorgonzola sandwich and glass of burgundy at Davy Byrne's is re-enacted every year on Bloomsday.",
+    "tr": {
+      "title": "Ulysses",
+      "subtitle": "James Joyce · 1922",
+      "description": "16 Haziran 1904'te Dublin'de geçen roman. Bloom'un Davy Byrne'deki öğle yemeği sahnesinden Merrion Square'e uzanan güzergah bugün \"Bloomsday\" turlarında yürünüyor."
+    },
+    "verification": "unverified",
+    "workType": "book",
+    "music": [
+      {
+        "title": "Là ci darem la mano",
+        "artist": "W. A. Mozart",
+        "note": "Molly Bloom is rehearsing this duet from Don Giovanni.",
+        "tr": {
+          "note": "Molly Bloom, Don Giovanni'deki bu düeti çalışmaktadır."
+        }
+      },
+      {
+        "title": "Love's Old Sweet Song",
+        "artist": "James Lynam Molloy",
+        "note": "The other song on Molly's concert programme.",
+        "tr": {
+          "note": "Molly'nin konser programındaki diğer şarkı."
+        }
+      }
+    ]
+  },
+  {
+    "id": "s_garcia",
+    "kind": "person",
+    "fields": [
+      "writer"
+    ],
+    "era": "1945+",
+    "cities": [
+      "Buenos Aires"
+    ],
+    "placeIds": [
+      "p_cafe_tortoni"
+    ],
+    "avatar": "GG",
+    "title": "Gabriel García Márquez",
+    "subtitle": "Writer, Nobel 1982 · 1927–2014",
+    "description": "One Hundred Years of Solitude was first published in Buenos Aires in 1967. García Márquez then lived in Barcelona until 1975, at the heart of the Latin American literary boom.",
+    "tr": {
+      "title": "Gabriel García Márquez",
+      "subtitle": "Yazar, Nobel 1982 · 1927–2014",
+      "description": "'Yüzyıllık Yalnızlık' ilk kez 1967'de Buenos Aires'te yayımlandı. García Márquez ardından 1975'e kadar Barselona'da, Latin Amerika edebiyat patlamasının merkezinde yaşadı."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_gaudi",
+    "kind": "person",
+    "fields": [
+      "architect"
+    ],
+    "era": "19c",
+    "cities": [
+      "Barcelona"
+    ],
+    "placeIds": [
+      "p_sagrada",
+      "p_els_quatre",
+      "p_parkguell",
+      "p_casabatllo"
+    ],
+    "avatar": "AG",
+    "title": "Antoni Gaudí",
+    "subtitle": "Architect · 1852–1926",
+    "description": "Gaudí devoted his last decades to the Sagrada Família, living in his workshop on site in his final months. He lived in Park Güell from 1906 to 1925.",
+    "tr": {
+      "title": "Antoni Gaudí",
+      "subtitle": "Mimar · 1852–1926",
+      "description": "Gaudí son yıllarını Sagrada Família'ya adadı; son aylarında şantiyedeki atölyesinde yaşadı. 1906–1925 arasında Park Güell'deki evde oturdu."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_wilde",
+    "kind": "person",
+    "fields": [
+      "writer"
+    ],
+    "era": "19c",
+    "cities": [
+      "Dublin",
+      "Paris"
+    ],
+    "placeIds": [
+      "p_merrion_square",
+      "p_perelachaise"
+    ],
+    "avatar": "OW",
+    "title": "Oscar Wilde",
+    "subtitle": "Writer and playwright · 1854–1900",
+    "description": "Wilde grew up at No. 1 Merrion Square in Dublin. His colourful statue lounges in the park opposite.",
+    "tr": {
+      "title": "Oscar Wilde",
+      "subtitle": "Yazar, oyun yazarı · 1854–1900",
+      "description": "Wilde, Dublin'de Merrion Square 1 numarada büyüdü. Karşıdaki parkta renkli heykeli uzanır."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_lennon",
+    "kind": "person",
+    "fields": [
+      "musician"
+    ],
+    "era": "1945+",
+    "cities": [
+      "New York"
+    ],
+    "placeIds": [
+      "p_central_park_bench"
+    ],
+    "avatar": "JL",
+    "title": "John Lennon",
+    "subtitle": "Musician · 1940–1980",
+    "description": "Lennon spent his last years at the Dakota, across from Central Park. The Strawberry Fields memorial was created in his honour.",
+    "tr": {
+      "title": "John Lennon",
+      "subtitle": "Müzisyen · 1940–1980",
+      "description": "Lennon son yıllarını Dakota Binası'nda geçirdi, her gün Central Park'a çıkardı. Strawberry Fields anıt alanı onun için yapıldı."
+    },
+    "verification": "unverified",
+    "music": [
+      {
+        "title": "Imagine",
+        "artist": "John Lennon",
+        "note": "His best-known solo song (1971).",
+        "tr": {
+          "note": "En bilinen solo şarkısı (1971)."
+        }
+      }
+    ]
+  },
+  {
+    "id": "s_twain",
+    "kind": "person",
+    "fields": [
+      "writer"
+    ],
+    "era": "19c",
+    "cities": [
+      "New York"
+    ],
+    "placeIds": [
+      "p_chelsea_hotel"
+    ],
+    "avatar": "MT",
+    "title": "Mark Twain",
+    "subtitle": "Writer · 1835–1910",
+    "description": "Twain spent his later years in New York. The Hotel Chelsea counts him among its early guests.",
+    "tr": {
+      "title": "Mark Twain",
+      "subtitle": "Yazar · 1835–1910",
+      "description": "Twain son yıllarını New York'ta geçirdi. Hotel Chelsea onu ilk dönem konukları arasında sayar."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_whitman",
+    "kind": "person",
+    "fields": [
+      "poet"
+    ],
+    "era": "19c",
+    "cities": [
+      "New York"
+    ],
+    "placeIds": [
+      "p_brooklyn_bridge"
+    ],
+    "avatar": "WW",
+    "title": "Walt Whitman",
+    "subtitle": "Poet · 1819–1892",
+    "description": "Before the bridge existed, Whitman celebrated the ferry ride between Brooklyn and Manhattan in 'Crossing Brooklyn Ferry' (1856). Today you can make the same crossing on foot over Brooklyn Bridge.",
+    "tr": {
+      "title": "Walt Whitman",
+      "subtitle": "Şair · 1819–1892",
+      "description": "Köprü yokken Whitman, Brooklyn ile Manhattan arasındaki feribot yolculuğunu 'Crossing Brooklyn Ferry' (1856) şiirinde anlattı. Bugün aynı geçişi Brooklyn Köprüsü'nden yürüyerek yapabilirsiniz."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_parker",
+    "kind": "person",
+    "fields": [
+      "musician"
+    ],
+    "era": "1900-1945",
+    "cities": [
+      "New York"
+    ],
+    "placeIds": [
+      "p_mintons"
+    ],
+    "avatar": "CP",
+    "title": "Charlie Parker",
+    "subtitle": "Jazz musician · 1920–1955",
+    "description": "Known as Bird, Parker joined the late-night jam sessions at Minton's Playhouse in Harlem, where bebop was born.",
+    "tr": {
+      "title": "Charlie Parker",
+      "subtitle": "Caz müzisyeni · 1920–1955",
+      "description": "'Bird' lakaplı Parker, bebop'un doğduğu Harlem'deki Minton's Playhouse'un gece jam seanslarına katılırdı."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_keats",
+    "kind": "person",
+    "fields": [
+      "poet"
+    ],
+    "era": "19c",
+    "cities": [
+      "Rome"
+    ],
+    "placeIds": [
+      "p_antico",
+      "p_spanish_steps"
+    ],
+    "avatar": "JK",
+    "title": "John Keats",
+    "subtitle": "Poet · 1795–1821",
+    "description": "Keats came to Rome in 1820 hoping to recover from tuberculosis and died in a house at the foot of the Spanish Steps, a few steps from Antico Caffè Greco.",
+    "tr": {
+      "title": "John Keats",
+      "subtitle": "Şair · 1795–1821",
+      "description": "Keats 1820'de tüberkülozdan kurtulma umuduyla Roma'ya geldi ve İspanyol Merdivenleri'nin dibindeki evde, Antico Caffè Greco'ya birkaç adım mesafede öldü."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_goethe",
+    "kind": "person",
+    "fields": [
+      "poet",
+      "writer"
+    ],
+    "era": "pre1800",
+    "cities": [
+      "Rome",
+      "Frankfurt",
+      "Leipzig"
+    ],
+    "placeIds": [
+      "p_antico",
+      "p_goethehaus",
+      "p_auerbach"
+    ],
+    "avatar": "GW",
+    "title": "Johann Wolfgang von Goethe",
+    "subtitle": "Poet and writer · 1749–1832",
+    "description": "During his Italian journey (1786–88) Goethe lived in Rome on Via del Corso and was among the foreign artists who gathered at Antico Caffè Greco.",
+    "tr": {
+      "title": "Johann Wolfgang von Goethe",
+      "subtitle": "Şair, yazar · 1749–1832",
+      "description": "İtalya yolculuğunda (1786–88) Goethe Roma'da Via del Corso'da yaşadı ve Antico Caffè Greco'da toplanan yabancı sanatçılar arasındaydı."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_fellini",
+    "kind": "work",
+    "fields": [],
+    "era": "1945+",
+    "cities": [
+      "Rome"
+    ],
+    "placeIds": [
+      "p_trastevere",
+      "p_antico"
+    ],
+    "avatar": "🎬",
+    "title": "Roma",
+    "subtitle": "Federico Fellini · 1972",
+    "description": "Fellini's semi-autobiographical portrait of Rome treats the city as a character; the Trastevere festival scenes are among its best known.",
+    "tr": {
+      "title": "Roma",
+      "subtitle": "Federico Fellini · 1972",
+      "description": "Fellini'nin yarı otobiyografik Roma portresi şehri bir karakter gibi kullanır; Trastevere'deki sokak festivali sahneleri en bilinenlerindendir."
+    },
+    "verification": "unverified",
+    "workType": "film",
+    "music": [
+      {
+        "title": "La Dolce Vita (score)",
+        "artist": "Nino Rota",
+        "note": "Rota scored almost all of Fellini's films.",
+        "tr": {
+          "note": "Rota, Fellini'nin neredeyse bütün filmlerinin müziğini yaptı."
+        }
+      }
+    ]
+  },
+  {
+    "id": "s_vangogh",
+    "kind": "person",
+    "fields": [
+      "painter"
+    ],
+    "era": "19c",
+    "cities": [
+      "Arles",
+      "Saint-Rémy-de-Provence",
+      "Auvers-sur-Oise",
+      "Amsterdam"
+    ],
+    "placeIds": [
+      "p_cafe_vangogh",
+      "p_saintpaul",
+      "p_ravoux",
+      "p_vangoghmuseum"
+    ],
+    "avatar": "VG",
+    "title": "Vincent van Gogh",
+    "subtitle": "Painter · 1853–1890",
+    "description": "He painted his best-known works in the last two years of his life in the south of France. The café in Arles, the asylum in Saint-Rémy and the inn at Auvers mark that journey.",
+    "tr": {
+      "title": "Vincent van Gogh",
+      "subtitle": "Ressam · 1853–1890",
+      "description": "En ünlü eserlerini hayatının son iki yılında Güney Fransa'da üretti. Arles'daki kafe, Saint-Rémy'deki hastane ve Auvers'deki han bu dönemin durakları."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_klimt",
+    "kind": "person",
+    "fields": [
+      "painter"
+    ],
+    "era": "19c",
+    "cities": [
+      "Vienna"
+    ],
+    "placeIds": [
+      "p_cafemuseum",
+      "p_belvedere"
+    ],
+    "avatar": "GK",
+    "title": "Gustav Klimt",
+    "subtitle": "Painter · 1862–1918",
+    "description": "A founder of the Vienna Secession. He met fellow artists at Café Museum; his gilded masterpiece The Kiss hangs in the Belvedere.",
+    "tr": {
+      "title": "Gustav Klimt",
+      "subtitle": "Ressam · 1862–1918",
+      "description": "Viyana Secession'ın kurucularından. Café Museum'da sanatçı dostlarıyla buluşurdu; altın varaklı 'Öpücük' Belvedere'de."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_monet",
+    "kind": "person",
+    "fields": [
+      "painter"
+    ],
+    "era": "19c",
+    "cities": [
+      "Giverny",
+      "Paris"
+    ],
+    "placeIds": [
+      "p_giverny",
+      "p_orangerie"
+    ],
+    "avatar": "CM",
+    "title": "Claude Monet",
+    "subtitle": "Painter · 1840–1926",
+    "description": "The founder of Impressionism spent the last 43 years of his life painting his own garden at Giverny.",
+    "tr": {
+      "title": "Claude Monet",
+      "subtitle": "Ressam · 1840–1926",
+      "description": "İzlenimciliğin kurucusu. Hayatının son 43 yılını Giverny'deki bahçesini resmederek geçirdi."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_hopper",
+    "kind": "person",
+    "fields": [
+      "painter"
+    ],
+    "era": "1900-1945",
+    "cities": [
+      "New York",
+      "Chicago"
+    ],
+    "placeIds": [
+      "p_hopper_studio",
+      "p_artinstitute"
+    ],
+    "avatar": "EH",
+    "title": "Edward Hopper",
+    "subtitle": "Painter · 1882–1967",
+    "description": "The painter of urban solitude worked for 54 years in his top-floor studio on Washington Square.",
+    "tr": {
+      "title": "Edward Hopper",
+      "subtitle": "Ressam · 1882–1967",
+      "description": "Amerikan şehir yalnızlığının ressamı. 54 yıl boyunca Washington Square'deki atölyesinde çalıştı."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_dali",
+    "kind": "person",
+    "fields": [
+      "painter"
+    ],
+    "era": "1945+",
+    "cities": [
+      "Cadaqués",
+      "Madrid"
+    ],
+    "placeIds": [
+      "p_portlligat",
+      "p_residencia"
+    ],
+    "avatar": "SD",
+    "title": "Salvador Dalí",
+    "subtitle": "Painter · 1904–1989",
+    "description": "Surrealism's most famous face. His house in the bay of Portlligat was both home and studio.",
+    "tr": {
+      "title": "Salvador Dalí",
+      "subtitle": "Ressam · 1904–1989",
+      "description": "Gerçeküstücülüğün en tanınan yüzü. Portlligat koyundaki evi hem yuvası hem atölyesiydi."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_osmanhamdi",
+    "kind": "person",
+    "fields": [
+      "painter"
+    ],
+    "era": "19c",
+    "cities": [
+      "Istanbul",
+      "Gebze"
+    ],
+    "placeIds": [
+      "p_pera_muzesi",
+      "p_osmanhamdi_ev"
+    ],
+    "avatar": "OH",
+    "title": "Osman Hamdi Bey",
+    "subtitle": "Painter and archaeologist · 1842–1910",
+    "description": "A pioneer of Turkish painting and founder of the Istanbul Archaeology Museums and the Academy of Fine Arts.",
+    "tr": {
+      "title": "Osman Hamdi Bey",
+      "subtitle": "Ressam, arkeolog · 1842–1910",
+      "description": "Türk resminin öncülerinden; İstanbul Arkeoloji Müzesi'nin ve Sanayi-i Nefise Mektebi'nin kurucusu."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_mozart",
+    "kind": "person",
+    "fields": [
+      "musician"
+    ],
+    "era": "pre1800",
+    "cities": [
+      "Salzburg",
+      "Vienna",
+      "Prague"
+    ],
+    "placeIds": [
+      "p_mozart_geburtshaus",
+      "p_mozarthaus",
+      "p_estates"
+    ],
+    "avatar": "WA",
+    "title": "Wolfgang Amadeus Mozart",
+    "subtitle": "Composer · 1756–1791",
+    "description": "Born in Salzburg, he spent his most productive years in Vienna. Both houses are museums today.",
+    "tr": {
+      "title": "Wolfgang Amadeus Mozart",
+      "subtitle": "Besteci · 1756–1791",
+      "description": "Salzburg'da doğdu, en verimli yıllarını Viyana'da geçirdi. Her iki ev de bugün müze."
+    },
+    "verification": "unverified",
+    "music": [
+      {
+        "title": "Don Giovanni",
+        "artist": "W. A. Mozart",
+        "note": "Premiered in 1787 at Prague's Estates Theatre, which still stands.",
+        "tr": {
+          "note": "1787'de, bugün hâlâ ayakta olan Prag'daki Stavovské Divadlo'da ilk kez sahnelendi."
+        }
+      }
+    ]
+  },
+  {
+    "id": "s_beethoven",
+    "kind": "person",
+    "fields": [
+      "musician"
+    ],
+    "era": "pre1800",
+    "cities": [
+      "Vienna"
+    ],
+    "placeIds": [
+      "p_pasqualati"
+    ],
+    "avatar": "LB",
+    "title": "Ludwig van Beethoven",
+    "subtitle": "Composer · 1770–1827",
+    "description": "Beethoven spent most of his life in Vienna and moved house dozens of times there.",
+    "tr": {
+      "title": "Ludwig van Beethoven",
+      "subtitle": "Besteci · 1770–1827",
+      "description": "Hayatının büyük bölümünü Viyana'da geçirdi ve şehirde onlarca kez ev değiştirdi."
+    },
+    "verification": "unverified",
+    "music": [
+      {
+        "title": "Symphony No. 9 'Ode to Joy'",
+        "artist": "Ludwig van Beethoven",
+        "note": "Premiered in Vienna in 1824, when Beethoven was almost completely deaf.",
+        "tr": {
+          "note": "1824'te Viyana'da, Beethoven neredeyse tamamen sağırken ilk kez çalındı."
+        }
+      }
+    ]
+  },
+  {
+    "id": "s_beatles",
+    "kind": "person",
+    "fields": [
+      "musician"
+    ],
+    "era": "1945+",
+    "cities": [
+      "Liverpool",
+      "London"
+    ],
+    "placeIds": [
+      "p_cavern",
+      "p_abbeyroad"
+    ],
+    "avatar": "B",
+    "title": "The Beatles",
+    "subtitle": "Band · 1960–1970",
+    "description": "From a small basement club in Liverpool to the world: a story that runs from the Cavern Club to Abbey Road.",
+    "tr": {
+      "title": "The Beatles",
+      "subtitle": "Müzik grubu · 1960–1970",
+      "description": "Liverpool'daki küçük bir bodrum kulübünden dünyaya yayılan grup. Cavern Club'dan Abbey Road'a uzanan bir hikâye."
+    },
+    "verification": "unverified",
+    "music": [
+      {
+        "title": "Penny Lane",
+        "artist": "The Beatles",
+        "note": "A real Liverpool street from the band's childhood.",
+        "tr": {
+          "note": "Grubun çocukluğundan gerçek bir Liverpool sokağı."
+        }
+      },
+      {
+        "title": "Strawberry Fields Forever",
+        "artist": "The Beatles",
+        "note": "Named after a Salvation Army children's home in Liverpool.",
+        "tr": {
+          "note": "Adını Liverpool'daki bir Kurtuluş Ordusu çocuk yurdundan alır."
+        }
+      }
+    ]
+  },
+  {
+    "id": "s_zekimuren",
+    "kind": "person",
+    "fields": [
+      "musician"
+    ],
+    "era": "1945+",
+    "cities": [
+      "Bodrum"
+    ],
+    "placeIds": [
+      "p_zekimuren"
+    ],
+    "avatar": "ZM",
+    "title": "Zeki Müren",
+    "subtitle": "Singer and composer · 1931–1996",
+    "description": "The 'Sun of Art' spent his final years at his house in Bodrum.",
+    "tr": {
+      "title": "Zeki Müren",
+      "subtitle": "Ses sanatçısı, besteci · 1931–1996",
+      "description": "'Sanat Güneşi' Zeki Müren son yıllarını Bodrum'daki evinde geçirdi."
+    },
+    "verification": "unverified",
+    "music": [
+      {
+        "title": "Elbet Bir Gün Buluşacağız",
+        "artist": "Zeki Müren",
+        "note": "One of the best-loved songs in his repertoire.",
+        "tr": {
+          "note": "Repertuvarının en sevilen şarkılarından biri."
+        }
+      }
+    ]
+  },
+  {
+    "id": "s_sartre",
+    "kind": "person",
+    "fields": [
+      "thinker",
+      "writer"
+    ],
+    "era": "1900-1945",
+    "cities": [
+      "Paris"
+    ],
+    "placeIds": [
+      "p_flore",
+      "p_deuxmagots"
+    ],
+    "avatar": "JS",
+    "title": "Jean-Paul Sartre",
+    "subtitle": "Philosopher and writer · 1905–1980",
+    "description": "During the war Sartre used Café de Flore almost as his office, writing there for hours alongside Simone de Beauvoir.",
+    "tr": {
+      "title": "Jean-Paul Sartre",
+      "subtitle": "Filozof, yazar · 1905–1980",
+      "description": "Savaş yıllarında Café de Flore'u adeta çalışma odası olarak kullandı; Simone de Beauvoir ile saatlerce burada yazardı."
+    },
+    "verification": "unverified",
+    "music": [
+      {
+        "title": "Some of These Days",
+        "artist": "Sophie Tucker",
+        "note": "The ragtime record Roquentin listens to in Nausea.",
+        "tr": {
+          "note": "Bulantı'da Roquentin'in dinlediği ragtime plağı."
+        }
+      }
+    ]
+  },
+  {
+    "id": "s_beauvoir",
+    "kind": "person",
+    "fields": [
+      "thinker",
+      "writer"
+    ],
+    "era": "1945+",
+    "cities": [
+      "Paris"
+    ],
+    "placeIds": [
+      "p_flore",
+      "p_deuxmagots"
+    ],
+    "avatar": "SB",
+    "title": "Simone de Beauvoir",
+    "subtitle": "Philosopher and writer · 1908–1986",
+    "description": "Author of The Second Sex. The cafés of Saint-Germain-des-Prés were the shared table of Beauvoir and Sartre.",
+    "tr": {
+      "title": "Simone de Beauvoir",
+      "subtitle": "Filozof, yazar · 1908–1986",
+      "description": "'İkinci Cins'in yazarı. Saint-Germain-des-Prés kafeleri onun ve Sartre'ın ortak masasıydı."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_nietzsche",
+    "kind": "person",
+    "fields": [
+      "thinker"
+    ],
+    "era": "19c",
+    "cities": [
+      "Sils Maria"
+    ],
+    "placeIds": [
+      "p_nietzsche_haus"
+    ],
+    "avatar": "FN",
+    "title": "Friedrich Nietzsche",
+    "subtitle": "Philosopher · 1844–1900",
+    "description": "Nietzsche saw his walks in the Engadine valley as the source of his thought, and wrote of Sils Maria as the loveliest corner of the earth.",
+    "tr": {
+      "title": "Friedrich Nietzsche",
+      "subtitle": "Filozof · 1844–1900",
+      "description": "Engadin vadisindeki yürüyüşlerini düşüncesinin kaynağı sayardı. Sils Maria'yı mektuplarında dünyanın en güzel köşesi diye anardı."
+    },
+    "verification": "unverified",
+    "music": [
+      {
+        "title": "Carmen",
+        "artist": "Georges Bizet",
+        "note": "In The Case of Wagner, Nietzsche praised Carmen and said he had heard it twenty times.",
+        "tr": {
+          "note": "Nietzsche Wagner Olayı'nda Carmen'i övdü ve operayı yirmi kez dinlediğini yazdı."
+        }
+      },
+      {
+        "title": "Tristan und Isolde",
+        "artist": "Richard Wagner",
+        "note": "Wagner was his early idol and later his target.",
+        "tr": {
+          "note": "Wagner önce idolü, sonra eleştiri hedefi oldu."
+        }
+      }
+    ]
+  },
+  {
+    "id": "s_sinan",
+    "kind": "person",
+    "fields": [
+      "architect"
+    ],
+    "era": "pre1800",
+    "cities": [
+      "Istanbul",
+      "Edirne"
+    ],
+    "placeIds": [
+      "p_suleymaniye",
+      "p_selimiye"
+    ],
+    "avatar": "MS",
+    "title": "Mimar Sinan",
+    "subtitle": "Architect · c. 1490–1588",
+    "description": "Chief architect of the Ottoman Empire, credited with more than 300 buildings. He called the Süleymaniye his journeyman work and the Selimiye his masterpiece.",
+    "tr": {
+      "title": "Mimar Sinan",
+      "subtitle": "Mimar · y. 1490–1588",
+      "description": "Osmanlı'nın baş mimarı. 300'ü aşkın yapı inşa etti; Süleymaniye'yi kalfalık, Selimiye'yi ustalık eseri saydı."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_lecorbusier",
+    "kind": "person",
+    "fields": [
+      "architect"
+    ],
+    "era": "1900-1945",
+    "cities": [
+      "Poissy"
+    ],
+    "placeIds": [
+      "p_savoye"
+    ],
+    "avatar": "LC",
+    "title": "Le Corbusier",
+    "subtitle": "Architect · 1887–1965",
+    "description": "A pioneer of modern architecture. Villa Savoye embodies his 'five points of a new architecture'.",
+    "tr": {
+      "title": "Le Corbusier",
+      "subtitle": "Mimar · 1887–1965",
+      "description": "Modern mimarinin öncüsü. Villa Savoye, 'yeni mimarinin beş ilkesi'ni somutlaştırır."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_wright",
+    "kind": "person",
+    "fields": [
+      "architect"
+    ],
+    "era": "1900-1945",
+    "cities": [
+      "New York"
+    ],
+    "placeIds": [
+      "p_guggenheim"
+    ],
+    "avatar": "FL",
+    "title": "Frank Lloyd Wright",
+    "subtitle": "Architect · 1867–1959",
+    "description": "One of America's most influential architects. The spiralling Guggenheim was his last great work.",
+    "tr": {
+      "title": "Frank Lloyd Wright",
+      "subtitle": "Mimar · 1867–1959",
+      "description": "Amerika'nın en etkili mimarlarından. Sarmal Guggenheim binası son büyük eseri oldu."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_tesla",
+    "kind": "person",
+    "fields": [
+      "scientist"
+    ],
+    "era": "19c",
+    "cities": [
+      "New York",
+      "Belgrade"
+    ],
+    "placeIds": [
+      "p_new_yorker",
+      "p_bryant_park",
+      "p_tesla_belgrade"
+    ],
+    "avatar": "NT",
+    "title": "Nikola Tesla",
+    "subtitle": "Inventor and engineer · 1856–1943",
+    "description": "A pioneer of alternating-current systems. He spent his last years in New York in a hotel room, devoted to the city's pigeons.",
+    "tr": {
+      "title": "Nikola Tesla",
+      "subtitle": "Mucit, mühendis · 1856–1943",
+      "description": "Alternatif akım sistemlerinin öncüsü. New York'taki son yıllarını bir otel odasında, güvercinlerle ilgilenerek geçirdi."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_darwin",
+    "kind": "person",
+    "fields": [
+      "scientist"
+    ],
+    "era": "19c",
+    "cities": [
+      "London"
+    ],
+    "placeIds": [
+      "p_downhouse",
+      "p_westminster"
+    ],
+    "avatar": "CD",
+    "title": "Charles Darwin",
+    "subtitle": "Naturalist · 1809–1882",
+    "description": "The father of evolutionary theory refined his ideas on the 'thinking path' in the garden of Down House.",
+    "tr": {
+      "title": "Charles Darwin",
+      "subtitle": "Doğa bilimci · 1809–1882",
+      "description": "Evrim kuramının kurucusu. Fikirlerini Down House'un bahçesindeki yürüyüş yolunda olgunlaştırdı."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_ali",
+    "kind": "person",
+    "fields": [
+      "athlete"
+    ],
+    "era": "1945+",
+    "cities": [
+      "Louisville"
+    ],
+    "placeIds": [
+      "p_ali_center"
+    ],
+    "avatar": "MA",
+    "title": "Muhammad Ali",
+    "subtitle": "Boxer · 1942–2016",
+    "description": "Three-time world heavyweight champion. The centre in his hometown of Louisville tells his life and values.",
+    "tr": {
+      "title": "Muhammad Ali",
+      "subtitle": "Boksör · 1942–2016",
+      "description": "Üç kez dünya ağır siklet şampiyonu. Memleketi Louisville'deki merkez hayatını ve değerlerini anlatıyor."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_saitfaik",
+    "kind": "person",
+    "fields": [
+      "writer"
+    ],
+    "era": "1900-1945",
+    "cities": [
+      "Istanbul"
+    ],
+    "placeIds": [
+      "p_saitfaik_ev"
+    ],
+    "avatar": "SF",
+    "title": "Sait Faik Abasıyanık",
+    "subtitle": "Short-story writer · 1906–1954",
+    "description": "Master of the modern Turkish short story, who brought Burgazada island and its fishermen into his stories.",
+    "tr": {
+      "title": "Sait Faik Abasıyanık",
+      "subtitle": "Öykü yazarı · 1906–1954",
+      "description": "Modern Türk öykücülüğünün ustası. Burgazada'yı ve adanın balıkçılarını öykülerine taşıdı."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_cafe_terrace",
+    "kind": "work",
+    "fields": [],
+    "era": "19c",
+    "cities": [
+      "Arles",
+      "Otterlo"
+    ],
+    "placeIds": [
+      "p_cafe_vangogh",
+      "p_kroller"
+    ],
+    "avatar": "",
+    "title": "Café Terrace at Night",
+    "subtitle": "Vincent van Gogh · 1888",
+    "description": "A night scene painted without black. The café is still on the same square; the painting is in the Netherlands.",
+    "tr": {
+      "title": "Gece Kafe Terası",
+      "subtitle": "Vincent van Gogh · 1888",
+      "description": "Van Gogh'un siyah kullanmadan resmettiği gece manzarası. Kafe hâlâ aynı meydanda; tablo ise Hollanda'da."
+    },
+    "verification": "unverified",
+    "workType": "painting"
+  },
+  {
+    "id": "s_starry_night",
+    "kind": "work",
+    "fields": [],
+    "era": "19c",
+    "cities": [
+      "Saint-Rémy-de-Provence",
+      "New York"
+    ],
+    "placeIds": [
+      "p_saintpaul",
+      "p_moma"
+    ],
+    "avatar": "",
+    "title": "The Starry Night",
+    "subtitle": "Vincent van Gogh · 1889",
+    "description": "The view from his window at the Saint-Rémy asylum, transformed by imagination.",
+    "tr": {
+      "title": "Yıldızlı Gece",
+      "subtitle": "Vincent van Gogh · 1889",
+      "description": "Saint-Rémy'deki odasının penceresinden görülen manzaranın hayalle karışmış hâli."
+    },
+    "verification": "unverified",
+    "workType": "painting"
+  },
+  {
+    "id": "s_kiss",
+    "kind": "work",
+    "fields": [],
+    "era": "1900-1945",
+    "cities": [
+      "Vienna"
+    ],
+    "placeIds": [
+      "p_belvedere"
+    ],
+    "avatar": "",
+    "title": "The Kiss",
+    "subtitle": "Gustav Klimt · 1907–1908",
+    "description": "The high point of Klimt's 'golden period', on show at the Belvedere.",
+    "tr": {
+      "title": "Öpücük",
+      "subtitle": "Gustav Klimt · 1907–1908",
+      "description": "Klimt'in 'altın dönemi'nin doruğu. Belvedere'de sergileniyor."
+    },
+    "verification": "unverified",
+    "workType": "painting"
+  },
+  {
+    "id": "s_waterlilies",
+    "kind": "work",
+    "fields": [],
+    "era": "1900-1945",
+    "cities": [
+      "Giverny",
+      "Paris"
+    ],
+    "placeIds": [
+      "p_giverny",
+      "p_orangerie"
+    ],
+    "avatar": "",
+    "title": "Water Lilies",
+    "subtitle": "Claude Monet · 1897–1926",
+    "description": "Some 250 paintings of Monet's own lily pond at Giverny, made over 30 years.",
+    "tr": {
+      "title": "Nilüferler",
+      "subtitle": "Claude Monet · 1897–1926",
+      "description": "Monet'nin Giverny'deki havuzunu 30 yıl boyunca yaklaşık 250 tabloda resmettiği seri."
+    },
+    "verification": "unverified",
+    "workType": "painting"
+  },
+  {
+    "id": "s_nighthawks",
+    "kind": "work",
+    "fields": [],
+    "era": "1900-1945",
+    "cities": [
+      "Chicago",
+      "New York"
+    ],
+    "placeIds": [
+      "p_artinstitute",
+      "p_hopper_studio"
+    ],
+    "avatar": "",
+    "title": "Nighthawks",
+    "subtitle": "Edward Hopper · 1942",
+    "description": "Inspired by a corner diner in Greenwich Village, a painting about the loneliness of the city at night.",
+    "tr": {
+      "title": "Gece Kuşları (Nighthawks)",
+      "subtitle": "Edward Hopper · 1942",
+      "description": "Greenwich Village'daki bir köşe lokantasından esinlenen, gecenin yalnızlığını anlatan tablo."
+    },
+    "verification": "unverified",
+    "workType": "painting"
+  },
+  {
+    "id": "s_demoiselles",
+    "kind": "work",
+    "fields": [],
+    "era": "1900-1945",
+    "cities": [
+      "Paris",
+      "New York"
+    ],
+    "placeIds": [
+      "p_bateau",
+      "p_moma"
+    ],
+    "avatar": "",
+    "title": "Les Demoiselles d'Avignon",
+    "subtitle": "Pablo Picasso · 1907",
+    "description": "The herald of Cubism, painted in Picasso's Bateau-Lavoir studio in Montmartre.",
+    "tr": {
+      "title": "Avignonlu Kızlar",
+      "subtitle": "Pablo Picasso · 1907",
+      "description": "Kübizmin habercisi. Picasso'nun Montmartre'daki Bateau-Lavoir atölyesinde yapıldı."
+    },
+    "verification": "unverified",
+    "workType": "painting"
+  },
+  {
+    "id": "s_kaplumbaga",
+    "kind": "work",
+    "fields": [],
+    "era": "1900-1945",
+    "cities": [
+      "Istanbul"
+    ],
+    "placeIds": [
+      "p_pera_muzesi"
+    ],
+    "avatar": "",
+    "title": "The Tortoise Trainer",
+    "subtitle": "Osman Hamdi Bey · 1906",
+    "description": "The best-known painting in Turkish art history, on show at the Pera Museum.",
+    "tr": {
+      "title": "Kaplumbağa Terbiyecisi",
+      "subtitle": "Osman Hamdi Bey · 1906",
+      "description": "Türk resminin en tanınan eseri. Pera Müzesi'nde sergileniyor."
+    },
+    "verification": "unverified",
+    "workType": "painting"
+  },
+  {
+    "id": "s_romanholiday",
+    "kind": "work",
+    "fields": [],
+    "era": "1945+",
+    "cities": [
+      "Rome"
+    ],
+    "placeIds": [
+      "p_bocca",
+      "p_spanish_steps"
+    ],
+    "avatar": "",
+    "title": "Roman Holiday",
+    "subtitle": "William Wyler · 1953",
+    "description": "Audrey Hepburn and Gregory Peck's single day in Rome, filmed in the city's real streets.",
+    "tr": {
+      "title": "Roma Tatili",
+      "subtitle": "William Wyler · 1953",
+      "description": "Audrey Hepburn ve Gregory Peck'in Roma sokaklarındaki bir günü. Film Roma'nın gerçek sokaklarında çekildi."
+    },
+    "verification": "unverified",
+    "workType": "film"
+  },
+  {
+    "id": "s_kierkegaard",
+    "kind": "person",
+    "fields": [
+      "thinker"
+    ],
+    "era": "19c",
+    "cities": [
+      "Copenhagen"
+    ],
+    "placeIds": [
+      "p_kierkegaard_home",
+      "p_aporta",
+      "p_assistens"
+    ],
+    "avatar": "SK",
+    "title": "Søren Kierkegaard",
+    "subtitle": "Philosopher · 1813–1855",
+    "description": "The father of existentialism loved Copenhagen and was known for his long walks through the city, stopping strangers for Socratic conversations.",
+    "tr": {
+      "title": "Søren Kierkegaard",
+      "subtitle": "Filozof · 1813–1855",
+      "description": "Varoluşçuluğun babası Kopenhag'ı çok severdi; şehirde uzun yürüyüşleri ve yabancılarla Sokratik sohbetleriyle tanınırdı."
+    },
+    "verification": "unverified",
+    "music": [
+      {
+        "title": "Don Giovanni",
+        "artist": "W. A. Mozart",
+        "note": "Kierkegaard devoted a long essay in Either/Or to Mozart's Don Giovanni.",
+        "tr": {
+          "note": "Kierkegaard Ya/Ya Da'da Mozart'ın Don Giovanni'sine uzun bir deneme ayırdı."
+        }
+      }
+    ]
+  },
+  {
+    "id": "s_andersen",
+    "kind": "person",
+    "fields": [
+      "writer"
+    ],
+    "era": "19c",
+    "cities": [
+      "Copenhagen"
+    ],
+    "placeIds": [
+      "p_nyhavn",
+      "p_aporta",
+      "p_assistens"
+    ],
+    "avatar": "HC",
+    "title": "Hans Christian Andersen",
+    "subtitle": "Writer · 1805–1875",
+    "description": "The great teller of fairy tales lived for years on Nyhavn and frequented Café à Porta on Kongens Nytorv.",
+    "tr": {
+      "title": "Hans Christian Andersen",
+      "subtitle": "Yazar · 1805–1875",
+      "description": "Büyük masal anlatıcısı yıllarca Nyhavn'da yaşadı ve Kongens Nytorv'daki Café à Porta'ya giderdi."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_pessoa",
+    "kind": "person",
+    "fields": [
+      "poet",
+      "writer"
+    ],
+    "era": "1900-1945",
+    "cities": [
+      "Lisbon"
+    ],
+    "placeIds": [
+      "p_brasileira",
+      "p_martinho",
+      "p_casapessoa"
+    ],
+    "avatar": "FP",
+    "title": "Fernando Pessoa",
+    "subtitle": "Poet · 1888–1935",
+    "description": "Portugal's great modernist poet, who wrote under dozens of heteronyms. Lisbon's cafés were his workplace.",
+    "tr": {
+      "title": "Fernando Pessoa",
+      "subtitle": "Şair · 1888–1935",
+      "description": "Onlarca farklı kimlikle yazan Portekiz'in büyük modernist şairi. Lizbon'un kafeleri onun çalışma yeriydi."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_hugo",
+    "kind": "person",
+    "fields": [
+      "writer",
+      "poet"
+    ],
+    "era": "19c",
+    "cities": [
+      "Paris",
+      "Brussels"
+    ],
+    "placeIds": [
+      "p_hugo",
+      "p_notredame",
+      "p_grandplace"
+    ],
+    "avatar": "VH",
+    "title": "Victor Hugo",
+    "subtitle": "Writer and poet · 1802–1885",
+    "description": "The author of Les Misérables and The Hunchback of Notre-Dame lived on the Place des Vosges from 1832 to 1848.",
+    "tr": {
+      "title": "Victor Hugo",
+      "subtitle": "Yazar, şair · 1802–1885",
+      "description": "'Sefiller' ve 'Notre-Dame'ın Kamburu'nun yazarı 1832–1848 arasında Place des Vosges'da yaşadı."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_rowling",
+    "kind": "person",
+    "fields": [
+      "writer"
+    ],
+    "era": "1945+",
+    "cities": [
+      "Edinburgh"
+    ],
+    "placeIds": [
+      "p_elephant",
+      "p_balmoral"
+    ],
+    "avatar": "JR",
+    "title": "J.K. Rowling",
+    "subtitle": "Writer · b. 1965",
+    "description": "Rowling wrote the Harry Potter series in Edinburgh, from café tables to a hotel suite.",
+    "tr": {
+      "title": "J.K. Rowling",
+      "subtitle": "Yazar · d. 1965",
+      "description": "Rowling Harry Potter serisini Edinburgh'da, kafe masalarından bir otel odasına kadar farklı yerlerde yazdı."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_danbrown",
+    "kind": "person",
+    "fields": [
+      "writer"
+    ],
+    "era": "1945+",
+    "cities": [
+      "Paris",
+      "Roslin",
+      "Rome",
+      "Florence",
+      "Istanbul",
+      "Bilbao"
+    ],
+    "placeIds": [
+      "p_louvre",
+      "p_rosslyn",
+      "p_pantheon_roma",
+      "p_palazzovecchio",
+      "p_yerebatan",
+      "p_guggenheim_bilbao"
+    ],
+    "avatar": "DB",
+    "title": "Dan Brown",
+    "subtitle": "Writer · b. 1964",
+    "description": "Few writers have sent readers to as many real places. Robert Langdon's adventures run through Paris, London, Rome, Florence, Venice, Istanbul, Bilbao and Barcelona; these are some of their key locations.",
+    "tr": {
+      "title": "Dan Brown",
+      "subtitle": "Yazar · d. 1964",
+      "description": "Okurlarını bu kadar çok gerçek mekâna gönderen yazar azdır. Robert Langdon'ın maceraları Paris, Londra, Roma, Floransa, Venedik, İstanbul, Bilbao ve Barselona'da geçer; bunlar kilit mekânlardan bazıları."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_grange",
+    "kind": "person",
+    "fields": [
+      "writer"
+    ],
+    "era": "1945+",
+    "cities": [
+      "Paris",
+      "Göreme"
+    ],
+    "placeIds": [
+      "p_fbg_stdenis",
+      "p_goreme"
+    ],
+    "avatar": "JG",
+    "title": "Jean-Christophe Grangé",
+    "subtitle": "Writer · b. 1961",
+    "description": "The French master of the thriller, whose The Empire of the Wolves moves from Paris's Turkish quarter to Cappadocia.",
+    "tr": {
+      "title": "Jean-Christophe Grangé",
+      "subtitle": "Yazar · d. 1961",
+      "description": "Fransız gerilim ustası; Kurtlar İmparatorluğu Paris'in Türk mahallesinden Kapadokya'ya uzanır."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_zafon",
+    "kind": "person",
+    "fields": [
+      "writer"
+    ],
+    "era": "1945+",
+    "cities": [
+      "Barcelona"
+    ],
+    "placeIds": [
+      "p_santaanna",
+      "p_arcoteatro",
+      "p_santamariamar",
+      "p_els_quatre"
+    ],
+    "avatar": "CR",
+    "title": "Carlos Ruiz Zafón",
+    "subtitle": "Writer · 1964–2020",
+    "description": "Zafón turned the old streets of Barcelona into a literary labyrinth in The Shadow of the Wind.",
+    "tr": {
+      "title": "Carlos Ruiz Zafón",
+      "subtitle": "Yazar · 1964–2020",
+      "description": "Zafón, Rüzgârın Gölgesi'nde Barselona'nın eski sokaklarını edebi bir labirente dönüştürdü."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_doyle",
+    "kind": "person",
+    "fields": [
+      "writer"
+    ],
+    "era": "19c",
+    "cities": [
+      "London",
+      "Meiringen"
+    ],
+    "placeIds": [
+      "p_sherlock",
+      "p_reichenbach"
+    ],
+    "avatar": "AC",
+    "title": "Arthur Conan Doyle",
+    "subtitle": "Writer · 1859–1930",
+    "description": "The creator of Sherlock Holmes set his stories in real London streets and sent Holmes to the Reichenbach Falls.",
+    "tr": {
+      "title": "Arthur Conan Doyle",
+      "subtitle": "Yazar · 1859–1930",
+      "description": "Sherlock Holmes'un yaratıcısı hikâyelerini Londra'nın gerçek sokaklarında geçirdi ve Holmes'u Reichenbach Şelalesi'ne gönderdi."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_stoker",
+    "kind": "person",
+    "fields": [
+      "writer"
+    ],
+    "era": "19c",
+    "cities": [
+      "Whitby"
+    ],
+    "placeIds": [
+      "p_whitby"
+    ],
+    "avatar": "BS",
+    "title": "Bram Stoker",
+    "subtitle": "Writer · 1847–1912",
+    "description": "A holiday in Whitby in 1890 gave Stoker the setting, and even the name, for Dracula.",
+    "tr": {
+      "title": "Bram Stoker",
+      "subtitle": "Yazar · 1847–1912",
+      "description": "1890'daki Whitby tatili Stoker'a Drakula'nın mekânını, hatta adını verdi."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_marx",
+    "kind": "person",
+    "fields": [
+      "thinker"
+    ],
+    "era": "19c",
+    "cities": [
+      "London"
+    ],
+    "placeIds": [
+      "p_british_museum"
+    ],
+    "avatar": "KM",
+    "title": "Karl Marx",
+    "subtitle": "Philosopher and economist · 1818–1883",
+    "description": "In London, Marx spent years in the British Museum Reading Room researching Das Kapital.",
+    "tr": {
+      "title": "Karl Marx",
+      "subtitle": "Filozof, iktisatçı · 1818–1883",
+      "description": "Marx Londra'da yıllarını British Museum Okuma Salonu'nda Das Kapital üzerinde çalışarak geçirdi."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_trotsky",
+    "kind": "person",
+    "fields": [
+      "leader",
+      "thinker"
+    ],
+    "era": "1900-1945",
+    "cities": [
+      "Vienna",
+      "Istanbul"
+    ],
+    "placeIds": [
+      "p_central",
+      "p_buyukada"
+    ],
+    "avatar": "LT",
+    "title": "Leon Trotsky",
+    "subtitle": "Revolutionary and writer · 1879–1940",
+    "description": "Before the First World War Trotsky played chess at Café Central in Vienna; after his expulsion from the USSR he lived in exile on Büyükada from 1929 to 1933.",
+    "tr": {
+      "title": "Lev Troçki",
+      "subtitle": "Devrimci, yazar · 1879–1940",
+      "description": "Birinci Dünya Savaşı'ndan önce Viyana'da Café Central'de satranç oynardı; SSCB'den sürüldükten sonra 1929–1933 arasında Büyükada'da sürgünde yaşadı."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_annefrank",
+    "kind": "person",
+    "fields": [
+      "writer"
+    ],
+    "era": "1900-1945",
+    "cities": [
+      "Amsterdam"
+    ],
+    "placeIds": [
+      "p_annefrank",
+      "p_westerkerk"
+    ],
+    "avatar": "AF",
+    "title": "Anne Frank",
+    "subtitle": "Diarist · 1929–1945",
+    "description": "Anne Frank wrote her diary while hiding with her family in an Amsterdam canal house.",
+    "tr": {
+      "title": "Anne Frank",
+      "subtitle": "Günlük yazarı · 1929–1945",
+      "description": "Anne Frank, ailesiyle Amsterdam'daki bir kanal evinde saklanırken günlüğünü yazdı."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "b_harrypotter",
+    "kind": "work",
+    "fields": [],
+    "era": "1945+",
+    "cities": [
+      "London",
+      "Edinburgh",
+      "Oxford",
+      "Porto"
+    ],
+    "placeIds": [
+      "p_kingscross",
+      "p_elephant",
+      "p_victoria_st",
+      "p_greyfriars",
+      "p_balmoral",
+      "p_leadenhall",
+      "p_christchurch",
+      "p_lello"
+    ],
+    "avatar": "",
+    "title": "Harry Potter series",
+    "subtitle": "J.K. Rowling · 1997–2007",
+    "description": "The places tied to the books and their films: where Rowling wrote, what may have inspired her, and where the films were shot.",
+    "tr": {
+      "title": "Harry Potter serisi",
+      "subtitle": "J.K. Rowling · 1997–2007",
+      "description": "Kitaplara ve filmlerine bağlı mekânlar: Rowling'in yazdığı, ona ilham vermiş olabilecek ve filmlerin çekildiği yerler."
+    },
+    "verification": "unverified",
+    "workType": "book"
+  },
+  {
+    "id": "b_davinci",
+    "kind": "work",
+    "fields": [],
+    "era": "1945+",
+    "cities": [
+      "Paris",
+      "London",
+      "Roslin"
+    ],
+    "placeIds": [
+      "p_louvre",
+      "p_saintsulpice",
+      "p_templechurch",
+      "p_westminster",
+      "p_rosslyn"
+    ],
+    "avatar": "",
+    "title": "The Da Vinci Code",
+    "subtitle": "Dan Brown · 2003",
+    "description": "A murder in the Louvre starts a chase through Paris and London that ends in a Scottish chapel.",
+    "tr": {
+      "title": "Da Vinci Şifresi",
+      "subtitle": "Dan Brown · 2003",
+      "description": "Louvre'daki bir cinayet, Paris ve Londra'dan geçip bir İskoç şapelinde biten bir kovalamacayı başlatır."
+    },
+    "verification": "unverified",
+    "workType": "book"
+  },
+  {
+    "id": "b_angels",
+    "kind": "work",
+    "fields": [],
+    "era": "1945+",
+    "cities": [
+      "Rome"
+    ],
+    "placeIds": [
+      "p_pantheon_roma",
+      "p_popolo",
+      "p_stpeters",
+      "p_vittoria",
+      "p_navona",
+      "p_santangelo"
+    ],
+    "avatar": "",
+    "title": "Angels & Demons",
+    "subtitle": "Dan Brown · 2000",
+    "description": "Langdon races across Rome following the 'Path of Illumination' between Bernini's four altars of science.",
+    "tr": {
+      "title": "Melekler ve Şeytanlar",
+      "subtitle": "Dan Brown · 2000",
+      "description": "Langdon, Bernini'nin dört bilim sunağı arasındaki 'Aydınlanma Yolu'nu izleyerek Roma'da zamana karşı yarışır."
+    },
+    "verification": "unverified",
+    "workType": "book"
+  },
+  {
+    "id": "b_inferno",
+    "kind": "work",
+    "fields": [],
+    "era": "1945+",
+    "cities": [
+      "Florence",
+      "Venice",
+      "Istanbul"
+    ],
+    "placeIds": [
+      "p_palazzovecchio",
+      "p_boboli",
+      "p_battistero",
+      "p_sanmarco",
+      "p_hagia",
+      "p_yerebatan"
+    ],
+    "avatar": "",
+    "title": "Inferno",
+    "subtitle": "Dan Brown · 2013",
+    "description": "Dante's Inferno leads Langdon from Florence to Venice and finally to Istanbul.",
+    "tr": {
+      "title": "Cehennem",
+      "subtitle": "Dan Brown · 2013",
+      "description": "Dante'nin Cehennem'i Langdon'ı Floransa'dan Venedik'e, oradan da İstanbul'a götürür."
+    },
+    "verification": "unverified",
+    "workType": "book"
+  },
+  {
+    "id": "b_origin",
+    "kind": "work",
+    "fields": [],
+    "era": "1945+",
+    "cities": [
+      "Bilbao",
+      "Barcelona"
+    ],
+    "placeIds": [
+      "p_guggenheim_bilbao",
+      "p_casamila",
+      "p_sagrada"
+    ],
+    "avatar": "",
+    "title": "Origin",
+    "subtitle": "Dan Brown · 2017",
+    "description": "From Bilbao's Guggenheim to Gaudí's Barcelona, Langdon searches for the answer to 'Where do we come from?'.",
+    "tr": {
+      "title": "Başlangıç",
+      "subtitle": "Dan Brown · 2017",
+      "description": "Bilbao'daki Guggenheim'dan Gaudí'nin Barselona'sına, Langdon 'Nereden geliyoruz?' sorusunun cevabını arar."
+    },
+    "verification": "unverified",
+    "workType": "book"
+  },
+  {
+    "id": "b_empire",
+    "kind": "work",
+    "fields": [],
+    "era": "1945+",
+    "cities": [
+      "Paris",
+      "Göreme"
+    ],
+    "placeIds": [
+      "p_fbg_stdenis",
+      "p_goreme"
+    ],
+    "avatar": "",
+    "title": "The Empire of the Wolves",
+    "subtitle": "Jean-Christophe Grangé · 2003",
+    "description": "A thriller that runs from the Turkish quarter of Paris to the fairy chimneys of Cappadocia.",
+    "tr": {
+      "title": "Kurtlar İmparatorluğu",
+      "subtitle": "Jean-Christophe Grangé · 2003",
+      "description": "Paris'in Türk mahallesinden Kapadokya'nın peribacalarına uzanan bir gerilim romanı."
+    },
+    "verification": "unverified",
+    "workType": "book"
+  },
+  {
+    "id": "b_shadow",
+    "kind": "work",
+    "fields": [],
+    "era": "1945+",
+    "cities": [
+      "Barcelona"
+    ],
+    "placeIds": [
+      "p_arcoteatro",
+      "p_santaanna",
+      "p_els_quatre",
+      "p_santamariamar"
+    ],
+    "avatar": "",
+    "title": "The Shadow of the Wind",
+    "subtitle": "Carlos Ruiz Zafón · 2001",
+    "description": "Young Daniel's search for a forgotten author through post-war Barcelona.",
+    "tr": {
+      "title": "Rüzgârın Gölgesi",
+      "subtitle": "Carlos Ruiz Zafón · 2001",
+      "description": "Genç Daniel'in savaş sonrası Barselona'da unutulmuş bir yazarı arayışı."
+    },
+    "verification": "unverified",
+    "workType": "book"
+  },
+  {
+    "id": "b_notredame",
+    "kind": "work",
+    "fields": [],
+    "era": "19c",
+    "cities": [
+      "Paris"
+    ],
+    "placeIds": [
+      "p_notredame"
+    ],
+    "avatar": "",
+    "title": "The Hunchback of Notre-Dame",
+    "subtitle": "Victor Hugo · 1831",
+    "description": "Quasimodo, Esmeralda and the cathedral itself, the true hero of Hugo's novel.",
+    "tr": {
+      "title": "Notre-Dame’ın Kamburu",
+      "subtitle": "Victor Hugo · 1831",
+      "description": "Quasimodo, Esmeralda ve Hugo'nun romanının asıl kahramanı olan katedralin kendisi."
+    },
+    "verification": "unverified",
+    "workType": "book"
+  },
+  {
+    "id": "b_sherlock",
+    "kind": "work",
+    "fields": [],
+    "era": "19c",
+    "cities": [
+      "London",
+      "Meiringen"
+    ],
+    "placeIds": [
+      "p_criterion",
+      "p_sherlock",
+      "p_reichenbach"
+    ],
+    "avatar": "",
+    "title": "The Sherlock Holmes stories",
+    "subtitle": "Arthur Conan Doyle · 1887–1927",
+    "description": "From the first meeting at the Criterion to the struggle at the Reichenbach Falls.",
+    "tr": {
+      "title": "Sherlock Holmes hikâyeleri",
+      "subtitle": "Arthur Conan Doyle · 1887–1927",
+      "description": "Criterion'daki ilk tanışmadan Reichenbach Şelalesi'ndeki mücadeleye."
+    },
+    "verification": "unverified",
+    "workType": "book"
+  },
+  {
+    "id": "b_dracula",
+    "kind": "work",
+    "fields": [],
+    "era": "19c",
+    "cities": [
+      "Whitby"
+    ],
+    "placeIds": [
+      "p_whitby"
+    ],
+    "avatar": "",
+    "title": "Dracula",
+    "subtitle": "Bram Stoker · 1897",
+    "description": "The Count arrives in England at Whitby, climbing the 199 steps towards the abbey.",
+    "tr": {
+      "title": "Drakula",
+      "subtitle": "Bram Stoker · 1897",
+      "description": "Kont İngiltere'ye Whitby'den ayak basar ve manastıra çıkan 199 basamağı tırmanır."
+    },
+    "verification": "unverified",
+    "workType": "book"
+  },
+  {
+    "id": "b_annefrank",
+    "kind": "work",
+    "fields": [],
+    "era": "1900-1945",
+    "cities": [
+      "Amsterdam"
+    ],
+    "placeIds": [
+      "p_annefrank",
+      "p_westerkerk"
+    ],
+    "avatar": "",
+    "title": "The Diary of a Young Girl",
+    "subtitle": "Anne Frank · 1947",
+    "description": "Written in the Secret Annex, one of the most widely read books of the 20th century.",
+    "tr": {
+      "title": "Anne Frank’ın Hatıra Defteri",
+      "subtitle": "Anne Frank · 1947",
+      "description": "Gizli Bölme'de yazılan, 20. yüzyılın en çok okunan kitaplarından biri."
+    },
+    "verification": "unverified",
+    "workType": "book"
+  },
+  {
+    "id": "b_masumiyet",
+    "kind": "work",
+    "fields": [],
+    "era": "1945+",
+    "cities": [
+      "Istanbul"
+    ],
+    "placeIds": [
+      "p_masumiyet"
+    ],
+    "avatar": "",
+    "title": "The Museum of Innocence",
+    "subtitle": "Orhan Pamuk · 2008",
+    "description": "Kemal's obsessive love for Füsun, and the real museum Pamuk built from the novel's objects.",
+    "tr": {
+      "title": "Masumiyet Müzesi",
+      "subtitle": "Orhan Pamuk · 2008",
+      "description": "Kemal'in Füsun'a takıntılı aşkı ve Pamuk'un romanın nesnelerinden kurduğu gerçek müze."
+    },
+    "verification": "unverified",
+    "workType": "book"
+  },
+  {
+    "id": "b_sunrises",
+    "kind": "work",
+    "fields": [],
+    "era": "1900-1945",
+    "cities": [
+      "Paris",
+      "Madrid"
+    ],
+    "placeIds": [
+      "p_closerie",
+      "p_botin"
+    ],
+    "avatar": "",
+    "title": "The Sun Also Rises",
+    "subtitle": "Ernest Hemingway · 1926",
+    "description": "From the cafés of Paris to the fiestas of Pamplona, ending over a meal at Botín in Madrid.",
+    "tr": {
+      "title": "Güneş de Doğar",
+      "subtitle": "Ernest Hemingway · 1926",
+      "description": "Paris kafelerinden Pamplona şenliklerine uzanan, Madrid'de Botín'deki bir yemekle biten roman."
+    },
+    "verification": "unverified",
+    "workType": "book"
+  },
+  {
+    "id": "s_voltaire",
+    "kind": "person",
+    "fields": [
+      "thinker",
+      "writer"
+    ],
+    "era": "pre1800",
+    "cities": [
+      "Paris"
+    ],
+    "placeIds": [
+      "p_procope",
+      "p_pantheon_paris"
+    ],
+    "avatar": "V",
+    "title": "Voltaire",
+    "subtitle": "Philosopher and writer · 1694–1778",
+    "description": "The sharpest pen of the Enlightenment was a regular at Le Procope; he rests in the Panthéon.",
+    "tr": {
+      "title": "Voltaire",
+      "subtitle": "Filozof, yazar · 1694–1778",
+      "description": "Aydınlanma'nın en keskin kalemi Le Procope'un müdavimiydi; Panthéon'da yatıyor."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_rousseau",
+    "kind": "person",
+    "fields": [
+      "thinker"
+    ],
+    "era": "pre1800",
+    "cities": [
+      "Paris"
+    ],
+    "placeIds": [
+      "p_procope",
+      "p_pantheon_paris"
+    ],
+    "avatar": "JR",
+    "title": "Jean-Jacques Rousseau",
+    "subtitle": "Philosopher · 1712–1778",
+    "description": "Author of The Social Contract, he debated in the cafés of Paris and was later laid to rest in the Panthéon.",
+    "tr": {
+      "title": "Jean-Jacques Rousseau",
+      "subtitle": "Filozof · 1712–1778",
+      "description": "Toplum Sözleşmesi'nin yazarı Paris kafelerinde tartışırdı; sonradan Panthéon'a defnedildi."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_proust",
+    "kind": "person",
+    "fields": [
+      "writer"
+    ],
+    "era": "19c",
+    "cities": [
+      "Paris"
+    ],
+    "placeIds": [
+      "p_proust_haussmann",
+      "p_ritz",
+      "p_perelachaise"
+    ],
+    "avatar": "MP",
+    "title": "Marcel Proust",
+    "subtitle": "Writer · 1871–1922",
+    "description": "Proust wrote In Search of Lost Time largely in bed at Boulevard Haussmann; the Ritz was his favourite place to dine late at night.",
+    "tr": {
+      "title": "Marcel Proust",
+      "subtitle": "Yazar · 1871–1922",
+      "description": "Proust 'Kayıp Zamanın İzinde'yi büyük ölçüde Boulevard Haussmann'daki yatağında yazdı; Ritz gece geç saatlerde en sevdiği yemek yeriydi."
+    },
+    "verification": "unverified",
+    "music": [
+      {
+        "title": "Violin Sonata No. 1 in D minor",
+        "artist": "Camille Saint-Saëns",
+        "note": "Proust named this sonata as one source for Vinteuil's 'little phrase' in his novel.",
+        "tr": {
+          "note": "Proust bu sonatı, romanındaki Vinteuil'ün 'küçük cümlesi'nin kaynaklarından biri olarak andı."
+        }
+      },
+      {
+        "title": "Violin Sonata in A major",
+        "artist": "César Franck",
+        "note": "Another model Proust cited for the Vinteuil sonata.",
+        "tr": {
+          "note": "Proust'un Vinteuil sonatı için andığı bir diğer model."
+        }
+      }
+    ]
+  },
+  {
+    "id": "s_chanel",
+    "kind": "person",
+    "fields": [
+      "designer"
+    ],
+    "era": "1900-1945",
+    "cities": [
+      "Paris"
+    ],
+    "placeIds": [
+      "p_chanel_cambon",
+      "p_ritz"
+    ],
+    "avatar": "CC",
+    "title": "Coco Chanel",
+    "subtitle": "Fashion designer · 1883–1971",
+    "description": "Chanel built her empire on Rue Cambon and lived across the street at the Ritz for over three decades.",
+    "tr": {
+      "title": "Coco Chanel",
+      "subtitle": "Moda tasarımcısı · 1883–1971",
+      "description": "Chanel imparatorluğunu Rue Cambon'da kurdu ve otuz yılı aşkın süre karşıdaki Ritz'te yaşadı."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_napoleon",
+    "kind": "person",
+    "fields": [
+      "leader"
+    ],
+    "era": "19c",
+    "cities": [
+      "Paris"
+    ],
+    "placeIds": [
+      "p_invalides"
+    ],
+    "avatar": "NB",
+    "title": "Napoleon Bonaparte",
+    "subtitle": "Emperor of the French · 1769–1821",
+    "description": "His remains were brought back from Saint Helena in 1840 and lie under the dome of the Invalides.",
+    "tr": {
+      "title": "Napolyon Bonapart",
+      "subtitle": "Fransız İmparatoru · 1769–1821",
+      "description": "Naaşı 1840'ta Saint Helena'dan geri getirildi ve Invalides'in kubbesi altında yatıyor."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_pasteur",
+    "kind": "person",
+    "fields": [
+      "scientist"
+    ],
+    "era": "19c",
+    "cities": [
+      "Paris"
+    ],
+    "placeIds": [
+      "p_pasteur"
+    ],
+    "avatar": "LP",
+    "title": "Louis Pasteur",
+    "subtitle": "Chemist and microbiologist · 1822–1895",
+    "description": "Father of microbiology and the rabies vaccine; he lived and is buried at the institute that bears his name.",
+    "tr": {
+      "title": "Louis Pasteur",
+      "subtitle": "Kimyager, mikrobiyolog · 1822–1895",
+      "description": "Mikrobiyolojinin ve kuduz aşısının babası; adını taşıyan enstitüde yaşadı ve orada gömülü."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_lautrec",
+    "kind": "person",
+    "fields": [
+      "painter"
+    ],
+    "era": "19c",
+    "cities": [
+      "Paris"
+    ],
+    "placeIds": [
+      "p_moulinrouge"
+    ],
+    "avatar": "HT",
+    "title": "Henri de Toulouse-Lautrec",
+    "subtitle": "Painter · 1864–1901",
+    "description": "The painter of Montmartre nightlife, whose posters made the Moulin Rouge famous.",
+    "tr": {
+      "title": "Henri de Toulouse-Lautrec",
+      "subtitle": "Ressam · 1864–1901",
+      "description": "Montmartre gece hayatının ressamı; afişleri Moulin Rouge'u ünlü yaptı."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_chopin",
+    "kind": "person",
+    "fields": [
+      "musician"
+    ],
+    "era": "19c",
+    "cities": [
+      "Warsaw",
+      "Paris"
+    ],
+    "placeIds": [
+      "p_chopin_museum",
+      "p_holycross",
+      "p_vendome12",
+      "p_perelachaise"
+    ],
+    "avatar": "FC",
+    "title": "Frédéric Chopin",
+    "subtitle": "Composer · 1810–1849",
+    "description": "Born in Poland, he spent his adult life in Paris. His body lies in Père Lachaise; his heart was taken back to Warsaw.",
+    "tr": {
+      "title": "Frédéric Chopin",
+      "subtitle": "Besteci · 1810–1849",
+      "description": "Polonya'da doğdu, yetişkin hayatını Paris'te geçirdi. Bedeni Père Lachaise'de, kalbi ise Varşova'ya geri götürüldü."
+    },
+    "verification": "unverified",
+    "music": [
+      {
+        "title": "Nocturne Op. 9 No. 2",
+        "artist": "Frédéric Chopin",
+        "note": "One of his best-known piano pieces.",
+        "tr": {
+          "note": "En bilinen piyano eserlerinden biri."
+        }
+      },
+      {
+        "title": "Requiem",
+        "artist": "W. A. Mozart",
+        "note": "Chopin asked for Mozart's Requiem at his funeral; it was sung at the Madeleine in 1849.",
+        "tr": {
+          "note": "Chopin cenazesinde Mozart'ın Requiem'inin çalınmasını istedi; 1849'da Madeleine'de seslendirildi."
+        }
+      }
+    ]
+  },
+  {
+    "id": "s_piaf",
+    "kind": "person",
+    "fields": [
+      "musician"
+    ],
+    "era": "1900-1945",
+    "cities": [
+      "Paris"
+    ],
+    "placeIds": [
+      "p_olympia",
+      "p_perelachaise"
+    ],
+    "avatar": "ÉP",
+    "title": "Édith Piaf",
+    "subtitle": "Singer · 1915–1963",
+    "description": "The voice of 'La Vie en rose' gave legendary concerts at the Olympia and is buried in Père Lachaise.",
+    "tr": {
+      "title": "Édith Piaf",
+      "subtitle": "Şarkıcı · 1915–1963",
+      "description": "'La Vie en rose'un sesi Olympia'da efsanevi konserler verdi; Père Lachaise'de gömülü."
+    },
+    "verification": "unverified",
+    "music": [
+      {
+        "title": "La Vie en rose",
+        "artist": "Édith Piaf",
+        "note": "Her signature song.",
+        "tr": {
+          "note": "İmza şarkısı."
+        }
+      },
+      {
+        "title": "Non, je ne regrette rien",
+        "artist": "Édith Piaf",
+        "note": "Sung at her legendary Olympia comeback concerts of 1960–61.",
+        "tr": {
+          "note": "1960–61'deki efsanevi Olympia dönüş konserlerinde söylendi."
+        }
+      }
+    ]
+  },
+  {
+    "id": "s_dickens",
+    "kind": "person",
+    "fields": [
+      "writer"
+    ],
+    "era": "19c",
+    "cities": [
+      "London"
+    ],
+    "placeIds": [
+      "p_dickens",
+      "p_cheshire"
+    ],
+    "avatar": "CD",
+    "title": "Charles Dickens",
+    "subtitle": "Writer · 1812–1870",
+    "description": "Dickens made Victorian London a character in its own right; his only surviving London home is now a museum.",
+    "tr": {
+      "title": "Charles Dickens",
+      "subtitle": "Yazar · 1812–1870",
+      "description": "Dickens Viktorya dönemi Londra'sını başlı başına bir karakter yaptı; Londra'da ayakta kalan tek evi bugün müze."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_shakespeare",
+    "kind": "person",
+    "fields": [
+      "writer",
+      "poet"
+    ],
+    "era": "pre1800",
+    "cities": [
+      "Stratford-upon-Avon",
+      "London"
+    ],
+    "placeIds": [
+      "p_shakespeare_birth",
+      "p_globe"
+    ],
+    "avatar": "WS",
+    "title": "William Shakespeare",
+    "subtitle": "Playwright and poet · 1564–1616",
+    "description": "Born in Stratford-upon-Avon, he wrote for London's Globe theatre.",
+    "tr": {
+      "title": "William Shakespeare",
+      "subtitle": "Oyun yazarı, şair · 1564–1616",
+      "description": "Stratford-upon-Avon'da doğdu, Londra'daki Globe tiyatrosu için yazdı."
+    },
+    "verification": "unverified",
+    "music": [
+      {
+        "title": "Greensleeves",
+        "artist": "Traditional",
+        "note": "Shakespeare mentions the tune twice in The Merry Wives of Windsor.",
+        "tr": {
+          "note": "Shakespeare bu ezgiyi Windsor'un Şen Kadınları'nda iki kez anar."
+        }
+      }
+    ]
+  },
+  {
+    "id": "s_churchill",
+    "kind": "person",
+    "fields": [
+      "leader",
+      "writer"
+    ],
+    "era": "1900-1945",
+    "cities": [
+      "London"
+    ],
+    "placeIds": [
+      "p_warrooms"
+    ],
+    "avatar": "WC",
+    "title": "Winston Churchill",
+    "subtitle": "Prime Minister, Nobel 1953 · 1874–1965",
+    "description": "Churchill led Britain through the Second World War from the underground War Rooms.",
+    "tr": {
+      "title": "Winston Churchill",
+      "subtitle": "Başbakan, Nobel 1953 · 1874–1965",
+      "description": "Churchill İkinci Dünya Savaşı boyunca İngiltere'yi yeraltındaki Savaş Odaları'ndan yönetti."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_handel",
+    "kind": "person",
+    "fields": [
+      "musician"
+    ],
+    "era": "pre1800",
+    "cities": [
+      "London"
+    ],
+    "placeIds": [
+      "p_handelhendrix"
+    ],
+    "avatar": "GF",
+    "title": "George Frideric Handel",
+    "subtitle": "Composer · 1685–1759",
+    "description": "Handel composed Messiah in his Brook Street house, where he lived for 36 years.",
+    "tr": {
+      "title": "Georg Friedrich Händel",
+      "subtitle": "Besteci · 1685–1759",
+      "description": "Händel Mesih'i 36 yıl yaşadığı Brook Street'teki evinde besteledi."
+    },
+    "verification": "unverified",
+    "music": [
+      {
+        "title": "Messiah",
+        "artist": "G. F. Handel",
+        "note": "Composed in 1741 in his house on Brook Street, London.",
+        "tr": {
+          "note": "1741'de Londra'daki Brook Street evinde bestelendi."
+        }
+      }
+    ]
+  },
+  {
+    "id": "s_hendrix",
+    "kind": "person",
+    "fields": [
+      "musician"
+    ],
+    "era": "1945+",
+    "cities": [
+      "London"
+    ],
+    "placeIds": [
+      "p_handelhendrix"
+    ],
+    "avatar": "JH",
+    "title": "Jimi Hendrix",
+    "subtitle": "Guitarist · 1942–1970",
+    "description": "Hendrix lived next door to Handel's old home in 1968–69, the only place he ever called his own.",
+    "tr": {
+      "title": "Jimi Hendrix",
+      "subtitle": "Gitarist · 1942–1970",
+      "description": "Hendrix 1968–69'da Händel'in eski evinin yanında yaşadı; kendi evi dediği tek yer burasıydı."
+    },
+    "verification": "unverified",
+    "music": [
+      {
+        "title": "Messiah",
+        "artist": "G. F. Handel",
+        "note": "Hendrix bought recordings of Handel after learning the composer had lived next door.",
+        "tr": {
+          "note": "Hendrix, Händel'in yan evde yaşadığını öğrenince onun plaklarını satın aldı."
+        }
+      },
+      {
+        "title": "All Along the Watchtower",
+        "artist": "The Jimi Hendrix Experience",
+        "note": "Recorded in 1968, the year he moved to Brook Street.",
+        "tr": {
+          "note": "Brook Street'e taşındığı yıl, 1968'de kaydedildi."
+        }
+      }
+    ]
+  },
+  {
+    "id": "s_mercury",
+    "kind": "person",
+    "fields": [
+      "musician"
+    ],
+    "era": "1945+",
+    "cities": [
+      "London",
+      "Montreux"
+    ],
+    "placeIds": [
+      "p_gardenlodge",
+      "p_mercury_montreux"
+    ],
+    "avatar": "FM",
+    "title": "Freddie Mercury",
+    "subtitle": "Singer, Queen · 1946–1991",
+    "description": "Queen's frontman lived at Garden Lodge in London and recorded his last songs in Montreux.",
+    "tr": {
+      "title": "Freddie Mercury",
+      "subtitle": "Şarkıcı, Queen · 1946–1991",
+      "description": "Queen'in solisti Londra'da Garden Lodge'da yaşadı ve son şarkılarını Montreux'de kaydetti."
+    },
+    "verification": "unverified",
+    "music": [
+      {
+        "title": "A Winter's Tale",
+        "artist": "Queen",
+        "note": "Written by Freddie in Montreux, looking out over Lake Geneva.",
+        "tr": {
+          "note": "Freddie'nin Montreux'de Cenevre Gölü'ne bakarak yazdığı şarkı."
+        }
+      },
+      {
+        "title": "Bohemian Rhapsody",
+        "artist": "Queen",
+        "note": "Queen's best-known song.",
+        "tr": {
+          "note": "Queen'in en bilinen şarkısı."
+        }
+      }
+    ]
+  },
+  {
+    "id": "s_woolf",
+    "kind": "person",
+    "fields": [
+      "writer"
+    ],
+    "era": "1900-1945",
+    "cities": [
+      "London"
+    ],
+    "placeIds": [
+      "p_gordonsq",
+      "p_stjames"
+    ],
+    "avatar": "VW",
+    "title": "Virginia Woolf",
+    "subtitle": "Writer · 1882–1941",
+    "description": "A central figure of the Bloomsbury Group; Mrs Dalloway follows her own London walks.",
+    "tr": {
+      "title": "Virginia Woolf",
+      "subtitle": "Yazar · 1882–1941",
+      "description": "Bloomsbury Grubu'nun merkezindeki isim; Mrs Dalloway kendi Londra yürüyüşlerinin izinden gider."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_winehouse",
+    "kind": "person",
+    "fields": [
+      "musician"
+    ],
+    "era": "1945+",
+    "cities": [
+      "London"
+    ],
+    "placeIds": [
+      "p_amy_camden"
+    ],
+    "avatar": "AW",
+    "title": "Amy Winehouse",
+    "subtitle": "Singer · 1983–2011",
+    "description": "The voice of 'Back to Black' was the soul of Camden, where her statue now stands.",
+    "tr": {
+      "title": "Amy Winehouse",
+      "subtitle": "Şarkıcı · 1983–2011",
+      "description": "'Back to Black'in sesi Camden'ın ruhuydu; heykeli bugün orada duruyor."
+    },
+    "verification": "unverified",
+    "music": [
+      {
+        "title": "Back to Black",
+        "artist": "Amy Winehouse",
+        "note": "Title track of her 2006 album, written in Camden.",
+        "tr": {
+          "note": "2006 albümünün Camden'da yazılan adını veren şarkısı."
+        }
+      }
+    ]
+  },
+  {
+    "id": "s_newton",
+    "kind": "person",
+    "fields": [
+      "scientist"
+    ],
+    "era": "pre1800",
+    "cities": [
+      "Woolsthorpe",
+      "Cambridge",
+      "London"
+    ],
+    "placeIds": [
+      "p_woolsthorpe",
+      "p_trinity",
+      "p_westminster"
+    ],
+    "avatar": "IN",
+    "title": "Isaac Newton",
+    "subtitle": "Physicist and mathematician · 1643–1727",
+    "description": "From an apple tree at Woolsthorpe to a tomb in Westminster Abbey: the man who explained gravity.",
+    "tr": {
+      "title": "Isaac Newton",
+      "subtitle": "Fizikçi, matematikçi · 1643–1727",
+      "description": "Woolsthorpe'daki elma ağacından Westminster Manastırı'ndaki mezara: yerçekimini açıklayan adam."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_crick",
+    "kind": "person",
+    "fields": [
+      "scientist"
+    ],
+    "era": "1945+",
+    "cities": [
+      "Cambridge"
+    ],
+    "placeIds": [
+      "p_eagle_cambridge"
+    ],
+    "avatar": "FC",
+    "title": "Francis Crick",
+    "subtitle": "Molecular biologist, Nobel 1962 · 1916–2004",
+    "description": "With James Watson, and building on Rosalind Franklin's X-ray images, he described the double helix of DNA in 1953.",
+    "tr": {
+      "title": "Francis Crick",
+      "subtitle": "Moleküler biyolog, Nobel 1962 · 1916–2004",
+      "description": "James Watson'la birlikte ve Rosalind Franklin'in X-ışını görüntülerinden yola çıkarak 1953'te DNA'nın çift sarmalını tanımladı."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_hawking",
+    "kind": "person",
+    "fields": [
+      "scientist"
+    ],
+    "era": "1945+",
+    "cities": [
+      "Cambridge",
+      "London"
+    ],
+    "placeIds": [
+      "p_caius",
+      "p_westminster"
+    ],
+    "avatar": "SH",
+    "title": "Stephen Hawking",
+    "subtitle": "Physicist · 1942–2018",
+    "description": "The Cambridge cosmologist of black holes; his ashes lie in Westminster Abbey between Newton and Darwin.",
+    "tr": {
+      "title": "Stephen Hawking",
+      "subtitle": "Fizikçi · 1942–2018",
+      "description": "Kara deliklerin Cambridge'li kozmoloğu; külleri Westminster Manastırı'nda Newton ile Darwin'in arasında."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_tolkien",
+    "kind": "person",
+    "fields": [
+      "writer"
+    ],
+    "era": "1900-1945",
+    "cities": [
+      "Oxford"
+    ],
+    "placeIds": [
+      "p_tolkien_house",
+      "p_eaglechild"
+    ],
+    "avatar": "JT",
+    "title": "J.R.R. Tolkien",
+    "subtitle": "Writer · 1892–1973",
+    "description": "The Oxford professor who created Middle-earth, and a regular at the Inklings' Tuesday meetings.",
+    "tr": {
+      "title": "J.R.R. Tolkien",
+      "subtitle": "Yazar · 1892–1973",
+      "description": "Orta Dünya'yı yaratan Oxford profesörü ve Inklings'in salı buluşmalarının müdavimi."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_lewis",
+    "kind": "person",
+    "fields": [
+      "writer"
+    ],
+    "era": "1900-1945",
+    "cities": [
+      "Oxford"
+    ],
+    "placeIds": [
+      "p_eaglechild"
+    ],
+    "avatar": "CL",
+    "title": "C.S. Lewis",
+    "subtitle": "Writer · 1898–1963",
+    "description": "Author of The Chronicles of Narnia and Tolkien's close friend in the Inklings.",
+    "tr": {
+      "title": "C.S. Lewis",
+      "subtitle": "Yazar · 1898–1963",
+      "description": "Narnia Günlükleri'nin yazarı ve Inklings'te Tolkien'in yakın dostu."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_austen",
+    "kind": "person",
+    "fields": [
+      "writer"
+    ],
+    "era": "19c",
+    "cities": [
+      "Bath",
+      "Chawton"
+    ],
+    "placeIds": [
+      "p_austen_bath",
+      "p_chawton"
+    ],
+    "avatar": "JA",
+    "title": "Jane Austen",
+    "subtitle": "Writer · 1775–1817",
+    "description": "Author of Pride and Prejudice; Bath fills her novels, and Chawton was where she wrote them.",
+    "tr": {
+      "title": "Jane Austen",
+      "subtitle": "Yazar · 1775–1817",
+      "description": "Aşk ve Gurur'un yazarı; Bath romanlarını doldurur, Chawton ise onları yazdığı yerdir."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_chaplin",
+    "kind": "person",
+    "fields": [
+      "filmmaker"
+    ],
+    "era": "1900-1945",
+    "cities": [
+      "Corsier-sur-Vevey"
+    ],
+    "placeIds": [
+      "p_chaplin"
+    ],
+    "avatar": "CC",
+    "title": "Charlie Chaplin",
+    "subtitle": "Actor and director · 1889–1977",
+    "description": "The Little Tramp spent his last 25 years in a Swiss manor above Lake Geneva.",
+    "tr": {
+      "title": "Charlie Chaplin",
+      "subtitle": "Oyuncu, yönetmen · 1889–1977",
+      "description": "Şarlo son 25 yılını Cenevre Gölü'ne bakan bir İsviçre malikânesinde geçirdi."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_brecht",
+    "kind": "person",
+    "fields": [
+      "writer"
+    ],
+    "era": "1900-1945",
+    "cities": [
+      "Berlin"
+    ],
+    "placeIds": [
+      "p_brecht"
+    ],
+    "avatar": "BB",
+    "title": "Bertolt Brecht",
+    "subtitle": "Playwright · 1898–1956",
+    "description": "The author of The Threepenny Opera spent his last years in East Berlin.",
+    "tr": {
+      "title": "Bertolt Brecht",
+      "subtitle": "Oyun yazarı · 1898–1956",
+      "description": "Üç Kuruşluk Opera'nın yazarı son yıllarını Doğu Berlin'de geçirdi."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_bowie",
+    "kind": "person",
+    "fields": [
+      "musician"
+    ],
+    "era": "1945+",
+    "cities": [
+      "Berlin"
+    ],
+    "placeIds": [
+      "p_bowie_berlin",
+      "p_hansa"
+    ],
+    "avatar": "DB",
+    "title": "David Bowie",
+    "subtitle": "Musician · 1947–2016",
+    "description": "Bowie's Berlin years produced Low and 'Heroes', recorded by the Wall.",
+    "tr": {
+      "title": "David Bowie",
+      "subtitle": "Müzisyen · 1947–2016",
+      "description": "Bowie'nin Berlin yılları, Duvar'ın yanında kaydedilen Low ve 'Heroes' albümlerini doğurdu."
+    },
+    "verification": "unverified",
+    "music": [
+      {
+        "title": "\"Heroes\"",
+        "artist": "David Bowie",
+        "note": "Recorded at Hansa Studios in sight of the Berlin Wall.",
+        "tr": {
+          "note": "Berlin Duvarı'nı gören Hansa Stüdyoları'nda kaydedildi."
+        }
+      }
+    ]
+  },
+  {
+    "id": "s_owens",
+    "kind": "person",
+    "fields": [
+      "athlete"
+    ],
+    "era": "1900-1945",
+    "cities": [
+      "Berlin"
+    ],
+    "placeIds": [
+      "p_olympiastadion"
+    ],
+    "avatar": "JO",
+    "title": "Jesse Owens",
+    "subtitle": "Athlete · 1913–1980",
+    "description": "Four Olympic golds in Berlin in 1936, a defining moment of sport history.",
+    "tr": {
+      "title": "Jesse Owens",
+      "subtitle": "Atlet · 1913–1980",
+      "description": "1936 Berlin Olimpiyatları'nda dört altın; spor tarihinin dönüm noktalarından biri."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_havel",
+    "kind": "person",
+    "fields": [
+      "leader",
+      "writer"
+    ],
+    "era": "1945+",
+    "cities": [
+      "Prague"
+    ],
+    "placeIds": [
+      "p_slavia"
+    ],
+    "avatar": "VH",
+    "title": "Václav Havel",
+    "subtitle": "Playwright and president · 1936–2011",
+    "description": "The dissident playwright who became president after the Velvet Revolution was a regular at Café Slavia.",
+    "tr": {
+      "title": "Václav Havel",
+      "subtitle": "Oyun yazarı, cumhurbaşkanı · 1936–2011",
+      "description": "Kadife Devrim'den sonra cumhurbaşkanı olan muhalif oyun yazarı Café Slavia'nın müdavimiydi."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_dvorak",
+    "kind": "person",
+    "fields": [
+      "musician"
+    ],
+    "era": "19c",
+    "cities": [
+      "Prague"
+    ],
+    "placeIds": [
+      "p_dvorak"
+    ],
+    "avatar": "AD",
+    "title": "Antonín Dvořák",
+    "subtitle": "Composer · 1841–1904",
+    "description": "The Czech composer of the New World Symphony.",
+    "tr": {
+      "title": "Antonín Dvořák",
+      "subtitle": "Besteci · 1841–1904",
+      "description": "Yeni Dünya Senfonisi'nin Çek bestecisi."
+    },
+    "verification": "unverified",
+    "music": [
+      {
+        "title": "Symphony No. 9 'From the New World'",
+        "artist": "Antonín Dvořák",
+        "note": "Written in America in 1893.",
+        "tr": {
+          "note": "1893'te Amerika'da yazıldı."
+        }
+      }
+    ]
+  },
+  {
+    "id": "s_schiele",
+    "kind": "person",
+    "fields": [
+      "painter"
+    ],
+    "era": "1900-1945",
+    "cities": [
+      "Vienna"
+    ],
+    "placeIds": [
+      "p_leopold",
+      "p_cafemuseum"
+    ],
+    "avatar": "ES",
+    "title": "Egon Schiele",
+    "subtitle": "Painter · 1890–1918",
+    "description": "Klimt's protégé and Vienna's most provocative painter, who died at 28.",
+    "tr": {
+      "title": "Egon Schiele",
+      "subtitle": "Ressam · 1890–1918",
+      "description": "Klimt'in öğrencisi ve Viyana'nın en çarpıcı ressamı; 28 yaşında öldü."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_mahler",
+    "kind": "person",
+    "fields": [
+      "musician"
+    ],
+    "era": "19c",
+    "cities": [
+      "Vienna"
+    ],
+    "placeIds": [
+      "p_staatsoper"
+    ],
+    "avatar": "GM",
+    "title": "Gustav Mahler",
+    "subtitle": "Composer and conductor · 1860–1911",
+    "description": "Director of the Vienna Court Opera for ten years, and a symphonist of vast ambition.",
+    "tr": {
+      "title": "Gustav Mahler",
+      "subtitle": "Besteci, şef · 1860–1911",
+      "description": "On yıl Viyana Saray Operası'nın direktörlüğünü yapan, büyük senfonilerin bestecisi."
+    },
+    "verification": "unverified",
+    "music": [
+      {
+        "title": "Symphony No. 5: Adagietto",
+        "artist": "Gustav Mahler",
+        "note": "Known worldwide from Visconti's film Death in Venice.",
+        "tr": {
+          "note": "Visconti'nin Venedik'te Ölüm filmiyle dünyaca tanındı."
+        }
+      }
+    ]
+  },
+  {
+    "id": "s_wittgenstein",
+    "kind": "person",
+    "fields": [
+      "thinker"
+    ],
+    "era": "1900-1945",
+    "cities": [
+      "Vienna"
+    ],
+    "placeIds": [
+      "p_haus_wittgenstein"
+    ],
+    "avatar": "LW",
+    "title": "Ludwig Wittgenstein",
+    "subtitle": "Philosopher · 1889–1951",
+    "description": "The Viennese philosopher of language, who also designed a house for his sister.",
+    "tr": {
+      "title": "Ludwig Wittgenstein",
+      "subtitle": "Filozof · 1889–1951",
+      "description": "Dil üzerine düşünen Viyanalı filozof; kız kardeşi için bir ev de tasarladı."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_strauss",
+    "kind": "person",
+    "fields": [
+      "musician"
+    ],
+    "era": "19c",
+    "cities": [
+      "Vienna"
+    ],
+    "placeIds": [
+      "p_strauss"
+    ],
+    "avatar": "JS",
+    "title": "Johann Strauss II",
+    "subtitle": "Composer · 1825–1899",
+    "description": "The 'Waltz King' of Vienna.",
+    "tr": {
+      "title": "II. Johann Strauss",
+      "subtitle": "Besteci · 1825–1899",
+      "description": "Viyana'nın 'Vals Kralı'."
+    },
+    "verification": "unverified",
+    "music": [
+      {
+        "title": "The Blue Danube",
+        "artist": "Johann Strauss II",
+        "note": "Vienna's unofficial anthem, from 1867.",
+        "tr": {
+          "note": "1867'den beri Viyana'nın gayriresmî marşı."
+        }
+      }
+    ]
+  },
+  {
+    "id": "s_zweig",
+    "kind": "person",
+    "fields": [
+      "writer"
+    ],
+    "era": "1900-1945",
+    "cities": [
+      "Salzburg"
+    ],
+    "placeIds": [
+      "p_zweig_salzburg"
+    ],
+    "avatar": "SZ",
+    "title": "Stefan Zweig",
+    "subtitle": "Writer · 1881–1942",
+    "description": "The Viennese author of The World of Yesterday wrote his best-known stories in Salzburg.",
+    "tr": {
+      "title": "Stefan Zweig",
+      "subtitle": "Yazar · 1881–1942",
+      "description": "Dünün Dünyası'nın Viyanalı yazarı en bilinen öykülerini Salzburg'da yazdı."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_michelangelo",
+    "kind": "person",
+    "fields": [
+      "painter",
+      "architect"
+    ],
+    "era": "pre1800",
+    "cities": [
+      "Florence",
+      "Rome"
+    ],
+    "placeIds": [
+      "p_accademia",
+      "p_sistine",
+      "p_santacroce"
+    ],
+    "avatar": "M",
+    "title": "Michelangelo",
+    "subtitle": "Sculptor, painter, architect · 1475–1564",
+    "description": "From the David in Florence to the Sistine ceiling in Rome.",
+    "tr": {
+      "title": "Michelangelo",
+      "subtitle": "Heykeltıraş, ressam, mimar · 1475–1564",
+      "description": "Floransa'daki Davut'tan Roma'daki Sistine tavanına."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_caravaggio",
+    "kind": "person",
+    "fields": [
+      "painter"
+    ],
+    "era": "pre1800",
+    "cities": [
+      "Rome"
+    ],
+    "placeIds": [
+      "p_sanluigi"
+    ],
+    "avatar": "C",
+    "title": "Caravaggio",
+    "subtitle": "Painter · 1571–1610",
+    "description": "The master of light and shadow; his Saint Matthew paintings can be seen free in a Roman church.",
+    "tr": {
+      "title": "Caravaggio",
+      "subtitle": "Ressam · 1571–1610",
+      "description": "Işık ve gölgenin ustası; Aziz Matta tabloları Roma'daki bir kilisede ücretsiz görülebilir."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_dante",
+    "kind": "person",
+    "fields": [
+      "poet"
+    ],
+    "era": "pre1800",
+    "cities": [
+      "Florence"
+    ],
+    "placeIds": [
+      "p_casadante",
+      "p_battistero"
+    ],
+    "avatar": "DA",
+    "title": "Dante Alighieri",
+    "subtitle": "Poet · 1265–1321",
+    "description": "The Florentine poet of The Divine Comedy, baptised in the Baptistery of San Giovanni.",
+    "tr": {
+      "title": "Dante Alighieri",
+      "subtitle": "Şair · 1265–1321",
+      "description": "İlahi Komedya'nın Floransalı şairi; San Giovanni Vaftizhanesi'nde vaftiz edildi."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_galileo",
+    "kind": "person",
+    "fields": [
+      "scientist"
+    ],
+    "era": "pre1800",
+    "cities": [
+      "Pisa",
+      "Florence"
+    ],
+    "placeIds": [
+      "p_pisa",
+      "p_museogalileo",
+      "p_santacroce"
+    ],
+    "avatar": "GG",
+    "title": "Galileo Galilei",
+    "subtitle": "Astronomer and physicist · 1564–1642",
+    "description": "Born in Pisa, he turned his telescope to the sky and is buried in Florence's Santa Croce.",
+    "tr": {
+      "title": "Galileo Galilei",
+      "subtitle": "Gökbilimci, fizikçi · 1564–1642",
+      "description": "Pisa'da doğdu, teleskobunu gökyüzüne çevirdi; Floransa'daki Santa Croce'de gömülü."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_leonardo",
+    "kind": "person",
+    "fields": [
+      "painter",
+      "scientist"
+    ],
+    "era": "pre1800",
+    "cities": [
+      "Milan",
+      "Florence",
+      "Amboise"
+    ],
+    "placeIds": [
+      "p_lastsupper",
+      "p_uffizi",
+      "p_closluce"
+    ],
+    "avatar": "LV",
+    "title": "Leonardo da Vinci",
+    "subtitle": "Painter, inventor · 1452–1519",
+    "description": "The universal genius: The Last Supper in Milan, works in the Uffizi, and his final home in the Loire Valley.",
+    "tr": {
+      "title": "Leonardo da Vinci",
+      "subtitle": "Ressam, mucit · 1452–1519",
+      "description": "Evrensel deha: Milano'da Son Akşam Yemeği, Uffizi'de eserleri ve Loire Vadisi'ndeki son evi."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_verdi",
+    "kind": "person",
+    "fields": [
+      "musician"
+    ],
+    "era": "19c",
+    "cities": [
+      "Milan"
+    ],
+    "placeIds": [
+      "p_scala",
+      "p_grandhotel_milano"
+    ],
+    "avatar": "GV",
+    "title": "Giuseppe Verdi",
+    "subtitle": "Composer · 1813–1901",
+    "description": "Italy's great opera composer premiered many works at La Scala.",
+    "tr": {
+      "title": "Giuseppe Verdi",
+      "subtitle": "Besteci · 1813–1901",
+      "description": "İtalya'nın büyük opera bestecisi birçok eserini ilk kez La Scala'da sahneledi."
+    },
+    "verification": "unverified",
+    "music": [
+      {
+        "title": "Va, pensiero (Nabucco)",
+        "artist": "Giuseppe Verdi",
+        "note": "The chorus from Nabucco, which triumphed at La Scala in 1842.",
+        "tr": {
+          "note": "1842'de La Scala'da büyük başarı kazanan Nabucco'nun korosu."
+        }
+      }
+    ]
+  },
+  {
+    "id": "s_casanova",
+    "kind": "person",
+    "fields": [
+      "writer"
+    ],
+    "era": "pre1800",
+    "cities": [
+      "Venice"
+    ],
+    "placeIds": [
+      "p_florian",
+      "p_doge"
+    ],
+    "avatar": "GC",
+    "title": "Giacomo Casanova",
+    "subtitle": "Writer and adventurer · 1725–1798",
+    "description": "The Venetian adventurer whose memoirs describe his famous escape from the Doge's Palace prison.",
+    "tr": {
+      "title": "Giacomo Casanova",
+      "subtitle": "Yazar, maceracı · 1725–1798",
+      "description": "Anılarında Doçlar Sarayı zindanından ünlü kaçışını anlatan Venedikli maceracı."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_vivaldi",
+    "kind": "person",
+    "fields": [
+      "musician"
+    ],
+    "era": "pre1800",
+    "cities": [
+      "Venice"
+    ],
+    "placeIds": [
+      "p_pieta_venezia"
+    ],
+    "avatar": "AV",
+    "title": "Antonio Vivaldi",
+    "subtitle": "Composer · 1678–1741",
+    "description": "The 'Red Priest' of Venice, composer of The Four Seasons, taught music at the Pietà orphanage.",
+    "tr": {
+      "title": "Antonio Vivaldi",
+      "subtitle": "Besteci · 1678–1741",
+      "description": "Dört Mevsim'in bestecisi, Venedik'in 'Kızıl Rahip'i, Pietà yetimhanesinde müzik öğretti."
+    },
+    "verification": "unverified",
+    "music": [
+      {
+        "title": "The Four Seasons",
+        "artist": "Antonio Vivaldi",
+        "note": "His most famous set of violin concertos.",
+        "tr": {
+          "note": "En ünlü keman konçertoları dizisi."
+        }
+      }
+    ]
+  },
+  {
+    "id": "s_velazquez",
+    "kind": "person",
+    "fields": [
+      "painter"
+    ],
+    "era": "pre1800",
+    "cities": [
+      "Madrid"
+    ],
+    "placeIds": [
+      "p_prado"
+    ],
+    "avatar": "DV",
+    "title": "Diego Velázquez",
+    "subtitle": "Painter · 1599–1660",
+    "description": "Court painter of Philip IV; Las Meninas is the jewel of the Prado.",
+    "tr": {
+      "title": "Diego Velázquez",
+      "subtitle": "Ressam · 1599–1660",
+      "description": "IV. Felipe'nin saray ressamı; Nedimeler Prado'nun incisi."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_cervantes",
+    "kind": "person",
+    "fields": [
+      "writer"
+    ],
+    "era": "pre1800",
+    "cities": [
+      "Alcalá de Henares"
+    ],
+    "placeIds": [
+      "p_cervantes_casa"
+    ],
+    "avatar": "MC",
+    "title": "Miguel de Cervantes",
+    "subtitle": "Writer · 1547–1616",
+    "description": "The author of Don Quixote, often called the first modern novel.",
+    "tr": {
+      "title": "Miguel de Cervantes",
+      "subtitle": "Yazar · 1547–1616",
+      "description": "Sıklıkla ilk modern roman sayılan Don Kişot'un yazarı."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_lorca",
+    "kind": "person",
+    "fields": [
+      "poet",
+      "writer"
+    ],
+    "era": "1900-1945",
+    "cities": [
+      "Madrid",
+      "Granada"
+    ],
+    "placeIds": [
+      "p_residencia",
+      "p_huerta_lorca"
+    ],
+    "avatar": "FG",
+    "title": "Federico García Lorca",
+    "subtitle": "Poet and playwright · 1898–1936",
+    "description": "The Andalusian poet befriended Dalí and Buñuel in Madrid and wrote in his family's summer house in Granada.",
+    "tr": {
+      "title": "Federico García Lorca",
+      "subtitle": "Şair, oyun yazarı · 1898–1936",
+      "description": "Endülüslü şair Madrid'de Dalí ve Buñuel'le dost oldu, Granada'daki aile yazlığında yazdı."
+    },
+    "verification": "unverified",
+    "music": [
+      {
+        "title": "Canciones populares españolas",
+        "artist": "Federico García Lorca & La Argentinita",
+        "note": "In 1931 Lorca recorded his folk-song arrangements at the piano with the dancer La Argentinita.",
+        "tr": {
+          "note": "Lorca 1931'de halk şarkısı düzenlemelerini dansçı La Argentinita ile piyanoda kaydetti."
+        }
+      }
+    ]
+  },
+  {
+    "id": "s_miro",
+    "kind": "person",
+    "fields": [
+      "painter"
+    ],
+    "era": "1900-1945",
+    "cities": [
+      "Barcelona"
+    ],
+    "placeIds": [
+      "p_miro"
+    ],
+    "avatar": "JM",
+    "title": "Joan Miró",
+    "subtitle": "Painter · 1893–1983",
+    "description": "The Catalan painter of stars and birds created his own museum on Montjuïc.",
+    "tr": {
+      "title": "Joan Miró",
+      "subtitle": "Ressam · 1893–1983",
+      "description": "Yıldızların ve kuşların Katalan ressamı, Montjuïc'te kendi müzesini kurdu."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_cruyff",
+    "kind": "person",
+    "fields": [
+      "athlete"
+    ],
+    "era": "1945+",
+    "cities": [
+      "Barcelona"
+    ],
+    "placeIds": [
+      "p_campnou"
+    ],
+    "avatar": "JC",
+    "title": "Johan Cruyff",
+    "subtitle": "Footballer and coach · 1947–2016",
+    "description": "The father of 'total football' shaped FC Barcelona as player and coach.",
+    "tr": {
+      "title": "Johan Cruyff",
+      "subtitle": "Futbolcu, teknik direktör · 1947–2016",
+      "description": "'Total futbol'un babası FC Barcelona'yı hem oyuncu hem teknik direktör olarak şekillendirdi."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_messi",
+    "kind": "person",
+    "fields": [
+      "athlete"
+    ],
+    "era": "1945+",
+    "cities": [
+      "Barcelona"
+    ],
+    "placeIds": [
+      "p_campnou"
+    ],
+    "avatar": "LM",
+    "title": "Lionel Messi",
+    "subtitle": "Footballer · b. 1987",
+    "description": "FC Barcelona's all-time top scorer played at Camp Nou from 2004 to 2021.",
+    "tr": {
+      "title": "Lionel Messi",
+      "subtitle": "Futbolcu · d. 1987",
+      "description": "FC Barcelona'nın tüm zamanların en golcü oyuncusu 2004–2021 arasında Camp Nou'da oynadı."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_saramago",
+    "kind": "person",
+    "fields": [
+      "writer"
+    ],
+    "era": "1945+",
+    "cities": [
+      "Lisbon"
+    ],
+    "placeIds": [
+      "p_casadosbicos"
+    ],
+    "avatar": "JS",
+    "title": "José Saramago",
+    "subtitle": "Writer, Nobel 1998 · 1922–2010",
+    "description": "The author of Blindness; his foundation and ashes are in Lisbon's Casa dos Bicos.",
+    "tr": {
+      "title": "José Saramago",
+      "subtitle": "Yazar, Nobel 1998 · 1922–2010",
+      "description": "Körlük'ün yazarı; vakfı ve külleri Lizbon'daki Casa dos Bicos'ta."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_amalia",
+    "kind": "person",
+    "fields": [
+      "musician"
+    ],
+    "era": "1945+",
+    "cities": [
+      "Lisbon"
+    ],
+    "placeIds": [
+      "p_amalia"
+    ],
+    "avatar": "AR",
+    "title": "Amália Rodrigues",
+    "subtitle": "Fado singer · 1920–1999",
+    "description": "The 'Queen of Fado' carried Portugal's music to the world.",
+    "tr": {
+      "title": "Amália Rodrigues",
+      "subtitle": "Fado şarkıcısı · 1920–1999",
+      "description": "'Fado'nun Kraliçesi' Portekiz müziğini dünyaya taşıdı."
+    },
+    "verification": "unverified",
+    "music": [
+      {
+        "title": "Estranha forma de vida",
+        "artist": "Amália Rodrigues",
+        "note": "She wrote the lyrics of this fado herself.",
+        "tr": {
+          "note": "Bu fadonun sözlerini kendisi yazdı."
+        }
+      }
+    ]
+  },
+  {
+    "id": "s_rembrandt",
+    "kind": "person",
+    "fields": [
+      "painter"
+    ],
+    "era": "pre1800",
+    "cities": [
+      "Amsterdam"
+    ],
+    "placeIds": [
+      "p_rembrandthuis",
+      "p_rijks"
+    ],
+    "avatar": "RR",
+    "title": "Rembrandt van Rijn",
+    "subtitle": "Painter · 1606–1669",
+    "description": "The master of the Dutch Golden Age lived on Jodenbreestraat; The Night Watch hangs in the Rijksmuseum.",
+    "tr": {
+      "title": "Rembrandt van Rijn",
+      "subtitle": "Ressam · 1606–1669",
+      "description": "Hollanda Altın Çağı'nın ustası Jodenbreestraat'ta yaşadı; Gece Devriyesi Rijksmuseum'da."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_magritte",
+    "kind": "person",
+    "fields": [
+      "painter"
+    ],
+    "era": "1900-1945",
+    "cities": [
+      "Brussels"
+    ],
+    "placeIds": [
+      "p_magritte"
+    ],
+    "avatar": "RM",
+    "title": "René Magritte",
+    "subtitle": "Painter · 1898–1967",
+    "description": "The Belgian surrealist of bowler hats and pipes ('This is not a pipe').",
+    "tr": {
+      "title": "René Magritte",
+      "subtitle": "Ressam · 1898–1967",
+      "description": "Melon şapkaların ve pipoların Belçikalı gerçeküstücüsü ('Bu bir pipo değildir')."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_herge",
+    "kind": "person",
+    "fields": [
+      "painter"
+    ],
+    "era": "1900-1945",
+    "cities": [
+      "Louvain-la-Neuve"
+    ],
+    "placeIds": [
+      "p_herge"
+    ],
+    "avatar": "H",
+    "title": "Hergé",
+    "subtitle": "Cartoonist · 1907–1983",
+    "description": "The Belgian creator of Tintin.",
+    "tr": {
+      "title": "Hergé",
+      "subtitle": "Çizer · 1907–1983",
+      "description": "Tenten'in Belçikalı yaratıcısı."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_kandinsky",
+    "kind": "person",
+    "fields": [
+      "painter"
+    ],
+    "era": "1900-1945",
+    "cities": [
+      "Munich"
+    ],
+    "placeIds": [
+      "p_lenbachhaus"
+    ],
+    "avatar": "WK",
+    "title": "Wassily Kandinsky",
+    "subtitle": "Painter · 1866–1944",
+    "description": "A pioneer of abstract art and founder of the Blue Rider group in Munich.",
+    "tr": {
+      "title": "Wassily Kandinsky",
+      "subtitle": "Ressam · 1866–1944",
+      "description": "Soyut sanatın öncüsü ve Münih'teki Mavi Süvari grubunun kurucusu."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_munter",
+    "kind": "person",
+    "fields": [
+      "painter"
+    ],
+    "era": "1900-1945",
+    "cities": [
+      "Munich"
+    ],
+    "placeIds": [
+      "p_lenbachhaus"
+    ],
+    "avatar": "GM",
+    "title": "Gabriele Münter",
+    "subtitle": "Painter · 1877–1962",
+    "description": "A leading Blue Rider painter, who hid the group's works from the Nazis and later donated them to the Lenbachhaus.",
+    "tr": {
+      "title": "Gabriele Münter",
+      "subtitle": "Ressam · 1877–1962",
+      "description": "Mavi Süvari'nin önde gelen ressamı; grubun eserlerini Nazilerden saklayıp sonra Lenbachhaus'a bağışladı."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_mann",
+    "kind": "person",
+    "fields": [
+      "writer"
+    ],
+    "era": "1900-1945",
+    "cities": [
+      "Munich"
+    ],
+    "placeIds": [
+      "p_mann_munich"
+    ],
+    "avatar": "TM",
+    "title": "Thomas Mann",
+    "subtitle": "Writer, Nobel 1929 · 1875–1955",
+    "description": "Mann wrote The Magic Mountain in his Munich villa before leaving Germany in 1933.",
+    "tr": {
+      "title": "Thomas Mann",
+      "subtitle": "Yazar, Nobel 1929 · 1875–1955",
+      "description": "Mann, 1933'te Almanya'dan ayrılmadan önce Büyülü Dağ'ı Münih'teki villasında yazdı."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_bach",
+    "kind": "person",
+    "fields": [
+      "musician"
+    ],
+    "era": "pre1800",
+    "cities": [
+      "Leipzig"
+    ],
+    "placeIds": [
+      "p_thomaskirche"
+    ],
+    "avatar": "JS",
+    "title": "Johann Sebastian Bach",
+    "subtitle": "Composer · 1685–1750",
+    "description": "Bach spent his last 27 years as cantor of St Thomas in Leipzig, where he is buried.",
+    "tr": {
+      "title": "Johann Sebastian Bach",
+      "subtitle": "Besteci · 1685–1750",
+      "description": "Bach son 27 yılını Leipzig'deki Aziz Thomas'ın kantoru olarak geçirdi; orada gömülü."
+    },
+    "verification": "unverified",
+    "music": [
+      {
+        "title": "St Matthew Passion",
+        "artist": "J. S. Bach",
+        "note": "First performed at St Thomas Church in Leipzig.",
+        "tr": {
+          "note": "İlk kez Leipzig'deki Aziz Thomas Kilisesi'nde seslendirildi."
+        }
+      }
+    ]
+  },
+  {
+    "id": "s_molnar",
+    "kind": "person",
+    "fields": [
+      "writer"
+    ],
+    "era": "1900-1945",
+    "cities": [
+      "Budapest"
+    ],
+    "placeIds": [
+      "p_newyorkcafe",
+      "p_pal_utca"
+    ],
+    "avatar": "FM",
+    "title": "Ferenc Molnár",
+    "subtitle": "Writer · 1878–1952",
+    "description": "The author of The Paul Street Boys was a fixture of Budapest's café life.",
+    "tr": {
+      "title": "Ferenc Molnár",
+      "subtitle": "Yazar · 1878–1952",
+      "description": "Pál Sokağı Çocukları'nın yazarı Budapeşte kafe hayatının vazgeçilmeziydi."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_liszt",
+    "kind": "person",
+    "fields": [
+      "musician"
+    ],
+    "era": "19c",
+    "cities": [
+      "Budapest"
+    ],
+    "placeIds": [
+      "p_liszt"
+    ],
+    "avatar": "FL",
+    "title": "Franz Liszt",
+    "subtitle": "Composer and pianist · 1811–1886",
+    "description": "The great piano virtuoso founded Budapest's Academy of Music and lived in its building.",
+    "tr": {
+      "title": "Liszt Ferenc",
+      "subtitle": "Besteci, piyanist · 1811–1886",
+      "description": "Büyük piyano virtüözü Budapeşte Müzik Akademisi'ni kurdu ve binasında yaşadı."
+    },
+    "verification": "unverified",
+    "music": [
+      {
+        "title": "Hungarian Rhapsody No. 2",
+        "artist": "Franz Liszt",
+        "note": "His most famous piano piece.",
+        "tr": {
+          "note": "En ünlü piyano eseri."
+        }
+      }
+    ]
+  },
+  {
+    "id": "s_semmelweis",
+    "kind": "person",
+    "fields": [
+      "scientist"
+    ],
+    "era": "19c",
+    "cities": [
+      "Budapest"
+    ],
+    "placeIds": [
+      "p_semmelweis"
+    ],
+    "avatar": "IS",
+    "title": "Ignaz Semmelweis",
+    "subtitle": "Physician · 1818–1865",
+    "description": "The 'saviour of mothers', who showed that hand-washing prevents childbed fever.",
+    "tr": {
+      "title": "Ignaz Semmelweis",
+      "subtitle": "Hekim · 1818–1865",
+      "description": "El yıkamanın lohusa hummasını önlediğini gösteren 'annelerin kurtarıcısı'."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_copernicus",
+    "kind": "person",
+    "fields": [
+      "scientist"
+    ],
+    "era": "pre1800",
+    "cities": [
+      "Krakow"
+    ],
+    "placeIds": [
+      "p_collegium"
+    ],
+    "avatar": "NC",
+    "title": "Nicolaus Copernicus",
+    "subtitle": "Astronomer · 1473–1543",
+    "description": "He put the Sun at the centre of the universe; he studied at Kraków's university.",
+    "tr": {
+      "title": "Nikolaus Kopernik",
+      "subtitle": "Gökbilimci · 1473–1543",
+      "description": "Güneş'i evrenin merkezine koydu; Krakov'daki üniversitede okudu."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_mendel",
+    "kind": "person",
+    "fields": [
+      "scientist"
+    ],
+    "era": "19c",
+    "cities": [
+      "Brno"
+    ],
+    "placeIds": [
+      "p_mendel"
+    ],
+    "avatar": "GM",
+    "title": "Gregor Mendel",
+    "subtitle": "Scientist and monk · 1822–1884",
+    "description": "The father of genetics, who discovered the laws of inheritance with pea plants in Brno.",
+    "tr": {
+      "title": "Gregor Mendel",
+      "subtitle": "Bilim insanı, keşiş · 1822–1884",
+      "description": "Brno'da bezelyelerle kalıtım yasalarını keşfeden genetiğin babası."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_socrates",
+    "kind": "person",
+    "fields": [
+      "thinker"
+    ],
+    "era": "pre1800",
+    "cities": [
+      "Athens"
+    ],
+    "placeIds": [
+      "p_agora"
+    ],
+    "avatar": "S",
+    "title": "Socrates",
+    "subtitle": "Philosopher · c. 470–399 BC",
+    "description": "He wrote nothing, but questioned everyone in the Agora of Athens.",
+    "tr": {
+      "title": "Sokrates",
+      "subtitle": "Filozof · y. MÖ 470–399",
+      "description": "Hiçbir şey yazmadı, ama Atina Agorası'nda herkese sorular sordu."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_plato",
+    "kind": "person",
+    "fields": [
+      "thinker"
+    ],
+    "era": "pre1800",
+    "cities": [
+      "Athens"
+    ],
+    "placeIds": [
+      "p_akadimia"
+    ],
+    "avatar": "P",
+    "title": "Plato",
+    "subtitle": "Philosopher · c. 428–348 BC",
+    "description": "Socrates' student founded the Academy in a grove outside Athens.",
+    "tr": {
+      "title": "Platon",
+      "subtitle": "Filozof · y. MÖ 428–348",
+      "description": "Sokrates'in öğrencisi, Atina dışındaki bir korulukta Akademi'yi kurdu."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_pericles",
+    "kind": "person",
+    "fields": [
+      "leader"
+    ],
+    "era": "pre1800",
+    "cities": [
+      "Athens"
+    ],
+    "placeIds": [
+      "p_acropolis"
+    ],
+    "avatar": "P",
+    "title": "Pericles",
+    "subtitle": "Statesman · c. 495–429 BC",
+    "description": "The leader of Athens' golden age, who commissioned the Parthenon.",
+    "tr": {
+      "title": "Perikles",
+      "subtitle": "Devlet adamı · y. MÖ 495–429",
+      "description": "Atina'nın altın çağının lideri; Parthenon'u yaptırdı."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_abba",
+    "kind": "person",
+    "fields": [
+      "musician"
+    ],
+    "era": "1945+",
+    "cities": [
+      "Stockholm"
+    ],
+    "placeIds": [
+      "p_abba"
+    ],
+    "avatar": "A",
+    "title": "ABBA",
+    "subtitle": "Band · from 1972",
+    "description": "Sweden's most successful band, from 'Waterloo' to 'Dancing Queen'.",
+    "tr": {
+      "title": "ABBA",
+      "subtitle": "Müzik grubu · 1972'den beri",
+      "description": "'Waterloo'dan 'Dancing Queen'e, İsveç'in en başarılı grubu."
+    },
+    "verification": "unverified",
+    "music": [
+      {
+        "title": "Waterloo",
+        "artist": "ABBA",
+        "note": "Won the Eurovision Song Contest in 1974.",
+        "tr": {
+          "note": "1974'te Eurovision Şarkı Yarışması'nı kazandı."
+        }
+      },
+      {
+        "title": "Dancing Queen",
+        "artist": "ABBA",
+        "note": "Their biggest hit.",
+        "tr": {
+          "note": "En büyük hitleri."
+        }
+      }
+    ]
+  },
+  {
+    "id": "s_nobel",
+    "kind": "person",
+    "fields": [
+      "scientist"
+    ],
+    "era": "19c",
+    "cities": [
+      "Stockholm"
+    ],
+    "placeIds": [
+      "p_nobelmuseum"
+    ],
+    "avatar": "AN",
+    "title": "Alfred Nobel",
+    "subtitle": "Chemist and inventor · 1833–1896",
+    "description": "The inventor of dynamite left his fortune to found the Nobel Prizes.",
+    "tr": {
+      "title": "Alfred Nobel",
+      "subtitle": "Kimyager, mucit · 1833–1896",
+      "description": "Dinamitin mucidi servetini Nobel Ödülleri'ni kurmak için bıraktı."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_lindgren",
+    "kind": "person",
+    "fields": [
+      "writer"
+    ],
+    "era": "1945+",
+    "cities": [
+      "Stockholm"
+    ],
+    "placeIds": [
+      "p_lindgren"
+    ],
+    "avatar": "AL",
+    "title": "Astrid Lindgren",
+    "subtitle": "Writer · 1907–2002",
+    "description": "The creator of Pippi Longstocking wrote in her Stockholm apartment for six decades.",
+    "tr": {
+      "title": "Astrid Lindgren",
+      "subtitle": "Yazar · 1907–2002",
+      "description": "Pippi Uzunçorap'ın yaratıcısı altmış yıl boyunca Stockholm'deki dairesinde yazdı."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_joyce",
+    "kind": "person",
+    "fields": [
+      "writer"
+    ],
+    "era": "1900-1945",
+    "cities": [
+      "Dublin"
+    ],
+    "placeIds": [
+      "p_joyce_tower",
+      "p_davy_byrnes"
+    ],
+    "avatar": "JJ",
+    "title": "James Joyce",
+    "subtitle": "Writer · 1882–1941",
+    "description": "Joyce left Dublin young but never stopped writing about it.",
+    "tr": {
+      "title": "James Joyce",
+      "subtitle": "Yazar · 1882–1941",
+      "description": "Joyce Dublin'den genç yaşta ayrıldı, ama onu yazmayı hiç bırakmadı."
+    },
+    "verification": "unverified",
+    "music": [
+      {
+        "title": "Là ci darem la mano",
+        "artist": "W. A. Mozart",
+        "note": "Joyce was a fine tenor and wove this duet into Ulysses.",
+        "tr": {
+          "note": "Joyce iyi bir tenordu ve bu düeti Ulysses'e işledi."
+        }
+      }
+    ]
+  },
+  {
+    "id": "s_pierreloti",
+    "kind": "person",
+    "fields": [
+      "writer"
+    ],
+    "era": "19c",
+    "cities": [
+      "Istanbul"
+    ],
+    "placeIds": [
+      "p_pierreloti"
+    ],
+    "avatar": "PL",
+    "title": "Pierre Loti",
+    "subtitle": "Writer · 1850–1923",
+    "description": "The French naval officer and novelist who fell in love with Istanbul; a hilltop café in Eyüp bears his name.",
+    "tr": {
+      "title": "Pierre Loti",
+      "subtitle": "Yazar · 1850–1923",
+      "description": "İstanbul'a âşık olan Fransız deniz subayı ve romancı; Eyüp'teki tepedeki kahve onun adını taşır."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_barismanco",
+    "kind": "person",
+    "fields": [
+      "musician"
+    ],
+    "era": "1945+",
+    "cities": [
+      "Istanbul"
+    ],
+    "placeIds": [
+      "p_barismanco"
+    ],
+    "avatar": "BM",
+    "title": "Barış Manço",
+    "subtitle": "Musician · 1943–1999",
+    "description": "The pioneer of Anatolian rock and beloved TV host lived in Moda for years.",
+    "tr": {
+      "title": "Barış Manço",
+      "subtitle": "Müzisyen · 1943–1999",
+      "description": "Anadolu rock'ın öncüsü ve sevilen televizyoncu yıllarca Moda'da yaşadı."
+    },
+    "verification": "unverified",
+    "music": [
+      {
+        "title": "Dağlar Dağlar",
+        "artist": "Barış Manço",
+        "note": "His 1970 classic of Anatolian rock.",
+        "tr": {
+          "note": "Anadolu rock'ın 1970 tarihli klasiği."
+        }
+      }
+    ]
+  },
+  {
+    "id": "s_araguler",
+    "kind": "person",
+    "fields": [
+      "photographer"
+    ],
+    "era": "1945+",
+    "cities": [
+      "Istanbul"
+    ],
+    "placeIds": [
+      "p_araguler"
+    ],
+    "avatar": "AG",
+    "title": "Ara Güler",
+    "subtitle": "Photographer · 1928–2018",
+    "description": "The 'Eye of Istanbul' documented the city for seven decades.",
+    "tr": {
+      "title": "Ara Güler",
+      "subtitle": "Fotoğrafçı · 1928–2018",
+      "description": "'İstanbul'un Gözü' şehri yetmiş yıl boyunca fotoğrafladı."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_akif",
+    "kind": "person",
+    "fields": [
+      "poet"
+    ],
+    "era": "1900-1945",
+    "cities": [
+      "Ankara"
+    ],
+    "placeIds": [
+      "p_ankara_akif"
+    ],
+    "avatar": "MA",
+    "title": "Mehmet Akif Ersoy",
+    "subtitle": "Poet · 1873–1936",
+    "description": "The poet of the Turkish national anthem, written in Ankara in 1921.",
+    "tr": {
+      "title": "Mehmet Akif Ersoy",
+      "subtitle": "Şair · 1873–1936",
+      "description": "1921'de Ankara'da yazılan İstiklal Marşı'nın şairi."
+    },
+    "verification": "unverified",
+    "music": [
+      {
+        "title": "İstiklal Marşı",
+        "artist": "Osman Zeki Üngör",
+        "note": "Akif's poem became the national anthem in 1921; this has been its official music since 1930.",
+        "tr": {
+          "note": "Akif'in şiiri 1921'de milli marş oldu; 1930'dan beri resmî bestesi budur."
+        }
+      }
+    ]
+  },
+  {
+    "id": "s_dariomoreno",
+    "kind": "person",
+    "fields": [
+      "musician"
+    ],
+    "era": "1945+",
+    "cities": [
+      "Izmir"
+    ],
+    "placeIds": [
+      "p_izmir_asansor"
+    ],
+    "avatar": "DM",
+    "title": "Darío Moreno",
+    "subtitle": "Singer · 1921–1968",
+    "description": "The Izmir-born singer of \"Si tu vas à Rio\" grew up near the city's historic elevator.",
+    "tr": {
+      "title": "Darío Moreno",
+      "subtitle": "Şarkıcı · 1921–1968",
+      "description": "\"Si tu vas à Rio\"nun İzmirli şarkıcısı, şehrin tarihi asansörünün yakınında büyüdü."
+    },
+    "verification": "unverified",
+    "music": [
+      {
+        "title": "Si tu vas à Rio",
+        "artist": "Darío Moreno",
+        "note": "His 1958 hit that made him famous in France.",
+        "tr": {
+          "note": "Onu Fransa'da ünlü yapan 1958 tarihli şarkı."
+        }
+      }
+    ]
+  },
+  {
+    "id": "s_saygun",
+    "kind": "person",
+    "fields": [
+      "musician"
+    ],
+    "era": "1900-1945",
+    "cities": [
+      "Izmir"
+    ],
+    "placeIds": [
+      "p_izmir_saygun"
+    ],
+    "avatar": "AA",
+    "title": "Ahmed Adnan Saygun",
+    "subtitle": "Composer · 1907–1991",
+    "description": "One of the 'Turkish Five', composer of the oratorio Yunus Emre.",
+    "tr": {
+      "title": "Ahmed Adnan Saygun",
+      "subtitle": "Besteci · 1907–1991",
+      "description": "'Türk Beşleri'nden biri; Yunus Emre oratoryosunun bestecisi."
+    },
+    "verification": "unverified",
+    "music": [
+      {
+        "title": "Yunus Emre Oratoryosu",
+        "artist": "Ahmed Adnan Saygun",
+        "note": "Written in 1942 on poems by Yunus Emre.",
+        "tr": {
+          "note": "1942'de Yunus Emre'nin şiirleri üzerine yazıldı."
+        }
+      }
+    ]
+  },
+  {
+    "id": "s_rumi",
+    "kind": "person",
+    "fields": [
+      "poet",
+      "thinker"
+    ],
+    "era": "pre1800",
+    "cities": [
+      "Konya"
+    ],
+    "placeIds": [
+      "p_mevlana",
+      "p_sems"
+    ],
+    "avatar": "R",
+    "title": "Rumi (Mevlana)",
+    "subtitle": "Poet and mystic · 1207–1273",
+    "description": "The poet of love whose Masnavi is read worldwide; his meeting with Shams of Tabriz in Konya changed his life.",
+    "tr": {
+      "title": "Mevlana Celaleddin Rumi",
+      "subtitle": "Şair, mutasavvıf · 1207–1273",
+      "description": "Mesnevi'si tüm dünyada okunan aşk şairi; Konya'da Şems-i Tebrizi ile karşılaşması hayatını değiştirdi."
+    },
+    "verification": "unverified",
+    "music": [
+      {
+        "title": "Mevlevi Ayin (ney and sema music)",
+        "artist": "Mevlevi tradition",
+        "note": "The music of the whirling ceremony that grew from Rumi's circle.",
+        "tr": {
+          "note": "Mevlana'nın çevresinden doğan sema töreninin müziği."
+        }
+      }
+    ]
+  },
+  {
+    "id": "s_nasreddin",
+    "kind": "person",
+    "fields": [
+      "thinker"
+    ],
+    "era": "pre1800",
+    "cities": [
+      "Akşehir"
+    ],
+    "placeIds": [
+      "p_aksehir"
+    ],
+    "avatar": "NH",
+    "title": "Nasreddin Hodja",
+    "subtitle": "Folk sage · 13th century",
+    "description": "The humorist whose anecdotes are told from the Balkans to Central Asia.",
+    "tr": {
+      "title": "Nasreddin Hoca",
+      "subtitle": "Halk bilgesi · 13. yüzyıl",
+      "description": "Fıkraları Balkanlar'dan Orta Asya'ya anlatılan halk bilgesi."
+    },
+    "verification": "unverified"
+  },
+  {
+    "id": "s_asikveysel",
+    "kind": "person",
+    "fields": [
+      "musician",
+      "poet"
+    ],
+    "era": "1900-1945",
+    "cities": [
+      "Şarkışla"
+    ],
+    "placeIds": [
+      "p_asikveysel"
+    ],
+    "avatar": "ÂV",
+    "title": "Âşık Veysel",
+    "subtitle": "Folk poet and bard · 1894–1973",
+    "description": "The blind bard of 'Uzun İnce Bir Yoldayım', who travelled Anatolia with his saz.",
+    "tr": {
+      "title": "Âşık Veysel",
+      "subtitle": "Halk ozanı · 1894–1973",
+      "description": "'Uzun İnce Bir Yoldayım'ın kör ozanı, sazıyla Anadolu'yu dolaştı."
+    },
+    "verification": "unverified",
+    "music": [
+      {
+        "title": "Uzun İnce Bir Yoldayım",
+        "artist": "Âşık Veysel",
+        "note": "His best-known poem and song.",
+        "tr": {
+          "note": "En bilinen şiiri ve türküsü."
+        }
+      }
+    ]
+  },
+  {
+    "id": "w_phantom",
+    "kind": "work",
+    "fields": [],
+    "era": "1900-1945",
+    "cities": [
+      "Paris"
+    ],
+    "placeIds": [
+      "p_garnier"
+    ],
+    "avatar": "",
+    "title": "The Phantom of the Opera",
+    "subtitle": "Gaston Leroux · 1910",
+    "description": "A masked genius haunts the Paris Opera from its underground lake.",
+    "tr": {
+      "title": "Operadaki Hayalet",
+      "subtitle": "Gaston Leroux · 1910",
+      "description": "Maskeli bir deha, Paris Operası'na yeraltı gölünden musallat olur."
+    },
+    "verification": "unverified",
+    "workType": "book",
+    "music": [
+      {
+        "title": "The Phantom of the Opera",
+        "artist": "Andrew Lloyd Webber",
+        "note": "Title song of the 1986 musical based on the novel.",
+        "tr": {
+          "note": "Romandan uyarlanan 1986 müzikalinin adını veren şarkısı."
+        }
+      }
+    ]
+  },
+  {
+    "id": "w_romeojuliet",
+    "kind": "work",
+    "fields": [],
+    "era": "pre1800",
+    "cities": [
+      "Verona"
+    ],
+    "placeIds": [
+      "p_juliet"
+    ],
+    "avatar": "",
+    "title": "Romeo and Juliet",
+    "subtitle": "William Shakespeare · c. 1597",
+    "description": "The tragedy of two young lovers from rival families in Verona.",
+    "tr": {
+      "title": "Romeo ve Juliet",
+      "subtitle": "William Shakespeare · y. 1597",
+      "description": "Verona'da düşman iki ailenin genç âşıklarının trajedisi."
+    },
+    "verification": "unverified",
+    "workType": "book",
+    "music": [
+      {
+        "title": "Dance of the Knights",
+        "artist": "Sergei Prokofiev",
+        "note": "From Prokofiev's ballet Romeo and Juliet.",
+        "tr": {
+          "note": "Prokofiev'in Romeo ve Juliet balesinden."
+        }
+      }
+    ]
+  },
+  {
+    "id": "w_donquixote",
+    "kind": "work",
+    "fields": [],
+    "era": "pre1800",
+    "cities": [
+      "Consuegra"
+    ],
+    "placeIds": [
+      "p_consuegra"
+    ],
+    "avatar": "",
+    "title": "Don Quixote",
+    "subtitle": "Miguel de Cervantes · 1605–1615",
+    "description": "The knight of La Mancha who tilts at windmills.",
+    "tr": {
+      "title": "Don Kişot",
+      "subtitle": "Miguel de Cervantes · 1605–1615",
+      "description": "Yel değirmenlerine saldıran La Mancha şövalyesi."
+    },
+    "verification": "unverified",
+    "workType": "book"
+  },
+  {
+    "id": "w_faust",
+    "kind": "work",
+    "fields": [],
+    "era": "19c",
+    "cities": [
+      "Leipzig"
+    ],
+    "placeIds": [
+      "p_auerbach"
+    ],
+    "avatar": "",
+    "title": "Faust",
+    "subtitle": "Johann Wolfgang von Goethe · 1808",
+    "description": "Faust and Mephistopheles carouse with students in Auerbach's Cellar.",
+    "tr": {
+      "title": "Faust",
+      "subtitle": "Johann Wolfgang von Goethe · 1808",
+      "description": "Faust ile Mefistofeles, Auerbach'ın Mahzeni'nde öğrencilerle eğlenir."
+    },
+    "verification": "unverified",
+    "workType": "book"
+  },
+  {
+    "id": "w_paulstreet",
+    "kind": "work",
+    "fields": [],
+    "era": "1900-1945",
+    "cities": [
+      "Budapest"
+    ],
+    "placeIds": [
+      "p_pal_utca",
+      "p_fuveszkert"
+    ],
+    "avatar": "",
+    "title": "The Paul Street Boys",
+    "subtitle": "Ferenc Molnár · 1906",
+    "description": "Two gangs of boys fight over an empty lot in Budapest: a classic read by generations in Türkiye.",
+    "tr": {
+      "title": "Pál Sokağı Çocukları",
+      "subtitle": "Ferenc Molnár · 1906",
+      "description": "İki çocuk çetesi Budapeşte'de bir boş arsa için savaşır; Türkiye'de kuşaklar boyu okunan bir klasik."
+    },
+    "verification": "unverified",
+    "workType": "book"
+  },
+  {
+    "id": "w_lastsupper",
+    "kind": "work",
+    "fields": [],
+    "era": "pre1800",
+    "cities": [
+      "Milan"
+    ],
+    "placeIds": [
+      "p_lastsupper"
+    ],
+    "avatar": "",
+    "title": "The Last Supper",
+    "subtitle": "Leonardo da Vinci · 1495–1498",
+    "description": "Leonardo's mural of Christ's last meal, on a convent wall in Milan.",
+    "tr": {
+      "title": "Son Akşam Yemeği",
+      "subtitle": "Leonardo da Vinci · 1495–1498",
+      "description": "Leonardo'nun Milano'da bir manastır duvarına yaptığı İsa'nın son yemeği resmi."
+    },
+    "verification": "unverified",
+    "workType": "painting"
+  },
+  {
+    "id": "w_meninas",
+    "kind": "work",
+    "fields": [],
+    "era": "pre1800",
+    "cities": [
+      "Madrid"
+    ],
+    "placeIds": [
+      "p_prado"
+    ],
+    "avatar": "",
+    "title": "Las Meninas",
+    "subtitle": "Diego Velázquez · 1656",
+    "description": "A puzzle of gazes and mirrors at the Spanish court.",
+    "tr": {
+      "title": "Nedimeler",
+      "subtitle": "Diego Velázquez · 1656",
+      "description": "İspanyol sarayında bakışlar ve aynalardan oluşan bir bilmece."
+    },
+    "verification": "unverified",
+    "workType": "painting"
+  },
+  {
+    "id": "w_guernica",
+    "kind": "work",
+    "fields": [],
+    "era": "1900-1945",
+    "cities": [
+      "Madrid"
+    ],
+    "placeIds": [
+      "p_reinasofia"
+    ],
+    "avatar": "",
+    "title": "Guernica",
+    "subtitle": "Pablo Picasso · 1937",
+    "description": "Picasso's outcry against the bombing of a Basque town in the Spanish Civil War.",
+    "tr": {
+      "title": "Guernica",
+      "subtitle": "Pablo Picasso · 1937",
+      "description": "Picasso'nun İspanya İç Savaşı'nda bombalanan bir Bask kasabası için çığlığı."
+    },
+    "verification": "unverified",
+    "workType": "painting"
+  },
+  {
+    "id": "w_nightwatch",
+    "kind": "work",
+    "fields": [],
+    "era": "pre1800",
+    "cities": [
+      "Amsterdam"
+    ],
+    "placeIds": [
+      "p_rijks"
+    ],
+    "avatar": "",
+    "title": "The Night Watch",
+    "subtitle": "Rembrandt · 1642",
+    "description": "Rembrandt's monumental group portrait of an Amsterdam militia company.",
+    "tr": {
+      "title": "Gece Devriyesi",
+      "subtitle": "Rembrandt · 1642",
+      "description": "Rembrandt'ın bir Amsterdam milis bölüğünün anıtsal grup portresi."
+    },
+    "verification": "unverified",
+    "workType": "painting"
+  },
+  {
+    "id": "w_birthvenus",
+    "kind": "work",
+    "fields": [],
+    "era": "pre1800",
+    "cities": [
+      "Florence"
+    ],
+    "placeIds": [
+      "p_uffizi"
+    ],
+    "avatar": "",
+    "title": "The Birth of Venus",
+    "subtitle": "Sandro Botticelli · c. 1485",
+    "description": "Venus arrives on a shell: an icon of the Florentine Renaissance.",
+    "tr": {
+      "title": "Venüs'ün Doğuşu",
+      "subtitle": "Sandro Botticelli · y. 1485",
+      "description": "Venüs bir deniz kabuğuyla kıyıya gelir: Floransa Rönesansı'nın simgesi."
+    },
+    "verification": "unverified",
+    "workType": "painting"
+  },
+  {
+    "id": "w_dolcevita",
+    "kind": "work",
+    "fields": [],
+    "era": "1945+",
+    "cities": [
+      "Rome"
+    ],
+    "placeIds": [
+      "p_trevi",
+      "p_viaveneto"
+    ],
+    "avatar": "",
+    "title": "La Dolce Vita",
+    "subtitle": "Federico Fellini · 1960",
+    "description": "A journalist drifts through the nights of glamorous Rome.",
+    "tr": {
+      "title": "Tatlı Hayat",
+      "subtitle": "Federico Fellini · 1960",
+      "description": "Bir gazeteci gösterişli Roma'nın gecelerinde savrulur."
+    },
+    "verification": "unverified",
+    "workType": "film",
+    "music": [
+      {
+        "title": "La Dolce Vita (score)",
+        "artist": "Nino Rota",
+        "note": "Fellini's longtime composer.",
+        "tr": {
+          "note": "Fellini'nin uzun yıllar birlikte çalıştığı besteci."
+        }
+      }
+    ]
+  },
+  {
+    "id": "w_beforesunrise",
+    "kind": "work",
+    "fields": [],
+    "era": "1945+",
+    "cities": [
+      "Vienna"
+    ],
+    "placeIds": [
+      "p_sperl",
+      "p_prater"
+    ],
+    "avatar": "",
+    "title": "Before Sunrise",
+    "subtitle": "Richard Linklater · 1995",
+    "description": "Jesse and Céline's one night in Vienna, the first film of the trilogy.",
+    "tr": {
+      "title": "Gün Doğmadan",
+      "subtitle": "Richard Linklater · 1995",
+      "description": "Jesse ve Céline'in Viyana'daki tek gecesi; üçlemenin ilk filmi."
+    },
+    "verification": "unverified",
+    "workType": "film",
+    "music": [
+      {
+        "title": "Come Here",
+        "artist": "Kath Bloom",
+        "note": "The song Jesse and Céline listen to in the record-shop booth.",
+        "tr": {
+          "note": "Jesse ve Céline'in plak dükkânındaki kabinde dinlediği şarkı."
+        }
+      }
+    ]
+  },
+  {
+    "id": "w_thirdman",
+    "kind": "work",
+    "fields": [],
+    "era": "1945+",
+    "cities": [
+      "Vienna"
+    ],
+    "placeIds": [
+      "p_prater",
+      "p_cafemozart"
+    ],
+    "avatar": "",
+    "title": "The Third Man",
+    "subtitle": "Carol Reed · 1949",
+    "description": "Post-war Vienna, the giant Ferris wheel and Harry Lime.",
+    "tr": {
+      "title": "Üçüncü Adam",
+      "subtitle": "Carol Reed · 1949",
+      "description": "Savaş sonrası Viyana, dev dönme dolap ve Harry Lime."
+    },
+    "verification": "unverified",
+    "workType": "film",
+    "music": [
+      {
+        "title": "The Third Man Theme",
+        "artist": "Anton Karas",
+        "note": "The zither melody that became a worldwide hit.",
+        "tr": {
+          "note": "Dünya çapında hit olan çıtara melodisi."
+        }
+      }
+    ]
+  },
+  {
+    "id": "w_soundofmusic",
+    "kind": "work",
+    "fields": [],
+    "era": "1945+",
+    "cities": [
+      "Salzburg"
+    ],
+    "placeIds": [
+      "p_mirabell"
+    ],
+    "avatar": "",
+    "title": "The Sound of Music",
+    "subtitle": "Robert Wise · 1965",
+    "description": "Maria and the von Trapp children sing through Salzburg.",
+    "tr": {
+      "title": "Neşeli Günler",
+      "subtitle": "Robert Wise · 1965",
+      "description": "Maria ve von Trapp çocukları Salzburg'u şarkılarla dolaşır."
+    },
+    "verification": "unverified",
+    "workType": "film",
+    "music": [
+      {
+        "title": "Do-Re-Mi",
+        "artist": "Rodgers & Hammerstein",
+        "note": "Partly filmed in Salzburg's Mirabell Gardens.",
+        "tr": {
+          "note": "Bir bölümü Salzburg'daki Mirabell Bahçeleri'nde çekildi."
+        }
+      }
+    ]
+  },
+  {
+    "id": "w_nottinghill",
+    "kind": "work",
+    "fields": [],
+    "era": "1945+",
+    "cities": [
+      "London"
+    ],
+    "placeIds": [
+      "p_portobello"
+    ],
+    "avatar": "",
+    "title": "Notting Hill",
+    "subtitle": "Roger Michell · 1999",
+    "description": "A London bookseller meets a Hollywood star.",
+    "tr": {
+      "title": "Notting Hill",
+      "subtitle": "Roger Michell · 1999",
+      "description": "Londralı bir kitapçı bir Hollywood yıldızıyla tanışır."
+    },
+    "verification": "unverified",
+    "workType": "film",
+    "music": [
+      {
+        "title": "Ain't No Sunshine",
+        "artist": "Bill Withers",
+        "note": "Plays as William walks down Portobello Road through the seasons.",
+        "tr": {
+          "note": "William Portobello Road'da mevsimler boyunca yürürken çalar."
+        }
+      }
+    ]
+  },
+  {
+    "id": "w_wings",
+    "kind": "work",
+    "fields": [],
+    "era": "1945+",
+    "cities": [
+      "Berlin"
+    ],
+    "placeIds": [
+      "p_siegessaeule"
+    ],
+    "avatar": "",
+    "title": "Wings of Desire",
+    "subtitle": "Wim Wenders · 1987",
+    "description": "Angels watch over divided Berlin.",
+    "tr": {
+      "title": "Berlin Üzerindeki Gökyüzü",
+      "subtitle": "Wim Wenders · 1987",
+      "description": "Melekler bölünmüş Berlin'i izler."
+    },
+    "verification": "unverified",
+    "workType": "film",
+    "music": [
+      {
+        "title": "From Her to Eternity",
+        "artist": "Nick Cave and the Bad Seeds",
+        "note": "The band performs it live in the film.",
+        "tr": {
+          "note": "Grup filmde bu şarkıyı canlı seslendirir."
+        }
+      }
+    ]
+  },
+  {
+    "id": "w_schindler",
+    "kind": "work",
+    "fields": [],
+    "era": "1945+",
+    "cities": [
+      "Krakow"
+    ],
+    "placeIds": [
+      "p_schindler"
+    ],
+    "avatar": "",
+    "title": "Schindler's List",
+    "subtitle": "Steven Spielberg · 1993",
+    "description": "The true story of Oskar Schindler, who saved more than a thousand Jews in Kraków.",
+    "tr": {
+      "title": "Schindler'in Listesi",
+      "subtitle": "Steven Spielberg · 1993",
+      "description": "Krakov'da binden fazla Yahudi'yi kurtaran Oskar Schindler'in gerçek hikâyesi."
+    },
+    "verification": "unverified",
+    "workType": "film",
+    "music": [
+      {
+        "title": "Theme from Schindler's List",
+        "artist": "John Williams (violin: Itzhak Perlman)",
+        "note": "Oscar-winning score.",
+        "tr": {
+          "note": "Oscar ödüllü film müziği."
+        }
+      }
+    ]
+  }
+]

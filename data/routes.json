@@ -1,0 +1,391 @@
+[
+  {
+    "id": "r_hemingway",
+    "city": "Paris",
+    "sourceId": "s_hemingway",
+    "placeIds": [
+      "p_closerie",
+      "p_luxembourg",
+      "p_mouffetard",
+      "p_shakespeare",
+      "p_flore"
+    ],
+    "title": "Hemingway's Paris",
+    "subtitle": "1921–1926 · a morning walk",
+    "tr": {
+      "title": "Hemingway'in Paris'i",
+      "subtitle": "1921–1926 · bir sabah yürüyüşü"
+    }
+  },
+  {
+    "id": "r_freud",
+    "city": "Vienna",
+    "sourceId": "s_freud",
+    "placeIds": [
+      "p_berggasse",
+      "p_ringstrasse",
+      "p_landtmann",
+      "p_central",
+      "p_prater"
+    ],
+    "title": "Freud's Viennese morning",
+    "subtitle": "From Berggasse 19 to coffee",
+    "tr": {
+      "title": "Freud'un Viyana sabahı",
+      "subtitle": "Berggasse 19’dan kahveye"
+    }
+  },
+  {
+    "id": "r_tanpinar",
+    "city": "Istanbul",
+    "sourceId": "s_tanpinar",
+    "placeIds": [
+      "p_cicek",
+      "p_beyazit"
+    ],
+    "title": "Tanpınar's Istanbul",
+    "subtitle": "In the footsteps of A Mind at Peace",
+    "tr": {
+      "title": "Tanpınar'ın İstanbul'u",
+      "subtitle": "Huzur’un izinde"
+    }
+  },
+  {
+    "id": "r_stpete",
+    "city": "Saint Petersburg",
+    "sourceId": "s_dostoevsky",
+    "placeIds": [
+      "p_literaturnoye",
+      "p_nevsky",
+      "p_sennaya"
+    ],
+    "title": "Dostoevsky's Saint Petersburg",
+    "subtitle": "The streets of Crime and Punishment",
+    "tr": {
+      "title": "Dostoyevski'nin St. Petersburg'u",
+      "subtitle": "Suç ve Ceza sokakları"
+    }
+  },
+  {
+    "id": "r_nyjazz",
+    "city": "New York",
+    "sourceId": null,
+    "placeIds": [
+      "p_brooklyn_bridge",
+      "p_mintons",
+      "p_central_park_bench"
+    ],
+    "title": "New York: poetry and jazz",
+    "subtitle": "Whitman, Parker, Lennon",
+    "tr": {
+      "title": "New York: şiir ve caz",
+      "subtitle": "Whitman, Parker, Lennon"
+    }
+  },
+  {
+    "id": "r_wien_music",
+    "city": "Vienna",
+    "sourceId": null,
+    "placeIds": [
+      "p_pasqualati",
+      "p_central",
+      "p_mozarthaus",
+      "p_cafemuseum",
+      "p_belvedere"
+    ],
+    "title": "Vienna: coffee and music",
+    "subtitle": "Mozart, Beethoven and Klimt",
+    "tr": {
+      "title": "Viyana: kahve ve müzik",
+      "subtitle": "Mozart, Beethoven ve Klimt"
+    }
+  },
+  {
+    "id": "r_ist_art",
+    "city": "Istanbul",
+    "sourceId": null,
+    "placeIds": [
+      "p_suleymaniye",
+      "p_beyazit",
+      "p_pera_muzesi",
+      "p_pera",
+      "p_cicek"
+    ],
+    "title": "Istanbul: art and architecture",
+    "subtitle": "From Sinan to Osman Hamdi Bey",
+    "tr": {
+      "title": "İstanbul: sanat ve mimari",
+      "subtitle": "Sinan’dan Osman Hamdi Bey’e"
+    }
+  },
+  {
+    "id": "r_roma",
+    "city": "Rome",
+    "sourceId": "s_romanholiday",
+    "placeIds": [
+      "p_spanish_steps",
+      "p_antico",
+      "p_bocca"
+    ],
+    "title": "Roman Holiday",
+    "subtitle": "In Audrey Hepburn's footsteps",
+    "tr": {
+      "title": "Roma Tatili",
+      "subtitle": "Audrey Hepburn’ün izinde"
+    }
+  },
+  {
+    "id": "r_davinci",
+    "city": "Paris",
+    "sourceId": "b_davinci",
+    "placeIds": [
+      "p_louvre",
+      "p_saintsulpice"
+    ],
+    "title": "The Da Vinci Code in Paris",
+    "subtitle": "From the Louvre to Saint-Sulpice",
+    "tr": {
+      "title": "Paris'te Da Vinci Şifresi",
+      "subtitle": "Louvre'dan Saint-Sulpice'e"
+    }
+  },
+  {
+    "id": "r_angels",
+    "city": "Rome",
+    "sourceId": "b_angels",
+    "placeIds": [
+      "p_pantheon_roma",
+      "p_popolo",
+      "p_stpeters",
+      "p_vittoria",
+      "p_navona",
+      "p_santangelo"
+    ],
+    "title": "Path of Illumination",
+    "subtitle": "Angels & Demons across Rome",
+    "tr": {
+      "title": "Aydınlanma Yolu",
+      "subtitle": "Roma'da Melekler ve Şeytanlar"
+    }
+  },
+  {
+    "id": "r_inferno_fi",
+    "city": "Florence",
+    "sourceId": "b_inferno",
+    "placeIds": [
+      "p_boboli",
+      "p_palazzovecchio",
+      "p_battistero"
+    ],
+    "title": "Inferno in Florence",
+    "subtitle": "In Dante's footsteps",
+    "tr": {
+      "title": "Floransa'da Cehennem",
+      "subtitle": "Dante'nin izinde"
+    }
+  },
+  {
+    "id": "r_hp_edinburgh",
+    "city": "Edinburgh",
+    "sourceId": "b_harrypotter",
+    "placeIds": [
+      "p_balmoral",
+      "p_victoria_st",
+      "p_greyfriars",
+      "p_elephant"
+    ],
+    "title": "Harry Potter's Edinburgh",
+    "subtitle": "Where the books were written",
+    "tr": {
+      "title": "Harry Potter'ın Edinburgh'u",
+      "subtitle": "Kitapların yazıldığı şehir"
+    }
+  },
+  {
+    "id": "r_pessoa",
+    "city": "Lisbon",
+    "sourceId": "s_pessoa",
+    "placeIds": [
+      "p_martinho",
+      "p_brasileira"
+    ],
+    "title": "Pessoa's Lisbon",
+    "subtitle": "Two cafés, many poets",
+    "tr": {
+      "title": "Pessoa'nın Lizbon'u",
+      "subtitle": "İki kafe, çok sayıda şair"
+    }
+  },
+  {
+    "id": "r_copenhagen",
+    "city": "Copenhagen",
+    "sourceId": null,
+    "placeIds": [
+      "p_kierkegaard_home",
+      "p_aporta",
+      "p_nyhavn"
+    ],
+    "title": "Copenhagen: Kierkegaard and Andersen",
+    "subtitle": "Philosophy and fairy tales",
+    "tr": {
+      "title": "Kopenhag: Kierkegaard ve Andersen",
+      "subtitle": "Felsefe ve masallar"
+    }
+  },
+  {
+    "id": "r_shadow",
+    "city": "Barcelona",
+    "sourceId": "b_shadow",
+    "placeIds": [
+      "p_santaanna",
+      "p_els_quatre",
+      "p_arcoteatro",
+      "p_santamariamar"
+    ],
+    "title": "The Shadow of the Wind",
+    "subtitle": "Zafón's Barcelona",
+    "tr": {
+      "title": "Rüzgârın Gölgesi",
+      "subtitle": "Zafón'un Barselona'sı"
+    }
+  },
+  {
+    "id": "r_paris_cafes",
+    "city": "Paris",
+    "sourceId": null,
+    "placeIds": [
+      "p_procope",
+      "p_deuxmagots",
+      "p_flore",
+      "p_deux_palais",
+      "p_pantheon_paris"
+    ],
+    "title": "Paris: cafés and philosophers",
+    "subtitle": "From Voltaire to Sartre",
+    "tr": {
+      "title": "Paris: kafeler ve filozoflar",
+      "subtitle": "Voltaire'den Sartre'a"
+    }
+  },
+  {
+    "id": "r_london_lit",
+    "city": "London",
+    "sourceId": null,
+    "placeIds": [
+      "p_dickens",
+      "p_gordonsq",
+      "p_british_museum",
+      "p_cheshire",
+      "p_globe"
+    ],
+    "title": "Literary London",
+    "subtitle": "Dickens, Woolf and Shakespeare",
+    "tr": {
+      "title": "Edebiyatın Londra'sı",
+      "subtitle": "Dickens, Woolf ve Shakespeare"
+    }
+  },
+  {
+    "id": "r_florence",
+    "city": "Florence",
+    "sourceId": null,
+    "placeIds": [
+      "p_accademia",
+      "p_battistero",
+      "p_casadante",
+      "p_uffizi",
+      "p_museogalileo",
+      "p_santacroce"
+    ],
+    "title": "Renaissance Florence",
+    "subtitle": "Dante, Michelangelo, Galileo",
+    "tr": {
+      "title": "Rönesans Floransa'sı",
+      "subtitle": "Dante, Michelangelo, Galileo"
+    }
+  },
+  {
+    "id": "r_vienna_film",
+    "city": "Vienna",
+    "sourceId": "w_beforesunrise",
+    "placeIds": [
+      "p_sperl",
+      "p_cafemozart",
+      "p_prater"
+    ],
+    "title": "Vienna on film",
+    "subtitle": "Before Sunrise and The Third Man",
+    "tr": {
+      "title": "Sinemada Viyana",
+      "subtitle": "Gün Doğmadan ve Üçüncü Adam"
+    }
+  },
+  {
+    "id": "r_prague_kafka",
+    "city": "Prague",
+    "sourceId": "s_kafka",
+    "placeIds": [
+      "p_kafka_birth",
+      "p_louvre_prague",
+      "p_slavia",
+      "p_kafka_museum",
+      "p_zlata"
+    ],
+    "title": "Kafka's Prague",
+    "subtitle": "From his birthplace to Golden Lane",
+    "tr": {
+      "title": "Kafka'nın Prag'ı",
+      "subtitle": "Doğduğu evden Altın Sokak'a"
+    }
+  },
+  {
+    "id": "r_amsterdam",
+    "city": "Amsterdam",
+    "sourceId": null,
+    "placeIds": [
+      "p_rembrandthuis",
+      "p_westerkerk",
+      "p_annefrank",
+      "p_rijks",
+      "p_vangoghmuseum"
+    ],
+    "title": "Amsterdam: painters and a diary",
+    "subtitle": "Rembrandt, Anne Frank, Van Gogh",
+    "tr": {
+      "title": "Amsterdam: ressamlar ve bir günlük",
+      "subtitle": "Rembrandt, Anne Frank, Van Gogh"
+    }
+  },
+  {
+    "id": "r_budapest",
+    "city": "Budapest",
+    "sourceId": "w_paulstreet",
+    "placeIds": [
+      "p_newyorkcafe",
+      "p_pal_utca",
+      "p_fuveszkert"
+    ],
+    "title": "The Paul Street Boys' Budapest",
+    "subtitle": "Molnár's city",
+    "tr": {
+      "title": "Pál Sokağı Çocukları'nın Budapeşte'si",
+      "subtitle": "Molnár'ın şehri"
+    }
+  },
+  {
+    "id": "r_ankara",
+    "city": "Ankara",
+    "sourceId": "s_ataturk",
+    "placeIds": [
+      "p_ankara_meclis",
+      "p_ankara_akif",
+      "p_ankara_anitkabir"
+    ],
+    "title": "Ankara: birth of a republic",
+    "subtitle": "From the first Assembly to Anıtkabir",
+    "tr": {
+      "title": "Ankara: bir cumhuriyetin doğuşu",
+      "subtitle": "Birinci Meclis'ten Anıtkabir'e"
+    }
+  }
+]
