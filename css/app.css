@@ -248,3 +248,11 @@ button { font: inherit; color: inherit; }
 .music .track-a{font-size:.9em;opacity:.75;margin-bottom:4px}
 .music .track-play{flex:none;white-space:nowrap;padding:8px 14px}
 .music .track-body .note{padding:0;margin:2px 0 0;background:none;border:0}
+
+/* Hakkında sayfası */
+.about { margin-top: 4px; }
+.about-text { margin-top: 20px; max-width: 60ch; }
+.about-text p { font-size: 16px; line-height: 1.7; margin: 0 0 14px; }
+.about-text p:first-child::first-letter { font-family: var(--serif); font-weight: 700; color: var(--accent); }
+.about-note { font-size: 13px; line-height: 1.5; color: var(--sub); margin: 22px 0 16px; padding-top: 16px; border-top: 1px solid var(--line); }
+.about .btns .btn { flex: 0 1 auto; padding: 0 18px; }

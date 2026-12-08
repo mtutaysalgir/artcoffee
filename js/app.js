@@ -32,7 +32,7 @@
   function applyStaticLang() {
     document.documentElement.lang = LANG;
     document.title = 'ArtCoffee – ' + t('tagline');
-    const labels = { kesfet: LANG === 'tr' ? 'Keşfet' : 'Explore', harita: LANG === 'tr' ? 'Harita' : 'Map', rotalar: t('routes'), favoriler: t('favourites') };
+    const labels = { kesfet: LANG === 'tr' ? 'Keşfet' : 'Explore', harita: LANG === 'tr' ? 'Harita' : 'Map', rotalar: t('routes'), favoriler: t('favourites'), hakkinda: LANG === 'tr' ? 'Hakkında' : 'About' };
     document.querySelectorAll('.tabbar a[data-tab]').forEach((a) => { a.querySelector('span').textContent = labels[a.dataset.tab]; });
     document.querySelector('.tabbar').setAttribute('aria-label', LANG === 'tr' ? 'Ana menü' : 'Main menu');
   }
@@ -341,6 +341,7 @@
       <div class="group"><h3 class="eyebrow">${esc(t('musicApp'))}</h3>
         <div class="chips wrap">${opt('music', 'youtube', 'YouTube', state.musicApp)}${opt('music', 'spotify', 'Spotify', state.musicApp)}${opt('music', 'apple', 'Apple Music', state.musicApp)}</div>
       </div>
+      <div class="group" style="padding:0 20px"><a class="btn" href="#/hakkinda">${esc(t('about'))}</a></div>
       <div class="group"><h3 class="eyebrow">${esc(t('inAppMap'))}</h3>
         <p class="note">${esc(CFG.googleMapsKey ? (gmState === 'failed' ? t('mapGoogleFail') : t('mapGoogle')) : t('mapOsm'))}</p>
       </div>
@@ -576,6 +577,19 @@
     setSide(uniq(ps.concat(ss.flatMap(placesOf))));
   }
 
+  function renderAbout() {
+    const mail = CFG.reportEmail;
+    $view.innerHTML = `
+      <header class="top">${backBtn()}${settingsBtn()}</header>
+      <article class="section about">
+        <h1 class="h1">${esc(t('aboutTitle'))}</h1>
+        <div class="tagline">${esc(t('tagline'))}</div>
+        <div class="about-text">${t('aboutP').map((x) => `<p>${esc(x)}</p>`).join('')}</div>
+        <p class="about-note">${esc(t('aboutTest'))}</p>
+        ${mail ? `<div class="btns"><a class="btn" href="mailto:${esc(mail)}">${esc(t('aboutContact'))}: ${esc(mail)}</a></div>` : ''}
+      </article>`;
+  }
+
   // ── Harita ────────────────────────────────────────────────
   // Google Maps anahtarı varsa Google; yoksa ya da yüklenemezse OpenStreetMap (anahtar gerekmez).
   const LF = window.L; // Leaflet
@@ -698,7 +712,7 @@
     const [path, qs] = raw.split('?');
     const params = new URLSearchParams(qs || '');
     const parts = path.split('/').filter(Boolean);
-    const tab = { harita: 'harita', rotalar: 'rotalar', rota: 'rotalar', favoriler: 'favoriler' }[parts[0]] || 'kesfet';
+    const tab = { harita: 'harita', rotalar: 'rotalar', rota: 'rotalar', favoriler: 'favoriler', hakkinda: 'hakkinda' }[parts[0]] || 'kesfet';
     document.querySelectorAll('.tabbar a[data-tab]').forEach((a) => {
       const on = a.dataset.tab === tab;
       a.classList.toggle('active', on);
@@ -714,6 +728,7 @@
       case 'favoriler': renderFavs(); break;
       case 'kaynak': renderSource(parts[1]); break;
       case 'mekan': renderPlace(parts[1]); break;
+      case 'hakkinda': renderAbout(); break;
       default: notFound();
     }
     if (parts[0] !== 'harita') window.scrollTo(0, 0);

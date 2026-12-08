@@ -20,6 +20,14 @@ window.AC_I18N = {
     dataFailHint: 'Start the app with start.command instead of opening the file directly.',
     appearance: 'Appearance', light: 'Light', dark: 'Dark', system: 'System', language: 'Language', auto: 'Device language',
     musicApp: 'Music app', listen: 'Listen', musicPerson: 'Music in their life', musicWork: 'Music in this work',
+    about: 'About ArtCoffee', aboutTitle: 'The story behind ArtCoffee',
+    aboutP: [
+      'ArtCoffee began with a reader\'s curiosity. Whenever characters, scientists or artists in the books I read mentioned a place, I wondered what it was really like: the café where a writer spent his afternoons, the street a painter walked down, the park where a scientist did his thinking.',
+      'I realised there are probably many people like me who want to follow the traces of the people and works they love in real places. That is why I built ArtCoffee. It helps you find the places famous figures visited, the cafés they stopped at and the routes they walked, and to discover the locations where books and films take place.',
+      'On your next trip, the coffee you drink might be at a table where someone once sat and thought.'
+    ],
+    aboutTest: 'ArtCoffee is currently in testing. If you spot anything missing or wrong, tell me through "Report a problem" on any page or in an email.',
+    aboutContact: 'Contact',
     mapsApp: 'Directions app', googleMaps: 'Google Maps', deviceDefault: 'Phone default',
     mapsAppNote: '"Phone default" opens Apple Maps on iPhone and your chosen maps app on Android. Multi-stop routes always open in Google Maps.',
     inAppMap: 'In-app map', mapGoogle: 'Using Google Maps.', mapGoogleFail: 'The Google Maps key did not work; using OpenStreetMap.',
@@ -57,6 +65,14 @@ window.AC_I18N = {
     dataFailHint: 'Uygulamayı dosyaya çift tıklayarak değil, start.command ile başlatın.',
     appearance: 'Görünüm', light: 'Açık', dark: 'Koyu', system: 'Sistem', language: 'Dil', auto: 'Cihaz dili',
     musicApp: 'Müzik uygulaması', listen: 'Dinle', musicPerson: 'Hayatındaki müzikler', musicWork: 'Eserdeki müzikler',
+    about: 'ArtCoffee Hakkında', aboutTitle: "ArtCoffee'nin hikâyesi",
+    aboutP: [
+      'ArtCoffee, bir okur merakından doğdu. Okuduğum kitaplarda karakterlerin, bilim insanlarının ve sanatçıların bahsettiği yerleri hep merak ettim: Bir yazarın günlerini geçirdiği kafe, bir ressamın yürüyüş yaptığı sokak, bir bilim insanının düşündüğü park gerçekte nasıl bir yerdi?',
+      'Benim gibi, sevdiği insanların ve eserlerin izini gerçek mekânlarda sürmek isteyen pek çok insan olabileceğini düşündüm ve ArtCoffee bu yüzden var. Ünlü şahsiyetlerin gezdiği yerleri, uğradıkları kafeleri ve yürüdükleri rotaları bulmanı, kitap ve filmlerin geçtiği mekânları keşfetmeni sağlar.',
+      'Bir sonraki seyahatinde bir kahve içerken, bir zamanlar aynı masada düşünen birinin izinde olabilirsin.'
+    ],
+    aboutTest: 'ArtCoffee şu anda test aşamasında. Eksik ya da yanlış bir bilgi görürsen herhangi bir sayfadaki "Sorun bildir" ile ya da e-posta ile bana ulaşabilirsin.',
+    aboutContact: 'İletişim',
     mapsApp: 'Yol tarifi uygulaması', googleMaps: 'Google Haritalar', deviceDefault: 'Telefonun varsayılanı',
     mapsAppNote: '"Telefonun varsayılanı" iPhone\'da Apple Haritalar\'ı, Android\'de seçtiğiniz harita uygulamasını açar. Çok duraklı rotalar her zaman Google Haritalar\'da açılır.',
     inAppMap: 'Uygulama içi harita', mapGoogle: 'Google Maps kullanılıyor.', mapGoogleFail: 'Google Maps anahtarı çalışmadı; OpenStreetMap kullanılıyor.',
