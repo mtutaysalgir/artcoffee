@@ -20,7 +20,7 @@ window.AC_I18N = {
     dataFailHint: 'Start the app with start.command instead of opening the file directly.',
     appearance: 'Appearance', light: 'Light', dark: 'Dark', system: 'System', language: 'Language', auto: 'Device language',
     musicApp: 'Music app', listen: 'Listen', musicPerson: 'Music in their life', musicWork: 'Music in this work',
-    about: 'About ArtCoffee', aboutTitle: 'The story behind ArtCoffee',
+    privacy: 'Privacy policy', about: 'About ArtCoffee', aboutTitle: 'The story behind ArtCoffee',
     aboutP: [
       'ArtCoffee began with a reader\'s curiosity. Whenever characters, scientists or artists in the books I read mentioned a place, I wondered what it was really like: the café where a writer spent his afternoons, the street a painter walked down, the park where a scientist did his thinking.',
       'I realised there are probably many people like me who want to follow the traces of the people and works they love in real places. That is why I built ArtCoffee. It helps you find the places famous figures visited, the cafés they stopped at and the routes they walked, and to discover the locations where books and films take place.',
@@ -65,7 +65,7 @@ window.AC_I18N = {
     dataFailHint: 'Uygulamayı dosyaya çift tıklayarak değil, start.command ile başlatın.',
     appearance: 'Görünüm', light: 'Açık', dark: 'Koyu', system: 'Sistem', language: 'Dil', auto: 'Cihaz dili',
     musicApp: 'Müzik uygulaması', listen: 'Dinle', musicPerson: 'Hayatındaki müzikler', musicWork: 'Eserdeki müzikler',
-    about: 'ArtCoffee Hakkında', aboutTitle: "ArtCoffee'nin hikâyesi",
+    privacy: 'Gizlilik politikası', about: 'ArtCoffee Hakkında', aboutTitle: "ArtCoffee'nin hikâyesi",
     aboutP: [
       'ArtCoffee, bir okur merakından doğdu. Okuduğum kitaplarda karakterlerin, bilim insanlarının ve sanatçıların bahsettiği yerleri hep merak ettim: Bir yazarın günlerini geçirdiği kafe, bir ressamın yürüyüş yaptığı sokak, bir bilim insanının düşündüğü park gerçekte nasıl bir yerdi?',
       'Benim gibi, sevdiği insanların ve eserlerin izini gerçek mekânlarda sürmek isteyen pek çok insan olabileceğini düşündüm ve ArtCoffee bu yüzden var. Ünlü şahsiyetlerin gezdiği yerleri, uğradıkları kafeleri ve yürüdükleri rotaları bulmanı, kitap ve filmlerin geçtiği mekânları keşfetmeni sağlar.',

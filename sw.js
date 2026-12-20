@@ -1,6 +1,6 @@
 /* ArtCoffee service worker: uygulama dosyalarını ve veriyi çevrimdışı için saklar */
-const CACHE = 'artcoffee-v8';
-const SHELL = ['./', 'index.html', 'css/app.css', 'js/app.js', 'js/config.js', 'js/i18n.js', 'manifest.webmanifest',
+const CACHE = 'artcoffee-v10';
+const SHELL = ['./', 'index.html', 'privacy.html', 'css/app.css', 'js/app.js', 'js/config.js', 'js/i18n.js', 'manifest.webmanifest',
   'data/places.json', 'data/sources.json', 'data/routes.json', 'assets/icon.svg', 'vendor/leaflet/leaflet.js', 'vendor/leaflet/leaflet.css', 'assets/icon-192.png', 'assets/icon-512.png', 'assets/apple-touch-icon.png', 'assets/favicon-32.png'];
 
 self.addEventListener('install', (e) => {

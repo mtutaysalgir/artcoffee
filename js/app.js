@@ -108,6 +108,38 @@
   const isVerified = (o) => o.verification === 'verified';
   const avatarOf = (s) => s.avatar || initials(s.title);
 
+  // ── Tasarım kartları (telifsiz; kayıttaki ad, alt başlık ve türden üretilir) ──
+  const ART_FIELDS = ['writer', 'poet', 'scientist', 'painter', 'musician', 'thinker', 'architect', 'leader', 'athlete'];
+  const artKind = (s) => s.kind === 'person' ? 'person' : (s.workType || 'book');
+  const artField = (s) => s.kind === 'person' ? (ART_FIELDS.includes(s.fields[0]) ? s.fields[0] : 'writer') : '';
+  const hashStr = (x) => { let h = 7; for (const c of String(x)) h = (h * 31 + c.charCodeAt(0)) >>> 0; return h; };
+  const artParts = (s) => {
+    const sub = L(s, 'subtitle').split(' · ');
+    return sub.length > 1 ? { by: sub.slice(0, -1).join(' · '), years: sub[sub.length - 1] } : { by: sub[0] || '', years: '' };
+  };
+  const ART_PIN = '<svg class="ca-pin" viewBox="-8 -10 16 24" aria-hidden="true"><path d="M0-8a6 6 0 0 1 6 6c0 4.5-6 11-6 11s-6-6.5-6-11a6 6 0 0 1 6-6z"/><circle cy="-2" r="2.4"/></svg>';
+  const artDeco = (s) => {
+    const k = artKind(s);
+    const ini = esc(k === 'person' ? avatarOf(s) : (L(s, 'title').trim().charAt(0) || '').toUpperCase());
+    if (k === 'person') return `<b class="ca-wm">${ini}</b>${ART_PIN}`;
+    if (k === 'painting') return '<i class="ca-frame"><i class="ca-sky"><i class="ca-awn"></i><i class="ca-gnd"></i></i></i>';
+    if (k === 'film') return `<i class="ca-holes"></i><i class="ca-clap"></i><i class="ca-reel"></i><b class="ca-ini">${ini}</b>`;
+    return `<i class="ca-orb"></i><i class="ca-spine"></i><b class="ca-ini">${ini}</b>`;
+  };
+  const artClass = (s) => {
+    const k = artKind(s), f = artField(s);
+    return `ca-${k}${f ? ' f-' + f : ''}${k === 'painting' ? ' sky' + (hashStr(s.id) % 4) : ''}`;
+  };
+  const art = (s, size) => {
+    const k = artKind(s), { by, years } = artParts(s), title = L(s, 'title');
+    const long = title.length > 36 ? ' tl3' : title.length > 22 ? ' tl2' : '';
+    let tag = '', meta = '';
+    if (k === 'person') { tag = s.fields[0] ? tl('fields', s.fields[0]) : t('person'); meta = years ? `<span>${esc(years)}</span>` : ''; }
+    else if (k === 'painting') { meta = `<span>${esc(by)}</span>${years ? `<span>${esc(years)}</span>` : ''}`; }
+    else { tag = tl('works', k) + (years ? ' · ' + years : ''); meta = by ? `<span>${esc(by)}</span>` : ''; }
+    return `<span class="ca ${artClass(s)} ca-${size}${long}" aria-hidden="true">${artDeco(s)}${tag ? `<span class="ca-tag">${esc(tag)}</span>` : ''}<span class="ca-body"><span class="ca-title">${esc(title)}</span>${meta ? `<span class="ca-meta">${meta}</span>` : ''}</span></span>`;
+  };
+
   // ── Durum ─────────────────────────────────────────────────
   const state = {
     q: '', kind: 'all', fields: [], cities: [], eras: [], ptypes: [], openOnly: false,
@@ -175,7 +207,7 @@
   const backBtn = () => `<a class="icon-btn" href="javascript:history.back()" aria-label="${esc(t('back'))}">${UI.back}</a>`;
   const sourceRow = (s) => `
     <a class="row" href="#/kaynak/${s.id}">
-      <div class="thumb">${s.kind === 'person' ? esc(avatarOf(s)) : svg(s.workType)}</div>
+      ${art(s, 'sm')}
       <div class="row-body">
         <div class="row-title">${esc(L(s, 'title'))}</div>
         <div class="row-sub">${esc(kindLabel(s))} · ${esc(s.cities.map(cityName).join(', '))}</div>
@@ -205,11 +237,7 @@
     const people = D.sources.filter((s) => s.kind === 'person');
     const books = D.sources.filter((s) => s.kind === 'work' && s.workType === 'book');
     const card = (s) => `
-      <a class="pcard" href="#/kaynak/${s.id}">
-        <div class="thumb">${s.kind === 'person' ? esc(avatarOf(s)) : svg(s.workType)}</div>
-        <div class="t">${esc(L(s, 'title'))}</div>
-        <div class="s">${esc(s.kind === 'person' ? kindLabel(s) : L(s, 'subtitle'))}</div>
-      </a>`;
+      <a class="pcard pcard-art" href="#/kaynak/${s.id}" aria-label="${esc(L(s, 'title'))}">${art(s, 'md')}</a>`;
     $view.innerHTML = `
       <header class="top">
         <div><h1 class="brand">ArtCoffee</h1><div class="tagline">${esc(t('tagline'))}</div></div>
@@ -341,7 +369,7 @@
       <div class="group"><h3 class="eyebrow">${esc(t('musicApp'))}</h3>
         <div class="chips wrap">${opt('music', 'youtube', 'YouTube', state.musicApp)}${opt('music', 'spotify', 'Spotify', state.musicApp)}${opt('music', 'apple', 'Apple Music', state.musicApp)}</div>
       </div>
-      <div class="group" style="padding:0 20px"><a class="btn" href="#/hakkinda">${esc(t('about'))}</a></div>
+      <div class="group" style="padding:0 20px"><a class="btn" href="#/hakkinda">${esc(t('about'))}</a> <a class="btn" href="privacy.html">${esc(t('privacy'))}</a></div>
       <div class="group"><h3 class="eyebrow">${esc(t('inAppMap'))}</h3>
         <p class="note">${esc(CFG.googleMapsKey ? (gmState === 'failed' ? t('mapGoogleFail') : t('mapGoogle')) : t('mapOsm'))}</p>
       </div>
@@ -444,18 +472,18 @@
     const related = [...new Set(ps.flatMap((p) => D.sourcesByPlace[p.id]))].filter((x) => x.id !== s.id);
     const fav = isFav('sources', s.id);
     $view.innerHTML = `
-      <div class="hero">
+      <div class="hero ca-hero ${artClass(s)}">
+        ${artDeco(s)}
         <div class="hero-bar">${backBtn()}
           <button class="icon-btn ${fav ? 'on' : ''}" data-fav="sources:${s.id}" aria-pressed="${fav}" aria-label="${esc(t('addFav'))}">${UI.heart}</button>
         </div>
-        <div class="hero-mark">${s.kind === 'person' ? `<span class="initials">${esc(avatarOf(s))}</span>` : svg(s.workType)}</div>
-      </div>
-      <article class="detail">
-        <div>
+        <div class="ca-hbody">
           <div class="kicker"><span class="a">${esc(kindShort(s))}</span><span class="s">·</span><span class="s">${esc(s.kind === 'person' ? kindLabel(s) : tl('eras', s.era))}</span>${s.kind === 'person' ? `<span class="s">·</span><span class="s">${esc(tl('eras', s.era))}</span>` : ''}</div>
           <h1>${esc(L(s, 'title'))}</h1>
           <div class="addr">${esc(L(s, 'subtitle'))}</div>
         </div>
+      </div>
+      <article class="detail">
         <p class="lead">${esc(L(s, 'description'))}</p>
         ${isVerified(s) ? `<div class="src">${verifyPill(s)}</div>` : ''}
         <div class="btns"><a class="btn primary" href="#/harita?kaynak=${s.id}">${esc(t('seeOnMap'))}</a></div>
@@ -501,7 +529,7 @@
         <div class="box">
           <h2 class="eyebrow">${esc(t('whoLoved'))}</h2>
           <div style="margin-top:6px">
-            ${who.map((s) => `<a class="who" href="#/kaynak/${s.id}"><div class="thumb">${s.kind === 'person' ? esc(avatarOf(s)) : svg(s.workType)}</div><div><b>${esc(L(s, 'title'))}</b><small>${esc(kindLabel(s))}</small></div></a>`).join('') || `<div class="row-sub">${esc(t('noLinks'))}</div>`}
+            ${who.map((s) => `<a class="who" href="#/kaynak/${s.id}">${art(s, 'xs')}<div><b>${esc(L(s, 'title'))}</b><small>${esc(kindLabel(s))}</small></div></a>`).join('') || `<div class="row-sub">${esc(t('noLinks'))}</div>`}
           </div>
           <p class="lead" style="margin-top:8px">${esc(L(p, 'description'))}</p>
           ${p.sourceNote ? `<div class="src">${verifyPill(p)}<span>${esc(t('source'))}: ${esc(p.sourceNote)}</span></div>` : ''}
@@ -586,7 +614,7 @@
         <div class="tagline">${esc(t('tagline'))}</div>
         <div class="about-text">${t('aboutP').map((x) => `<p>${esc(x)}</p>`).join('')}</div>
         <p class="about-note">${esc(t('aboutTest'))}</p>
-        ${mail ? `<div class="btns"><a class="btn" href="mailto:${esc(mail)}">${esc(t('aboutContact'))}: ${esc(mail)}</a></div>` : ''}
+        <div class="btns">${mail ? `<a class="btn" href="mailto:${esc(mail)}">${esc(t('aboutContact'))}: ${esc(mail)}</a>` : ''}<a class="btn" href="privacy.html">${esc(t('privacy'))}</a></div>
       </article>`;
   }
 
